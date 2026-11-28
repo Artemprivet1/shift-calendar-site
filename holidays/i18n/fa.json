@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "lang": "fa",
+  "tentativeSuffix": " (تخمینی)",
+  "dayOffPrefix": "تعطیلی به مناسبت ",
+  "global": {},
+  "countries": {
+    "IR": {
+      "Anniversary of Khomeini's Death": "رحلت حضرت امام خمینی",
+      "Arbaeen": "اربعین حسینی",
+      "Ashura": "عاشورای حسینی",
+      "Birthday of Imam Ali and Father's Day": "ولادت امام علی (ع) و روز پدر",
+      "Birthday of Prophet Muhammad and Imam Sadeq": "میلاد رسول اکرم (ص) و امام جعفر صادق (ع)",
+      "Demise of Prophet Muhammad and Martyrdom of Imam Hassan": "رحلت رسول اکرم (ص) و شهادت امام حسن مجتبی (ع)",
+      "Eid-e-Fetr": "عید سعید فطر",
+      "Eid-e-Fetr Holiday": "تعطیلات عید سعید فطر",
+      "Eid-e-Ghadir": "عید سعید غدیر خم",
+      "Eid-e-Ghorban": "عید سعید قربان",
+      "Election Holiday": "تعطیلی انتخابات",
+      "Heat Wave Public Holiday": "تعطیلی عمومی به دلیل گرمای هوا",
+      "Imam Mahdi's birthday": "ولادت حضرت مهدی (عج) و جشن نیمه شعبان",
+      "Islamic Republic Day": "روز جمهوری اسلامی",
+      "Martyrdom of Hazrat Fatima": "شهادت حضرت فاطمه زهرا (س)",
+      "Martyrdom of Imam Ali": "شهادت حضرت علی (ع)",
+      "Martyrdom of Imam Hasan al-Askari": "شهادت امام حسن عسکری (ع)",
+      "Martyrdom of Imam Reza": "شهادت امام رضا (ع)",
+      "Martyrdom of Imam Sadeq": "شهادت امام جعفر صادق (ع)",
+      "Nature Day": "روز طبیعت",
+      "Norooz": "عید نوروز",
+      "Norooz Holiday": "تعطیلات نوروز",
+      "Oil Nationalization Day": "روز ملی شدن صنعت نفت ایران",
+      "Prophet's Ascension": "مبعث رسول اکرم (ص)",
+      "Public Holiday for Extreme Weather": "تعطیلی عمومی به دلیل شرایط جوی",
+      "Public Mourning Day": "عزای عمومی (تعطیل رسمی)",
+      "Ramadan Start": "آغاز ماه رمضان",
+      "Revolt of Khordad 15": "قیام ۱۵ خرداد",
+      "Revolution Day": "پیروزی انقلاب اسلامی",
+      "Tassoua": "تاسوعای حسینی"
+    }
+  }
+}
