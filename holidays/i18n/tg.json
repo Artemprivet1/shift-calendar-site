@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "lang": "tg",
+  "tentativeSuffix": " (тахминӣ)",
+  "dayOffPrefix": "Рӯзи истироҳат ба муносибати ",
+  "global": {},
+  "countries": {
+    "TJ": {
+      "Constitution Day": "Рӯзи Конститутсияи Ҷумҳурии Тоҷикистон",
+      "Day of National Unity": "Рӯзи Ваҳдати миллӣ",
+      "Eid al-Adha": "Рӯзи иди Қурбон",
+      "Eid ul Fitr": "Иди Фитр",
+      "Independence Day": "Рӯзи Истиқлолияти давлатии Ҷумҳурии Тоҷикистон",
+      "International Women's Day": "Рузи байналхалкии занон",
+      "Labor Day": "Рӯзи мушкил",
+      "Navruz Celebration": "Ҷашни Наврӯз",
+      "New Year's Day": "Соли Нав",
+      "Ramadan Start": "Оғози Рамазон",
+      "Victory Day": "Рӯзи Ғалаба дар Ҷанги Бузурги Ватанӣ"
+    }
+  }
+}

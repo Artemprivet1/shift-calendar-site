@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "lang": "ko",
+  "tentativeSuffix": " (예정)",
+  "dayOffPrefix": "대체공휴일: ",
+  "global": {},
+  "countries": {
+    "KP": {
+      "Birth Date of Kim Il Sung": "김일성의 생년월일",
+      "Birth date of Kim Jong Il": "김정일의 생년월일",
+      "Cheongwoldaeboreum": "대보름",
+      "Chosun Children's Union Foundation Day": "조선소년단 창립절",
+      "Chosun People's Army Foundation Day": "조선인민군창건일",
+      "Chuseok Harvest Festival": "추석",
+      "Constitution Day": "사회주의헌법절",
+      "Day of Songun": "선군절",
+      "Day of Victory in the Fatherland Liberation War": "조국해방전쟁승리기념일",
+      "International Women's Day": "국제부녀절",
+      "Liberation Day": "조국해방절",
+      "May Day": "메이데이",
+      "Mother's Day": "어머니날",
+      "National Day": "국경일",
+      "New Year": "양력설",
+      "Party Foundation Day": "조선로동당창건일",
+      "Seollal": "설날"
+    }
+  }
+}

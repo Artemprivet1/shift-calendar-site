@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "lang": "sw",
+  "tentativeSuffix": " (makadirio)",
+  "dayOffPrefix": "Siku ya mapumziko ya ",
+  "global": {},
+  "countries": {
+    "KE": {
+      "Boxing Day": "Siku ya Ndondi",
+      "Christmas Day": "Siku ya Krismasi",
+      "Christmas Eve": "Mkesha wa Krismasi",
+      "Diwali": "Diwali",
+      "Easter Monday": "Jumatatu ya Pasaka",
+      "Easter Sunday": "Jumapili ya Pasaka",
+      "Eid al-Adha": "Eid al-Adha",
+      "Good Friday": "Ijumaa Kuu",
+      "Idd ul-Fitr": "Sikukuu ya Idd-ul-Fitr",
+      "Jamhuri Day": "Siku ya Jamhuri",
+      "Jamhuri Day observed": "Siku ya Jamhuri (imezingatiwa)",
+      "Labour Day": "Siku ya Wafanyakazi",
+      "Madaraka Day": "Siku ya Madaraka",
+      "Mashujaa Day": "Siku ya Mashujaa",
+      "Mashujaa Day observed": "Siku ya Mashujaa (imezingatiwa)",
+      "Mazingira Day": "Siku ya Mazingira",
+      "Mother's Day": "Siku ya Mama",
+      "New Year's Day": "Siku ya Mwaka Mpya",
+      "New Year's Eve": "Mkesha wa Mwaka Mpya",
+      "Ramadan Start": "Kuanza kwa Ramadhani",
+      "State Mourning Holiday": "Mazishi ya Kiserikali ya Aliyekuwa Waziri Mkuu Raila Odinga"
+    }
+  }
+}

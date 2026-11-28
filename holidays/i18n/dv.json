@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "lang": "dv",
+  "tentativeSuffix": " (ލަފާކުރެވޭ)",
+  "dayOffPrefix": "ބަންދު ދުވަސް: ",
+  "global": {},
+  "countries": {
+    "MV": {
+      "Eid-ul Al'haa": "އަޟްޙާޢީދު ދުވަސް",
+      "Eid-ul Al'haa Holiday": "އަޟްޙާޢީދުގެ މުނާސަބަތުގައި",
+      "Eid-ul-Fithr": "ފިޠުރުޢީދުގެ މުނާސަބަތުގައި",
+      "Eid-ul-Fithr Holiday": "ފިޠުރުޢީދުގެ މުނާސަބަތުގައި",
+      "Extreme Weather Holiday": "އެކްސްޓްރީމް ވެދަރ ހޮލިޑޭ",
+      "Hajj Day": "ހައްޖު ދުވަހު",
+      "Independence Day": "މިނިވަން ދުވަސް",
+      "Independence Day Holiday": "މިނިވަން ދުވަހުގެ ޗުއްޓީއެއް",
+      "Labor Day": "ލޭބަރ ޑޭ",
+      "Majlis Presidential Address": "މަޖްލިސް ރިޔާސީ ޚިޠާބު",
+      "Milad un Nabi": "މިލަދު އުން ނަބީ",
+      "Muharram": "މުޙައްރަމް",
+      "National Day": "ޤައުމީ ދުވަސް",
+      "New Year Holiday": "އައު އަހަރުގެ ޗުއްޓީ",
+      "New Year's Day": "މީލާދީ އާ އަހަރު ފެށޭ ދުވަސް",
+      "Ramadan Holiday": "ރަމަޟާން މަހުގެ ބަންދަށް",
+      "Ramadan Start": "ރަމަޟާން މަސް ފެށޭ ދުވަސް",
+      "Republic Day": "ޖުމްހޫރީ ދުވަސް",
+      "Republic Day Holiday": "ޖުމްހޫރީ ދުވަހުގެ ބަންދު",
+      "The Day Maldives Embraced Islam": "ރާއްޖެ އިސްލާމްވީ ދުވަސް",
+      "Victory Day": "ނަޞްރުގެ ދުވަސް",
+      "Victory Day Holiday": "ނަޞްރުގެ ދުވަހުގެ ޗުއްޓީއެވެ"
+    }
+  }
+}

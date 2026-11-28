@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "lang": "my",
+  "tentativeSuffix": " (ခန့်မှန်း)",
+  "dayOffPrefix": "အစားထိုးရုံးပိတ်ရက်: ",
+  "global": {},
+  "countries": {
+    "MM": {
+      "Armed Forces' Day": "တပ်မတော်နေ့",
+      "Chinese New Year": "တရုတ်နှစ်သစ်ကူးနေ့",
+      "Chinese New Year Holiday": "တရုတ်နှစ်သစ်ကူးနေ့",
+      "Christmas Day": "ခရစ္စမတ်နေ့",
+      "Diwali": "ဒီပါဝလီနေ့",
+      "Eid al-Adha": "အီဒုလ်အဿွဟာနေ့",
+      "Full Moon Day of Kasong": "ကဆုန်လပြည့်နေ့",
+      "Full Moon Day of Tabaung": "တပေါင်းလပြည့်နေ့",
+      "Full Moon Day of Tazaungmone": "တန်ဆောင်တိုင်လပြည့်နေ့",
+      "Full Moon Day of Tazaungmone Holiday": "တန်ဆောင်တိုင်လပြည့်နေ့",
+      "Full Moon Day of Thadingyut (End of Buddhist Lent)": "သီတင်းကျွတ်ပိတ်ရက်များ",
+      "Full Moon Day of Thadingyut Holiday (End of Buddhist Lent)": "သီတင်းကျွတ်ပိတ်ရက်များ",
+      "Full Moon Day of Waso (Beginning of Buddhist Lent)": "ဝါဆိုလပြည့်နေ့",
+      "Independence Day": "လွတ်လပ်ရေးနေ့",
+      "Kasong Holiday": "အားလပ်ရက်ကိစ္စ",
+      "Kayin New Year Day": "ကရင်နှစ်သစ်ကူးနေ့",
+      "Kayin New Year Holiday": "နှစ်သစ်ကူး အားလပ်ရက်မှာ စားပါ။",
+      "Labor Day": "အလုပ်သမားနေ့",
+      "Maha Thingyan (Water Festival)": "မဟာသင်္ကြန်(ရေပွဲတော်)၊",
+      "Martyrs' Day": "အာဇာနည်နေ့",
+      "National Day": "အမျိုးသားနေ့",
+      "National Day Holiday": "အမျိုးသားနေ့ အားလပ်ရက်",
+      "New Year": "နိုင်ငံတကာနှစ်သစ်ကူးနေ့",
+      "New Year Holiday": "နှစ်သစ်ကူးအားလပ်ရက်",
+      "Peasants' Day": "တောင်သူလယ်သမားနေ့",
+      "Peasants' Day Holiday": "တောင်သူလယ်သမားနေ့ အားလပ်ရက်",
+      "Union Day": "ပြည်ထောင်စုနေ့",
+      "Union Day Holiday": "ပြည်ထောင်စုနေ့ အားလပ်ရက်",
+      "Working Day": "အလုပ်နေ့"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "lang": "rw",
+  "tentativeSuffix": " (biteganyijwe)",
+  "dayOffPrefix": "Ikiruhuko cya ",
+  "global": {},
+  "countries": {
+    "RW": {
+      "Assumption of Mary": "Ijyanwa mu Ijuru rya Bikiramariya",
+      "Assumption of Mary observed": "Ijyanwa mu Ijuru rya Bikiramariya (yizihijwe)",
+      "Boxing Day": "Umunsi ukurikira Noheli",
+      "Boxing Day observed": "Umunsi ukurikira Noheli (yizihijwe)",
+      "Christmas Day": "Noheli",
+      "Day After New Year's Day": "Umunsi ukurikira Ubunani",
+      "Day After New Year's Day observed": "Umunsi ukurikira Ubunani (yizihijwe)",
+      "Easter Monday": "Ku wa mbere wa Pasika",
+      "Eid al-Adha": "Eid al-Adha (yizihijwe, yagereranijwe)",
+      "Eid al-Fitr": "Eid El Fitr",
+      "Eid al-Fitr observed": "Eid El Fitr (yizihijwe, yagereranijwe)",
+      "First Day of Ramadan": "Umunsi wa mbere wa Ramadhan",
+      "Genocide Against the Tutsi Memorial Day": "Umunsi wo Kwibuka Jenoside yakorewe Abatutsi mu 1994",
+      "Good Friday": "Umunsi wa Gatanu Mutagatifu",
+      "Independence Day": "Umunsi w'Ubwigenge",
+      "Independence Day observed": "Umunsi w'Ubwigenge (yizihijwe)",
+      "Labor Day": "Umunsi Mukuru w'Umurimo",
+      "Labor Day observed": "Umunsi Mukuru w'Umurimo (yizihijwe)",
+      "Liberation Day": "Umunsi wo Kwibohora",
+      "Liberation Day observed": "Umunsi wo Kwibohora (yizihijwe)",
+      "National Heroes' Day": "Umunsi w'Intwari",
+      "National Heroes' Day observed": "Umunsi w'Intwari (yizihijwe)",
+      "New Year": "Ubunani",
+      "New Year observed": "Umwaka mushya wizihijwe",
+      "Umuganura Day": "Umunsi w'Umuganura"
+    }
+  }
+}

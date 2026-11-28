@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "lang": "fr",
+  "tentativeSuffix": " (provisoire)",
+  "dayOffPrefix": "Jour de congé pour ",
+  "global": {},
+  "countries": {
+    "DJ": {
+      "Arafat Day": "Journée Arafat",
+      "Eid al-Adha": "Eid al-Adha deuxième jour",
+      "Eid al-Adha Holiday": "Eid al-Adha deuxième jour",
+      "Eid al-Fitr": "Eid al-Fitr deuxième jour",
+      "Eid al-Fitr Holiday": "Eid al-Fitr deuxième jour",
+      "Independence Day": "Fête de l'indépendance",
+      "Independence Day Holiday": "Fête de l'indépendance deuxième jour",
+      "Isra and Miraj": "Al Isra et Al Mirague",
+      "Labor Day": "Fête du travail",
+      "Milad un Nabi": "Milad un Nabi",
+      "Muharram": "Mouharram",
+      "New Year": "Nouvel an",
+      "Ramadan Start": "Début du Ramadan"
+    },
+    "NE": {
+      "Anniversary of CNSP Coup": "Anniversaire du coup d'État du CNSP",
+      "Christmas Day": "Noël",
+      "Concord Day": "Fête nationale de la Concorde",
+      "Day of Refoundation": "Jour de la Refondation",
+      "Easter Monday": "Lundi de Pâques",
+      "Eid al-Adha": "Tabaski",
+      "Eid al-Adha Holiday": "Lendemain de la Tabaski",
+      "Eid al-Fitr": "Korité",
+      "Eid al-Fitr Holiday": "Korité",
+      "Father's Day": "Fête des pères",
+      "Labour Day": "Fête du Travail",
+      "Lailat al-Qadr": "Laylat al-Qadr",
+      "Muharram": "Mouharram",
+      "New Year": "Jour de l'An",
+      "Nigerien Independence Day": "L'anniversaire de la proclamation de l'indépendance",
+      "Nigerien Republic Day": "Fête de la République nigérienne",
+      "Ramadan Start": "Début du Ramadan",
+      "The Prophet's Birthday": "Mouloud"
+    }
+  }
+}

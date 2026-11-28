@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "lang": "ms",
+  "tentativeSuffix": " (jangkaan)",
+  "dayOffPrefix": "Cuti sempena ",
+  "global": {},
+  "countries": {
+    "BN": {
+      "Chinese New Year": "Tahun Baru Cina",
+      "Christmas Day": "Hari Natal",
+      "Christmas Day observed": "Hari Natal (diperhatikan)",
+      "Eid al-Adha": "Hari Raya Aidil Adha",
+      "Eid al-Adha observed": "Hari Raya Aidil Adha (diperhatikan, anggaran)",
+      "Eid al-Fitr": "Hari Raya Aidil Fitri",
+      "Eid al-Fitr Holiday": "Hari Raya Aidil Fitri",
+      "Eid al-Fitr Holiday observed": "Hari Raya Aidil Fitri (diperhatikan, anggaran)",
+      "Eid al-Fitr observed": "Hari Raya Aidilfitri disambut",
+      "Isra and Mi'raj": "Israk dan Mikraj",
+      "Isra and Mi'raj observed": "Israk dan Mikraj (diperhatikan, anggaran)",
+      "Maulidur Rasul": "Maulidur Rasul",
+      "Maulidur Rasul observed": "Maulidur Rasul observed",
+      "Muharram (Muslim New Year)": "Awal Tahun Hijrah",
+      "National Day": "Hari Kebangsaan",
+      "New Year's Day": "Awal Tahun Masihi",
+      "Nuzul Al-Qur'an": "Nuzul Al-Qur'an",
+      "Nuzul Al-Qur'an observed": "Nuzul Al-Qur'an diperhatikan",
+      "Ramadan begins": "Hari Pertama Berpuasa",
+      "Ramadan begins observed": "Hari Pertama Berpuasa (diperhatikan, anggaran)",
+      "Royal Brunei Armed Forces Day": "Hari Angkatan Bersenjata Diraja Brunei",
+      "Sultan's Birthday": "Hari Keputeraan KDYMM Sultan Brunei",
+      "Sultan's Birthday observed": "Hari Keputeraan KDYMM Sultan Brunei (diperhatikan)"
+    }
+  }
+}

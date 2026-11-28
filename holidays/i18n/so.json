@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "lang": "so",
+  "tentativeSuffix": " (qiyaas)",
+  "dayOffPrefix": "Maalin fasax: ",
+  "global": {},
+  "countries": {
+    "SO": {
+      "Ashura": "Caashuuraa",
+      "Eid al-Adha": "Ciidul Adxa",
+      "Eid al-Adha Holiday": "Ciidul Adxaa Fasaxa",
+      "Eid al-Fitr": "Ciidul Fitri",
+      "Eid al-Fitr Holiday": "Fasaxa Ciidul Fidriga",
+      "Independence Day": "Maalinta Xorriyadda",
+      "Isra and Mi'raj": "Isra iyo Micraaj",
+      "May Day": "Maalinta May",
+      "Muharram": "Muxaram",
+      "New Year": "Maalinta Sannadka Cusub",
+      "Ramadan Start": "Ramadaan Bilaw",
+      "Republic Day": "Maalinta Jamhuuriyadda",
+      "Restoration of Somaliland Sovereignty": "Soo celinta Qaranimada Somaliland",
+      "Restoration of Somaliland Sovereignty Holiday": "Soo celinta Maalinta Qaranimada Somaliland",
+      "The Prophet's Birthday": "Mowliidka Nebiga"
+    }
+  }
+}

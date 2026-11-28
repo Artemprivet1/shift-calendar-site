@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "lang": "ky",
+  "tentativeSuffix": " (болжолдуу)",
+  "dayOffPrefix": "Дем алыш күнү: ",
+  "global": {},
+  "countries": {
+    "KG": {
+      "April People's Revolution Day": "Апрель элдик революция күнү",
+      "Constitution Day Holiday": "Конституция күнү майрамы",
+      "Constitution Day of the Kyrgyz Republic": "Кыргыз Республикасынын Конституция күнү",
+      "Days of History and Memory of Ancestors": "Тарых жана ата-бабаларды эскерүү күндөрү",
+      "Days of History and Memory of Ancestors Holiday": "Тарых күндөрү жана ата-бабаларды эскерүү майрамы",
+      "Defender of the Fatherland Day": "Ата Мекенди коргоочулар күнү",
+      "Election Day": "Шайлоо күнү",
+      "Independence Day of the Kyrgyz Republic": "Кыргыз Республикасынын Көз карандысыздыгынын күнү",
+      "International Women's Day": "Аялдардын эл аралык күнү",
+      "International Women's Day observed": "Аялдардын эл аралык күнү белгиленди",
+      "Kurman Ait": "Курман айт",
+      "May Day": "Биринчи Май",
+      "May Day Holiday": "Май каникулдары",
+      "New Year": "Жаңы жыл",
+      "New Year Holiday": "Жаңы жылдык каникулдар",
+      "Nooruz National Holiday": "Элдик Нооруз майрамы",
+      "Orozo Ait": "Орозо айт",
+      "Orthodox Christmas Day": "Ыйса Пайгамбардын туулган күнү",
+      "Ramadan Start": "Рамазан башталышы",
+      "Victory Day": "Жеңиш күнү",
+      "Victory Day Holiday": "Жеңиш майрамы"
+    }
+  }
+}

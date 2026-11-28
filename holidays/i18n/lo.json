@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "lang": "lo",
+  "tentativeSuffix": " (ຄາດຄະເນ)",
+  "dayOffPrefix": "ວັນພັກຊົດເຊີຍ: ",
+  "global": {},
+  "countries": {
+    "LA": {
+      "Children's Day": "ວັນເດັກນ້ອຍ",
+      "International Women's Day": "ວັນແມ່ຍິງສາກົນ",
+      "Labor Day": "ວັນກຳມະກອນສາກົນ",
+      "Lao New Year": "ບຸນປີໃໝ່ລາວ",
+      "Lao New Year Holiday": "ບຸນປີໃໝ່ລາວ",
+      "Lao Women Union's Day (Women Only)": "ວັນສະຫະພັນແມ່ຍິງລາວ (ແມ່ຍິງເທົ່ານັ້ນ)",
+      "National Day": "ວັນຊາດ",
+      "New Year's Day": "ວັນປີໃໝ່ສາກົນ"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "lang": "mn",
+  "tentativeSuffix": " (урьдчилсан)",
+  "dayOffPrefix": "Нөхөн амралтын өдөр: ",
+  "global": {},
+  "countries": {
+    "MN": {
+      "Capital City Day": "Нийслэлийн өдөр",
+      "Children's Day": "Хүүхдийн баяр",
+      "Constitution Day": "Үндсэн хуулийн өдөр",
+      "Elders' Day": "Ахмадын баяр",
+      "Family Day": "Гэр бүлийн өдөр",
+      "Genghis Khan Day": "Их Эзэн Чингис хааны өдөр",
+      "Great Buddha Day": "Бурхан багшийн Их дүйчин өдөр",
+      "Health Day": "Эрүүл мэндийн өдөр",
+      "Human Rights Day": "Хүний эрхийн өдөр",
+      "Independence Day": "Үндэсний эрх чөлөө, тусгаар тогтнолоо сэргээсний баярын өдөр",
+      "Intellectual Property Day": "Оюуны өмчийн өдөр",
+      "International Women's Day": "Олон улсын эмэгтэйчүүдийн өдөр",
+      "Naadam Holiday (National Day Holiday)": "Наадмын баяр (Үндэсний их баяр наадам)",
+      "Naadam Holiday (National Day)": "Наадмын баяр (Үндэсний баяр)",
+      "New Year": "Шинэ жил",
+      "Patriots' Day": "Эх орончдын өдөр",
+      "Political Flag Day": "Улс төрийн далбааны өдөр",
+      "Repression Victims' Day": "Хэлмэгдэгсдийн өдөр",
+      "Republic Day": "Бүгд Найрамдах Улс тунхагласан өдөр",
+      "Soldiers' Day": "Цэргүүдийн өдөр",
+      "Tsagaan Sar": "Цагаан сар",
+      "Tsagaan Sar Holiday": "Цагаан сарын баяр",
+      "Valentine's Day": "Гэгээн Валентины өдөр",
+      "Working Day for Tsagaan Sar Holiday": "Цагаан сарын баярын ажлын өдөр",
+      "Youths Day": "Залуучуудын өдөр"
+    }
+  }
+}

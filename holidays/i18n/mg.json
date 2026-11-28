@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "lang": "mg",
+  "tentativeSuffix": " (tombanana)",
+  "dayOffPrefix": "Andro tsy fiasana: ",
+  "global": {},
+  "countries": {
+    "MG": {
+      "All Saints' Day": "Fetin'ny olo-masina",
+      "Ascension Day": "Fiakaran'ny Jesosy kristy tany an-danitra",
+      "Assumption of Mary": "Fiakaran'ny Masina Maria tany an-danitra",
+      "Christmas Day": "Fetin'ny noely",
+      "Easter Monday": "Alatsinain'ny paska",
+      "Easter Sunday": "Fetin'ny paska",
+      "Eid al-Adha": "Eid al-Adha",
+      "Eid al-Fitr": "Eid al-Fitr",
+      "French President Visit Holiday": "Nitsidika ny fialan-tsasatra ny filoha frantsay",
+      "Independence Day": "Fetin'ny fahaleovantena",
+      "International Women's Day": "Fetin'ny vehivavy",
+      "Labor Day": "Fetin'ny asa",
+      "Martyrs' Day": "Fetin'ny mahery fo",
+      "National Day of Mourning": "Fetim-pirenena fisaonana",
+      "New Year's Day": "Taom-baovao",
+      "New Year's Eve": "Réveillon",
+      "Ramadan Start": "Manomboka ny Ramadany",
+      "September 25 Holiday": "Fetin'ny 25 Septambra",
+      "Whit Monday": "Alatsinain'ny pentekosta",
+      "Whit Sunday": "Alahady kely"
+    }
+  }
+}

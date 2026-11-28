@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "lang": "uz",
+  "tentativeSuffix": " (taxminiy)",
+  "dayOffPrefix": "Dam olish kuni: ",
+  "global": {},
+  "countries": {
+    "UZ": {
+      "Constitution Day": "Oʻzbekiston Respublikasi Konstitutsiyasi kuni",
+      "Defenders of the Motherland Day": "Vatan himoyachilari kuni",
+      "Eid al-Adha": "Qurbon hayit",
+      "Eid al-Adha Holiday": "Iyd al-Adha bayrami",
+      "Eid al-Fitr": "Roʻza hayit",
+      "Eid al-Fitr Holiday": "Roʻza hayit (koʻchirilgan)",
+      "Independence Day": "Mustaqillik kuni",
+      "Independence Day Holiday": "Mustaqillik bayrami",
+      "International Women's Day": "Xotin-qizlar kuni",
+      "New Year": "Yangi yil",
+      "New Year Holiday": "Yangi yil bayrami",
+      "Nowruz": "Navroʻz bayrami",
+      "Ramadan Start": "Ramazon boshlanishi",
+      "Remembrance Day": "Xotira kuni",
+      "Teachers Day": "Oʻqituvchi va murabbiylar kuni"
+    }
+  }
+}

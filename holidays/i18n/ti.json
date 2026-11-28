@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "lang": "ti",
+  "tentativeSuffix": " (ግምታዊ)",
+  "dayOffPrefix": "ናይ ዕረፍቲ መዓልቲ: ",
+  "global": {},
+  "countries": {
+    "ER": {
+      "Christmas Day": "መዓልቲ ልደት",
+      "Commencement Day of Eritrean Armed Struggle": "መዓልቲ ምጅማር ዕጥቃዊ ቃልሲ ኤርትራ",
+      "Coptic Easter": "ፋሲካ",
+      "Coptic Good Friday": "ዓርቢ ስቅለት",
+      "Eid al-Adha": "ዒድ ኣልኣድሓ (ግምት)",
+      "Eid al-Fitr": "ዒድ ኣልፈጥር (ግምት)",
+      "Geez New Year": "ሓድሽ ዓመት ግእዝ",
+      "Independence Day": "መዓልቲ ናጽነት",
+      "International Workers' Day": "ዓለማዊ መዓልቲ ሰራሕተኛታት",
+      "Martyrs' Day": "መዓልቲ ስውኣት",
+      "Meskel": "መስቀል",
+      "New Year": "ሓዲሽ ዓመት",
+      "Orthodox Christmas Day": "ልደት",
+      "Ramadan Start": "ሮሞዳን ጀምር",
+      "The Prophet's Birthday": "መውሊድ (ግምት)",
+      "Timket": "ቲምከት።",
+      "Women's Day": "መዓልቲ ኣነስቲ"
+    }
+  }
+}
