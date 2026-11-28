@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-25T21:00:25Z",
+  "updatedAt": "2026-11-28T18:20:49Z",
   "totalCountries": 198,
-  "totalHolidays": 3839,
+  "totalHolidays": 7799,
   "countries": {
     "AD": {
       "file": "AD.json",
@@ -761,8 +761,8 @@
     },
     "RU": {
       "file": "RU.json",
-      "sha256": "82b0999db9270a811437d8efbfa9e00e288a3c2c64c6031e3bf446cd534c9dc2",
-      "holidayCount": 816
+      "sha256": "4091b1a74be75fa3558af7f5a5262716c7115c31247ee797889ea3ef561c8730",
+      "holidayCount": 4776
     },
     "RW": {
       "file": "RW.json",
