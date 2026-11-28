@@ -1,138 +1,138 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-28T21:42:46Z",
+  "updatedAt": "2026-11-28T21:02:02Z",
   "totalCountries": 198,
-  "totalHolidays": 41100,
+  "totalHolidays": 8154,
   "countries": {
     "AD": {
       "file": "AD.json",
-      "sha256": "b16930e17a09fb32f415d3cf4388e3d258dd863984c2dbe2aad976ef2ea9d7c6",
-      "holidayCount": 168
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "AE": {
       "file": "AE.json",
-      "sha256": "a78fe56da0331d4831af03612e1a96fc000033b854ce43dd3fac4d6445bd2e2b",
-      "holidayCount": 148
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "AF": {
       "file": "AF.json",
-      "sha256": "1fe857fc20d8c258b6d1c386aa009002b918e2edf5ec12a5f8ed179ee74a76b8",
-      "holidayCount": 172
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "AG": {
       "file": "AG.json",
-      "sha256": "5a8d7be8861355788a40064b724891af26f3bbe0bd01c4dc7e09da6fa74c1e1f",
-      "holidayCount": 147
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "AL": {
       "file": "AL.json",
-      "sha256": "abbf1f6072c9ece55483125f764efcb04efcf7b2e02be78b97c5b1ddecdd213e",
-      "holidayCount": 248
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "AM": {
       "file": "AM.json",
-      "sha256": "db4ce8e978936c8ebccf8ad70a5e5133619842707cc578e5d3ab92cf33f90418",
-      "holidayCount": 155
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "AO": {
       "file": "AO.json",
-      "sha256": "cd7a1951262a98870ebb83119f42240b65a7e4de19a404a6dc059705c958ff43",
-      "holidayCount": 194
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "AR": {
       "file": "AR.json",
-      "sha256": "fd0e908c1ea7fd11b60216ed2980852875b84cfd32467b99cbb1fa41e87186d5",
-      "holidayCount": 211
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "AT": {
       "file": "AT.json",
-      "sha256": "ae64d2a34991a25fb701b30459efd7d9a73b2cba60eb4531b58f15eba778eef0",
-      "holidayCount": 156
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "AU": {
       "file": "AU.json",
-      "sha256": "b0289c4669e68a10dcae19a1a83c5acee20d23a29d32004639ee8aed4eef0181",
-      "holidayCount": 84
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "AZ": {
       "file": "AZ.json",
-      "sha256": "f8a80e84d90e0ea3dc47683f5d3dc21c39c6fb5c4f0c7381d22fd6688c40a538",
-      "holidayCount": 316
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BA": {
       "file": "BA.json",
-      "sha256": "1a655f3be91e5432c2ed4109dfc20c00a61a520b89042e63b2b37af8c240548a",
-      "holidayCount": 121
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BB": {
       "file": "BB.json",
-      "sha256": "d7a4951703aeda5d6fb4755fdabc4ccfee2ceb5a381ce9039a5241cbbb2cdcd2",
-      "holidayCount": 158
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BD": {
       "file": "BD.json",
-      "sha256": "b8914b418f4f010f306530ed7ae3f5c6ff41e08ceb5b6ccf509d0a801d6e00b7",
-      "holidayCount": 222
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BE": {
       "file": "BE.json",
-      "sha256": "fbf1b8e63ef374e580362871a01664bec8dbb5d04ac3e6296e3c6ea0fbd528b1",
-      "holidayCount": 144
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BF": {
       "file": "BF.json",
-      "sha256": "38dd88f6998b5eefe65755395004915d655400c30640436443e606941b2a54be",
-      "holidayCount": 194
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BG": {
       "file": "BG.json",
-      "sha256": "242c77de61883b4d191d4240f2a9da65d2c4345725ef774be52b19ae25cc32a8",
-      "holidayCount": 203
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BH": {
       "file": "BH.json",
-      "sha256": "95b420b16e7589d845b7ffe4fc4eab339b9ee2f1ad7e573d9a555b62762a7c03",
-      "holidayCount": 171
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BI": {
       "file": "BI.json",
-      "sha256": "0fdc0221f7e1af7a580d95e689cc5829b79d004bc8c348af451243121ca4b152",
-      "holidayCount": 191
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BJ": {
       "file": "BJ.json",
-      "sha256": "c05fc262de12f88d1290222704e37793cc4c9eb902e8b5e51fe21dd925ee69a2",
-      "holidayCount": 169
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BN": {
       "file": "BN.json",
-      "sha256": "274a06a100bedf693d7371718913ce876bc08b1f482d0f4356712a799d6f3edc",
-      "holidayCount": 237
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BO": {
       "file": "BO.json",
-      "sha256": "30226753ea753ef4e96587e4669ad50b2b0a979b4eaee89eed6e6241056dce17",
-      "holidayCount": 151
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BR": {
       "file": "BR.json",
-      "sha256": "b6307862f080a59c437d2e9e97d211d1596d5918229c6bcd8e22032728889a56",
-      "holidayCount": 120
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BS": {
       "file": "BS.json",
-      "sha256": "8a3d32c43067a641cf3f96b359dd5b01786ce82050d5911e023a9418a7496554",
-      "holidayCount": 143
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BT": {
       "file": "BT.json",
-      "sha256": "c3d6413821c7c40f01b0c2c3768dae7ec311b17ffe42432af0b861becf490a29",
-      "holidayCount": 215
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BW": {
       "file": "BW.json",
-      "sha256": "63f4f1040859b68ab18cf42a8449ad916daed4c97733e5a15a6e3ae03353e2f1",
-      "holidayCount": 185
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BY": {
       "file": "BY.json",
@@ -141,278 +141,278 @@
     },
     "BY_BE": {
       "file": "BY_BE.json",
-      "sha256": "91b18d79f43dcdc1ce891e15f1de189344602b304da4102a685877b548b65b96",
-      "holidayCount": 149
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "BZ": {
       "file": "BZ.json",
-      "sha256": "21700fb448e029aa8089f3177eca9b62b279f8aafa36476c508d8c35862571b5",
-      "holidayCount": 168
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CA": {
       "file": "CA.json",
-      "sha256": "b2f17215bfdce0aa9b997e6f96716c5e33320f4b3eae36b3ce08be5f99e2cda9",
-      "holidayCount": 66
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CD": {
       "file": "CD.json",
-      "sha256": "6888df76149ead402ac0a92ea2d3b54c77c89c7ee962e307b63c6825dd98ce94",
-      "holidayCount": 148
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CF": {
       "file": "CF.json",
-      "sha256": "226a3c5b044734905e0b4fc0c603ee151f4639a848972bcfa62b44acf8e5b052",
-      "holidayCount": 169
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CG": {
       "file": "CG.json",
-      "sha256": "0b7fe33a1562033550fcaf0979ee75ec9f604b6bb733cddf087e2c2f678ebb6a",
-      "holidayCount": 120
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CH": {
       "file": "CH.json",
-      "sha256": "0145d175edf8a7164d18348bcde8088280f6d8bdd044b8bf561a082bd74fd663",
-      "holidayCount": 48
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CL": {
       "file": "CL.json",
-      "sha256": "4679c9509953953f2a5a483724292d7862dabb33c53dafbb25721a2d60d04c67",
-      "holidayCount": 198
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CM": {
       "file": "CM.json",
-      "sha256": "49236c23079a509d548e4a50421fda8a5dde89bd2691fb9a005f3e4e0f3d4374",
-      "holidayCount": 148
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CN": {
       "file": "CN.json",
-      "sha256": "476b130995070f5698940f8b56489af4fdeeb43d0b5b31998caa62e01c09a5b4",
-      "holidayCount": 207
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CO": {
       "file": "CO.json",
-      "sha256": "41366560f96a286f3a318d9c945dc5d28fc7acc0e662058157a7bc96e7b5831d",
-      "holidayCount": 227
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CR": {
       "file": "CR.json",
-      "sha256": "00ed5c0b394dcf7def2ad31f5f875a7b8cc97c8a96c8a78e2992cecea3dfd2e2",
-      "holidayCount": 108
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CU": {
       "file": "CU.json",
-      "sha256": "5f663879ec3488ec281514c7b90fb17e02f86719070975f4a55195864eb6f974",
-      "holidayCount": 123
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CV": {
       "file": "CV.json",
-      "sha256": "4d1c61f12b8220c5605505816b1f250ebc83baffa5169360c9f95862be5c5b8c",
-      "holidayCount": 144
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CY": {
       "file": "CY.json",
-      "sha256": "67f421656532f120055dce4c255e4fd4a8cfacb3bfb76dc57570321bcdb10e04",
-      "holidayCount": 180
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "CZ": {
       "file": "CZ.json",
-      "sha256": "cc1b8cf3655c09f7ae8abcb51b6063ea8e9b58d78556a42337a9320d41038ce5",
-      "holidayCount": 168
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "DE": {
       "file": "DE.json",
-      "sha256": "1b7f99ebfc17b350dcaf832bc9d5ace08787799806a6f480996f07622100f61b",
-      "holidayCount": 108
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "DJ": {
       "file": "DJ.json",
-      "sha256": "7564eea575afd7f2419788ba7c474260dd64a3839890e9ec5c61f330df898374",
-      "holidayCount": 159
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "DK": {
       "file": "DK.json",
-      "sha256": "5b591116c2deff1359456016e08b6a6f04e6263b849667223cfcfbc063487398",
-      "holidayCount": 120
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "DM": {
       "file": "DM.json",
-      "sha256": "6a1993f89ab5ae2326204304812888f9d4441f1eee48210f943b39cf8e8fa1e4",
-      "holidayCount": 151
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "DO": {
       "file": "DO.json",
-      "sha256": "9583eec54e4738b1e3e34fb02ac588f6855d3da61bcc159f58bf401a458399f9",
-      "holidayCount": 144
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "DZ": {
       "file": "DZ.json",
-      "sha256": "6b56f72c0f50de2154daf07c982f36e70003055f42b5d23692135bb5f444478a",
-      "holidayCount": 171
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "EC": {
       "file": "EC.json",
-      "sha256": "cbe100ba1f8531d5a46035de07a427845f41835b68833e6da392f16525049a8a",
-      "holidayCount": 182
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "EE": {
       "file": "EE.json",
-      "sha256": "4f4c992feb9d5491d6d5ed7f0039bf32bc394a64876879b5145cf44842d5ba4e",
-      "holidayCount": 144
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "EG": {
       "file": "EG.json",
-      "sha256": "9590927dc480b5368597514625e0f2b34a148de1b268a31babd952c928ff0259",
-      "holidayCount": 194
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "ER": {
       "file": "ER.json",
-      "sha256": "dd2da1dbcc73608bbabd7ff158dd6a7b05c1f10a070e8622dd19164b0ddc458b",
-      "holidayCount": 181
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "ES": {
       "file": "ES.json",
-      "sha256": "8182378fec515a7f296f51b566b0f3d34b429b063bfb6adbab7cf541fd3bc7b1",
-      "holidayCount": 107
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "ET": {
       "file": "ET.json",
-      "sha256": "fd52d310fd8a45504cfb615059970d5e6c0dd602dc1e9fa1b407f0a03c86ab0e",
-      "holidayCount": 145
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "FI": {
       "file": "FI.json",
-      "sha256": "1741e422c877be49e76e5a58f0ae72cdcc0e6b7238d83acf70ffc6f622c8b17c",
-      "holidayCount": 180
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "FJ": {
       "file": "FJ.json",
-      "sha256": "8076579b25cc53be63a1ab8b1c002fe326429c31cfd271df8b331794f2e1acfd",
-      "holidayCount": 149
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "FM": {
       "file": "FM.json",
-      "sha256": "a4bf91532d2a2b0c8b8377c463fc0e2888e07854063bf49b768771f5dcdf9297",
-      "holidayCount": 123
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "FR": {
       "file": "FR.json",
-      "sha256": "810723f96003e29bb4bf68013637133348164bfb074ba657d724bef7da36ec8c",
-      "holidayCount": 132
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "GA": {
       "file": "GA.json",
-      "sha256": "99dc47f72cd7e72dbff54e3937f890fef1021f1f7eceba0495fa812d2470b698",
-      "holidayCount": 197
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "GB": {
       "file": "GB.json",
-      "sha256": "64d557afb0077f40d178685662418dda184aaad9bc3d3746e1974c104814b8d2",
-      "holidayCount": 81
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "GD": {
       "file": "GD.json",
-      "sha256": "5fe0856111bc3e95c384a2f6a5c9d04ba735d1f06c75eefb7f9988c3a78fffa7",
-      "holidayCount": 180
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "GE": {
       "file": "GE.json",
-      "sha256": "a76d15e3ac1cf0011797e0a6aa92b334ebce92c0787bab152f4604baaff2d36b",
-      "holidayCount": 217
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "GH": {
       "file": "GH.json",
-      "sha256": "88a7516aa060011b82d8c3e33d5cb5f9a45df680605c9a9cf9c1e86139993739",
-      "holidayCount": 175
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "GM": {
       "file": "GM.json",
-      "sha256": "875d617099b017dde5cfb88a6573331c97ccd67d050a1379d48eb75913b99dc2",
-      "holidayCount": 252
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "GN": {
       "file": "GN.json",
-      "sha256": "10eebb2bb57830ba953eca2e69dc02710f2c75284e2c6d9b411a4bca0c6081e2",
-      "holidayCount": 149
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "GQ": {
       "file": "GQ.json",
-      "sha256": "69efe244584f97fb5a7a8ee6fd72abb8a7e127f1d06ecd223a40c9a529aa1534",
-      "holidayCount": 182
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "GR": {
       "file": "GR.json",
-      "sha256": "55544da127bb5ae942dab769c3fbd9352297dd73db5a83e788f3613d802d5521",
-      "holidayCount": 147
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "GT": {
       "file": "GT.json",
-      "sha256": "7fef0cde61339e324906974b68f5f0a53c1fc4fda6b3470c7e2ef8bef7d490a0",
-      "holidayCount": 132
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "GW": {
       "file": "GW.json",
-      "sha256": "088285c5a1cea095e500d20f11b40b70a7e9ade1c33b6f4d2b9ed14d7c99c166",
-      "holidayCount": 133
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "GY": {
       "file": "GY.json",
-      "sha256": "8fd109173e0d8935092899de67c6dad6ce6d128d78d4e76d2b0fdc536c242036",
-      "holidayCount": 197
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "HK": {
       "file": "HK.json",
-      "sha256": "8270aa7524637aa4969a2a413e30f698e5d7cbe775a214ee50e56ce6fc432472",
-      "holidayCount": 211
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "HN": {
       "file": "HN.json",
-      "sha256": "7e8fd70fa20775ce2a9a2f643f73ab4bc2ce8e5072234658daa1db76bd42e310",
-      "holidayCount": 132
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "HR": {
       "file": "HR.json",
-      "sha256": "b3725d8055e328832f225fbb1aec369de0ce35f0d054406e9ef2d448a7dd64d1",
-      "holidayCount": 168
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "HT": {
       "file": "HT.json",
-      "sha256": "a52e31459eb4598a99059bf22f5f157279704af3ed1757049117ddd3ffaa9ad6",
-      "holidayCount": 216
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "HU": {
       "file": "HU.json",
-      "sha256": "7accc268304fe1ec75aa4cfa8097264aadf4a5e7b891d5d9cc2a72145df6a5bf",
-      "holidayCount": 172
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "ID": {
       "file": "ID.json",
-      "sha256": "5e78524c2c00cf33a1653e3266dd5e55286771c6a1213e7fe4faabd2a8eeb911",
-      "holidayCount": 207
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "IE": {
       "file": "IE.json",
-      "sha256": "a856b81dc8b6533f00004bd8739e43d0daedf429f69f020aacc6a9af334b1718",
-      "holidayCount": 120
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "IL": {
       "file": "IL.json",
-      "sha256": "0f48051017f8c312d30de9d1580e56caf3fb1ee28771ee3b247634b8609ae0c0",
-      "holidayCount": 108
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "IN": {
       "file": "IN.json",
-      "sha256": "ba43d5ae402f2d7e8c75d239d8a1d15d2e49f60cfed2a9cbb53266d43067545a",
-      "holidayCount": 217
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "IN_HI": {
       "file": "IN_HI.json",
-      "sha256": "25035335598f9a1d5cde26e8d9ff5cfcfbca8a98792d42b80bb814460ff0b687",
-      "holidayCount": 217
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "IQ": {
       "file": "IQ.json",
-      "sha256": "6d882acd8522a7a028ce75068b4dfe1fda9df97151ffb581dd98615c233f90ad",
-      "holidayCount": 195
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "IR": {
       "file": "IR.json",
@@ -421,73 +421,73 @@
     },
     "IS": {
       "file": "IS.json",
-      "sha256": "6f459fb63790fc41ed194ab87c932d5b130345fa8a9dfd9f53420d43d9412ede",
-      "holidayCount": 168
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "IT": {
       "file": "IT.json",
-      "sha256": "7de2c8e26c9e6f5f3b594c5544ff53b4cce8bcee96872406dd07f5900d0d560d",
-      "holidayCount": 167
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "JM": {
       "file": "JM.json",
-      "sha256": "d85a3f6ce38794ade789d5a61aa4cff975beb0b5a57a371d391fc28dafc4d326",
-      "holidayCount": 129
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "JO": {
       "file": "JO.json",
-      "sha256": "1b0d8b2216b669435fed17ed1e8e4e4c15aee65ad2cd4d13652b4f58b893fc27",
-      "holidayCount": 172
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "JP": {
       "file": "JP.json",
-      "sha256": "05bc93220fe280f3b6fde0d72d5f722482b60c6483e90c63b560851bd9de1fbb",
-      "holidayCount": 215
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "KE": {
       "file": "KE.json",
-      "sha256": "73ddddeab6439b6b6cb0dcefb6df92ff4b0b7ffe42a33291969598be35e97766",
-      "holidayCount": 148
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "KG": {
       "file": "KG.json",
-      "sha256": "65e3224f5bf2e34e849bd697e9bf5eb5901ebd05bb8a1dabc3a88e6058dea1b8",
-      "holidayCount": 251
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "KH": {
       "file": "KH.json",
-      "sha256": "7404b39b0a2028b6b5ffb8c38ec7d6244d9f2750f8de5a2c9dc392eaccfbc872",
-      "holidayCount": 264
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "KI": {
       "file": "KI.json",
-      "sha256": "0ee35a5aa2cdc12b5152afa70866a97ebcd7a937b1692a34c8231fc44aa66f3d",
-      "holidayCount": 188
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "KM": {
       "file": "KM.json",
-      "sha256": "0c5c814480a0ae8af9c15afafb6b6464532d3fc9d7f63557e7d77fb47a0f4359",
-      "holidayCount": 173
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "KN": {
       "file": "KN.json",
-      "sha256": "d8e4b9c140b3e9a7dbe128672225325b4e8a79203cc9192717fccb206089e25f",
-      "holidayCount": 154
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "KP": {
       "file": "KP.json",
-      "sha256": "7d559f7c530b5459a17c70191f43cc943d6a07c75b1d33f160439371a655e89c",
-      "holidayCount": 264
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "KR": {
       "file": "KR.json",
-      "sha256": "397cfd37127bb8286a88337661ab5a2687f2d5b3d92e75a83e3a80f280ea5d01",
-      "holidayCount": 255
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "KW": {
       "file": "KW.json",
-      "sha256": "9401a0acc5e0502f09edc7d7fb7736d38388cf2005b9206f88392e958a595221",
-      "holidayCount": 160
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "KZ": {
       "file": "KZ.json",
@@ -496,268 +496,268 @@
     },
     "LA": {
       "file": "LA.json",
-      "sha256": "075a93bdb735acbbc0d29ff1923f127aa115fb50220b992d0e65624e75187746",
-      "holidayCount": 108
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "LB": {
       "file": "LB.json",
-      "sha256": "c058db645b98473293a9ca0c68e86d7c2a2cbc6f4865399ce613f8b32be3714a",
-      "holidayCount": 231
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "LC": {
       "file": "LC.json",
-      "sha256": "a1adac764e80021c428a928a44a01cfb44fc33c536861fe0a19ce9780ff064ae",
-      "holidayCount": 168
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "LI": {
       "file": "LI.json",
-      "sha256": "f9e20d028292709bb55c7de31552bf3725a59a8bf6b922d2d08d0c4794988735",
-      "holidayCount": 204
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "LK": {
       "file": "LK.json",
-      "sha256": "a301e7fecc69d43d5adc92e63a0879d4dfc94ecc7845d1827bf44112689588b5",
-      "holidayCount": 54
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "LR": {
       "file": "LR.json",
-      "sha256": "469da7135a895df134003959a913ccaf12579c0c45ae4f4523327573ce0f5b3f",
-      "holidayCount": 132
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "LS": {
       "file": "LS.json",
-      "sha256": "29aa7d271fba60fb5f521d07c93620143d59f976ef80ce9f75da5cf049c12d35",
-      "holidayCount": 132
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "LT": {
       "file": "LT.json",
-      "sha256": "c208b200e5524577d1b8c2bc6d430d2a732e781fb006e05fffcbd9ff13d2533b",
-      "holidayCount": 192
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "LU": {
       "file": "LU.json",
-      "sha256": "dc267f080a81c96a290676479579e426c88297a67deaff8cbe73ffe8e1728682",
-      "holidayCount": 132
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "LV": {
       "file": "LV.json",
-      "sha256": "06b3f909c1e88596c22abd3a4936ada3ad6587cb1875dc0b8e91960b1504dbce",
-      "holidayCount": 204
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "LY": {
       "file": "LY.json",
-      "sha256": "b66c806722261c3e8d0b0e0d6dda656e6737a85356e10c4aaebc1f57528d7a7a",
-      "holidayCount": 183
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MA": {
       "file": "MA.json",
-      "sha256": "3ea3189addf3f1de3df078943ba75f466255dcf53445abcb2a04225de22d7846",
-      "holidayCount": 217
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MC": {
       "file": "MC.json",
-      "sha256": "d751e5214729017aac4685d0a55aea5244a5765ef7ee4369656b6a4fc1d6521f",
-      "holidayCount": 153
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MD": {
       "file": "MD.json",
-      "sha256": "4f9f0baef018b2078b759147cdb59d8d4af62c62ab613d859d08bdb33ebaf66a",
-      "holidayCount": 168
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "ME": {
       "file": "ME.json",
-      "sha256": "501369ffd6b547cd526cba2495fe8b05c00fc46cb5c4befb7e2763a6be869907",
-      "holidayCount": 122
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MG": {
       "file": "MG.json",
-      "sha256": "9097ee8ae0f04aabae336d1b5200617facc703a54b46bee5b512f5a31a571eb7",
-      "holidayCount": 192
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MH": {
       "file": "MH.json",
-      "sha256": "0c3d6b41d6bdfe2f11e0a8a7162a1e79ce4d15a6e230f173beeca52e271db271",
-      "holidayCount": 139
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MK": {
       "file": "MK.json",
-      "sha256": "89e4f9878a9c642a93fdb6fea1276ad3623ed001465b056f38941bb6fdfe3d72",
-      "holidayCount": 145
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "ML": {
       "file": "ML.json",
-      "sha256": "e077522c26a1278bc87fbab041dd5aa9530be842d1f357d33626cfdf8e8cc2a5",
-      "holidayCount": 145
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MM": {
       "file": "MM.json",
-      "sha256": "b0164502ef5bceb4fc45d298ee20c1d0e4e9d5c3f4df6683fccb2e2cae8f9b14",
-      "holidayCount": 352
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MN": {
       "file": "MN.json",
-      "sha256": "e6599df5e9fcce2d32cce885ce286a8ec55a4c4d43d5b3e8c7ba92af59519156",
-      "holidayCount": 192
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MO": {
       "file": "MO.json",
-      "sha256": "c93178f0a2a866901938d78423d6f4e3057a6f75ef2862db898c3544bf17ed6b",
-      "holidayCount": 120
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MR": {
       "file": "MR.json",
-      "sha256": "cb355aef1d990c3a22de7f6cd8dae176b9343072e67c8a43a875b08ffec90d3c",
-      "holidayCount": 122
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MT": {
       "file": "MT.json",
-      "sha256": "216f742671e122cd46a042fd6bed583aa31a464716c12463adaba73861da62f3",
-      "holidayCount": 168
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MU": {
       "file": "MU.json",
-      "sha256": "fef530062fd339254829873f6507a9596790b5abe5f66f4ecdf01dfa58a347aa",
-      "holidayCount": 177
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MV": {
       "file": "MV.json",
-      "sha256": "ad71739ceba7761b47211d5cc5a563027f49bdfc4eacb3fe79cc9800ee87a2fd",
-      "holidayCount": 220
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MW": {
       "file": "MW.json",
-      "sha256": "fae956bcfce1da5c100cdafdd70e71002018edd92f2d3dfec67d1dab47627d58",
-      "holidayCount": 160
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MX": {
       "file": "MX.json",
-      "sha256": "0ae3f16b3a26b50b9e5295d53b6f35297f3101d3a828c9f7341f445a0424ec5a",
-      "holidayCount": 86
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MY": {
       "file": "MY.json",
-      "sha256": "a3b1aba2415a53cfffa3a3790f2d22fd5f113ede6cb9478a4895a53300a7f73d",
-      "holidayCount": 180
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "MZ": {
       "file": "MZ.json",
-      "sha256": "ee69af46611bcff2a6c621588386e4d33f64a6d990be32bb7e494be79d0597a9",
-      "holidayCount": 121
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "NA": {
       "file": "NA.json",
-      "sha256": "41363611e485a9342d9f644d4219b24fcdae5029cfbbd4654717e3a3db48e865",
-      "holidayCount": 174
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "NE": {
       "file": "NE.json",
-      "sha256": "354358162f025bd71ad0064e676cd7c3a3d82ec0b431c64b5865e04f078259e6",
-      "holidayCount": 189
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "NG": {
       "file": "NG.json",
-      "sha256": "5410cd39e4aea5158bfdc57103f24bec2e3550adfffd853c1a4dcdc92f917be0",
-      "holidayCount": 196
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "NI": {
       "file": "NI.json",
-      "sha256": "d4244edc3feecb31dcca0149320148baabc635348bf80456b085461f56b6667f",
-      "holidayCount": 120
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "NL": {
       "file": "NL.json",
-      "sha256": "161446604a0fe1a1d3d930c358a92eb814b1f5e5d205f5e6ce2b590d078dc72a",
-      "holidayCount": 123
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "NO": {
       "file": "NO.json",
-      "sha256": "b0bcb12fbb6798d05b4f917f47c41b3edd2feecd41deb5b6da7751ca35df2af4",
-      "holidayCount": 144
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "NP": {
       "file": "NP.json",
-      "sha256": "3965d7f188f594e316ba768a4ddd0e0e599db0a53dd75530d8d4d3937af9107a",
-      "holidayCount": 380
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "NR": {
       "file": "NR.json",
-      "sha256": "2d1618a6e5b656674818551ce4b7b7824d80a21da9e603f8b8416ffda3bd6d09",
-      "holidayCount": 207
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "NZ": {
       "file": "NZ.json",
-      "sha256": "3d174e44e4133beac266c7ea6c513599e0fd2577fe5a387068baa756f33810cd",
-      "holidayCount": 150
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "OM": {
       "file": "OM.json",
-      "sha256": "4cee0b08077996cc610774d94eaf3fa29db64b933aac186f30ac92e040b2cf04",
-      "holidayCount": 180
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "PA": {
       "file": "PA.json",
-      "sha256": "2862aaaef4cb2b5af35c08d3c3d38a3aed1a4ce5ec9bdc7dc3c7a6f425e333d7",
-      "holidayCount": 157
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "PE": {
       "file": "PE.json",
-      "sha256": "a71e86a113c9ea8607e9322269b4c7d6238a8fbd34170e4cb310f7353bcc069b",
-      "holidayCount": 204
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "PG": {
       "file": "PG.json",
-      "sha256": "909256e76ebc22e45d2e581d06d23f393c4b132c626dccd4d99da40208d18bb7",
-      "holidayCount": 142
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "PH": {
       "file": "PH.json",
-      "sha256": "1907f491689bfac51114d5de31eaf13f7c41a6cc01b2a03e3e1a57f7238782a8",
-      "holidayCount": 225
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "PK": {
       "file": "PK.json",
-      "sha256": "d4af5913d4534d3e0c29bec79840005b341229856bd184a34acd0d3a938e37a4",
-      "holidayCount": 195
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "PL": {
       "file": "PL.json",
-      "sha256": "f6497a7cd5c9b4fd3a82cdde430578ea0f009e3017051944bc3d5fc88a69e899",
-      "holidayCount": 168
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "PS": {
       "file": "PS.json",
-      "sha256": "ea6f193ded29352cbae982a4a217916a6e8a836ecce9b493da98d2764a61da27",
-      "holidayCount": 216
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "PT": {
       "file": "PT.json",
-      "sha256": "0813e72ae613fade7aa3e7b5f0ecd1506952107ec5e80f8632cef0a2144aa21f",
-      "holidayCount": 156
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "PW": {
       "file": "PW.json",
-      "sha256": "e841e317d9dcf364b084af184c35a3f89ef016bde946c410b247094f97100515",
-      "holidayCount": 158
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "PY": {
       "file": "PY.json",
-      "sha256": "ce9300d594065ba287ae4c6b4e6815dc714e52631b4e9251adc6ac7f2557205a",
-      "holidayCount": 167
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "QA": {
       "file": "QA.json",
-      "sha256": "d36de5d35bd490ee4ade216445f9d1df978e74a916d3c50799d9fb9c778e3862",
-      "holidayCount": 100
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "RO": {
       "file": "RO.json",
-      "sha256": "6be6cc480318eeb92faa440f6aa1dfd1f2654d17b38bcf191b8d04c935c70a82",
-      "holidayCount": 204
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "RS": {
       "file": "RS.json",
-      "sha256": "13d46a51b317499d2932e8365e45ddb2f72e1c62ac201d85b1cc39b8830ad5be",
-      "holidayCount": 156
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "RU": {
       "file": "RU.json",
@@ -766,173 +766,173 @@
     },
     "RW": {
       "file": "RW.json",
-      "sha256": "dca03c70937b2cb7881c7673113ffbb3aefe2de108a1ca188916cd5ace460a06",
-      "holidayCount": 212
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SA": {
       "file": "SA.json",
-      "sha256": "a96b2d5e1d638450349d28d5b0ec15947c305d614841a8af3d5a2695f06a5ea3",
-      "holidayCount": 160
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SB": {
       "file": "SB.json",
-      "sha256": "351f54bdd659381b359867dd5871504f8e15762739c37e6e2c574d96a43e1cd7",
-      "holidayCount": 120
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SC": {
       "file": "SC.json",
-      "sha256": "c3895e32382d4f9105955f2532543c6aaeca51a4174b88a24df2241690994231",
-      "holidayCount": 169
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SD": {
       "file": "SD.json",
-      "sha256": "7079391b4c6e9f5d485a8106df24d3686e96a337faa946a0055a07e351e513a6",
-      "holidayCount": 184
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SE": {
       "file": "SE.json",
-      "sha256": "92f146ece86abc489d8bac5bf03669e6ed25f983092fcbd64b95510be94b5715",
-      "holidayCount": 156
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SG": {
       "file": "SG.json",
-      "sha256": "5f2772f134f7fa8f842ab03dec3e9c0ebcda59e62fb4543e01e38e98d41d0620",
-      "holidayCount": 147
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SI": {
       "file": "SI.json",
-      "sha256": "cd531bc7079762f9b3c283f392e79f5224260614c5b91deec5f56e17173be102",
-      "holidayCount": 180
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SK": {
       "file": "SK.json",
-      "sha256": "fea566c1123ddb2d167292ecbea418733b54215dd9574f1083aeda3de1c39aa3",
-      "holidayCount": 154
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SL": {
       "file": "SL.json",
-      "sha256": "ab95c26dad83f67f878895d218547df4638eff5a6033026d79754f605c87e9de",
-      "holidayCount": 179
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SM": {
       "file": "SM.json",
-      "sha256": "c88ae6d0e4e5622f45ea2c9daf7d5487fedaea2f6266912711d208d1db1ed07f",
-      "holidayCount": 216
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SN": {
       "file": "SN.json",
-      "sha256": "6a70b54a8412a937b85de1a41439f287ece5f4c9643cda3f39b013d7bb00206a",
-      "holidayCount": 173
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SO": {
       "file": "SO.json",
-      "sha256": "f2f97fa497f0049777f8e01f60155c988a07138dd8f65fd0d1f94305081b64e6",
-      "holidayCount": 122
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SR": {
       "file": "SR.json",
-      "sha256": "c1898bed6cb39a831762b3a6d52f72cdc8f3ec8f72a53f909ab81ced6ff51f67",
-      "holidayCount": 180
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SS": {
       "file": "SS.json",
-      "sha256": "18393d16a23eecbb708080d2d4274a2e8800fcb16768dced6d99df81d5883728",
-      "holidayCount": 181
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "ST": {
       "file": "ST.json",
-      "sha256": "bcf1b5f0bbc56a939436250cbe3a70c75a83cf9c166b190f095aa77b3083c74f",
-      "holidayCount": 141
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SV": {
       "file": "SV.json",
-      "sha256": "af90613d9a24df6f0f90f806f3e6f82eba1120b599064c9105003bced6bd42a1",
-      "holidayCount": 132
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SY": {
       "file": "SY.json",
-      "sha256": "f77d27a3897db62d9d9f738b956ab1408c55d96e79cdc90d88e9fc9e89294413",
-      "holidayCount": 255
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "SZ": {
       "file": "SZ.json",
-      "sha256": "9c4b67a54a8d8e1d10673e20ce24c1e0a2757dcbfecf6689626c818bccaa18f6",
-      "holidayCount": 143
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TD": {
       "file": "TD.json",
-      "sha256": "e3ac37043f875b4387695c5716462dd349683aa5ed93b4ab2f5e36afc2218572",
-      "holidayCount": 152
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TG": {
       "file": "TG.json",
-      "sha256": "1e67340693adc465a2d01e67c407d625c64adef19d500e424e77fc4a7080b9da",
-      "holidayCount": 158
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TH": {
       "file": "TH.json",
-      "sha256": "044d277778ae2983872925c91c7715bb76db66e9450d51e2c76bf90c4c3c5a5e",
-      "holidayCount": 350
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TJ": {
       "file": "TJ.json",
-      "sha256": "f7922ebefe66b048a70e81094705d3eb4c10bec9876e308238fa57d70988f679",
-      "holidayCount": 145
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TL": {
       "file": "TL.json",
-      "sha256": "e4531fd1043961976cf31676ce94acc1250b4a30b6ebe4a0e299ee6295cf9bbf",
-      "holidayCount": 217
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TM": {
       "file": "TM.json",
-      "sha256": "f6417cf5c5ee5a080cfbcbf16b9def1812b823b0cda34a4c4a1c64e5166c4b11",
-      "holidayCount": 140
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TN": {
       "file": "TN.json",
-      "sha256": "1c7e8124d4f83d7b0c78250cd697ff4c5f57d978922b5abf2694fe86cba90b25",
-      "holidayCount": 207
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TO": {
       "file": "TO.json",
-      "sha256": "f50f86c7446633c2eb95fc603d6ffb9640f173bf1eaebc760e2123d9625bda80",
-      "holidayCount": 136
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TR": {
       "file": "TR.json",
-      "sha256": "dda553cec8265bc5f2aa7825752c38348bf7d8485c7f4885b7a9cad491f15a31",
-      "holidayCount": 171
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TT": {
       "file": "TT.json",
-      "sha256": "e7a2796cf9c0cb6fbe21e48be65ab6fb968642e9247913b12f512e038f0adaef",
-      "holidayCount": 192
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TV": {
       "file": "TV.json",
-      "sha256": "f9c448e17ec6a1e4b2cd3c3d0c99659b0f5db5377c91d70b038b8d04ec557c27",
-      "holidayCount": 147
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TW": {
       "file": "TW.json",
-      "sha256": "b0a37c0f6f4272e8937afc6deea4bb52095c03a3098351cc1af1ce1011a05b97",
-      "holidayCount": 248
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "TZ": {
       "file": "TZ.json",
-      "sha256": "50a447082e4211c461ae6e8154548f79409c57b5901af7db3a00e9fc0f979abc",
-      "holidayCount": 206
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "UG": {
       "file": "UG.json",
-      "sha256": "de40076434b74d7c4edaaeda88ca0770828cbb939aa64d4be29c9026d370e599",
-      "holidayCount": 171
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "US": {
       "file": "US.json",
-      "sha256": "6c879bc4bcbc7d069e4dad1abec98a2ae9b04fa5b36c87c7d7f657d4377f6943",
-      "holidayCount": 148
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "US_ES": {
       "file": "US_ES.json",
@@ -941,58 +941,58 @@
     },
     "UY": {
       "file": "UY.json",
-      "sha256": "714ed2f27905aea072b9e5b7aa2fdb4167ba6930e1f7077ac388e7edc5df1a06",
-      "holidayCount": 60
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "UZ": {
       "file": "UZ.json",
-      "sha256": "971f191db061348804822bb34624312eed995dab1181494d387181e9b9eb0c7f",
-      "holidayCount": 145
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "VC": {
       "file": "VC.json",
-      "sha256": "129f6c055c4947f123194868b93502196d6b1268e09a3345345bddf4dade34c3",
-      "holidayCount": 166
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "VE": {
       "file": "VE.json",
-      "sha256": "c3d2bdd007aab95a30336d50e4ce7ac8f2a447dd6f7562461cb102f184fd66ba",
-      "holidayCount": 182
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "VN": {
       "file": "VN.json",
-      "sha256": "72244d959d27d8c89fdf4bcf3653270669f0167100dc751fff24ac27200f8508",
-      "holidayCount": 179
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "VU": {
       "file": "VU.json",
-      "sha256": "85bc4d207dd40c8924258618eb4c9d763831febe5d00159cdf119ec16f3aecd6",
-      "holidayCount": 185
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "WS": {
       "file": "WS.json",
-      "sha256": "c8c3f4acf5bd8201264a8c0cc208a109d670a4b139a3332b626e3b07f6d19332",
-      "holidayCount": 132
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "YE": {
       "file": "YE.json",
-      "sha256": "1f6f8f92c7f655f5d3370b61936b712dbfe0fc5967ddf5a524fdce5f6a453b31",
-      "holidayCount": 218
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "ZA": {
       "file": "ZA.json",
-      "sha256": "50f214cfeee5d004d31ea1d0d0de8fd2980b17808b1c4d225ea9c0661f4373bf",
-      "holidayCount": 160
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "ZM": {
       "file": "ZM.json",
-      "sha256": "aff7248f97b51f74acb48f40b010638c9ad12396f48632f118194410034f4ef5",
-      "holidayCount": 208
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     },
     "ZW": {
       "file": "ZW.json",
-      "sha256": "2e2113ba489b6827c2c4a836a13f403ba74b2fc63edc741b780136fae54cf228",
-      "holidayCount": 192
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
     }
   }
 }
