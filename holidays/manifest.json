@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-29T17:20:18Z",
-  "totalCountries": 199,
+  "updatedAt": "2026-11-29T20:08:00Z",
+  "totalCountries": 197,
   "totalHolidays": 8154,
   "i18nLanguages": [
     "ar",
@@ -168,11 +168,6 @@
       "file": "BY.json",
       "sha256": "a71c25b02c561e7cb71f96f100e017f44d82271351d57b60d0695a3d2e7067b3",
       "holidayCount": 1848
-    },
-    "BY_BE": {
-      "file": "BY_BE.json",
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "holidayCount": 0
     },
     "BZ": {
       "file": "BZ.json",
@@ -436,11 +431,6 @@
     },
     "IN": {
       "file": "IN.json",
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "holidayCount": 0
-    },
-    "IN_HI": {
-      "file": "IN_HI.json",
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
       "holidayCount": 0
     },
