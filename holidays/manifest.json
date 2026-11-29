@@ -1,8 +1,38 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-28T21:02:02Z",
-  "totalCountries": 198,
+  "updatedAt": "2026-11-29T17:20:18Z",
+  "totalCountries": 199,
   "totalHolidays": 8154,
+  "i18nLanguages": [
+    "ar",
+    "bn",
+    "dv",
+    "dz",
+    "fa",
+    "fr",
+    "he",
+    "km",
+    "ko",
+    "ky",
+    "lo",
+    "mg",
+    "mn",
+    "ms",
+    "my",
+    "ne",
+    "rw",
+    "si",
+    "so",
+    "sr",
+    "sw",
+    "tg",
+    "ti",
+    "tk",
+    "tl",
+    "ur",
+    "uz",
+    "zh"
+  ],
   "countries": {
     "AD": {
       "file": "AD.json",
@@ -171,6 +201,11 @@
     },
     "CH": {
       "file": "CH.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
+    },
+    "CI": {
+      "file": "CI.json",
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
       "holidayCount": 0
     },
@@ -924,6 +959,11 @@
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
       "holidayCount": 0
     },
+    "UA": {
+      "file": "UA.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "holidayCount": 0
+    },
     "UG": {
       "file": "UG.json",
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
@@ -931,11 +971,6 @@
     },
     "US": {
       "file": "US.json",
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "holidayCount": 0
-    },
-    "US_ES": {
-      "file": "US_ES.json",
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
       "holidayCount": 0
     },
