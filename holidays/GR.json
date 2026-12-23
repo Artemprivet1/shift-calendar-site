@@ -1,1 +1,4338 @@
-[]
+[
+  {
+    "date": "2025-01-27",
+    "name": "Ημέρα Μνήμης Ελλήνων Εβραίων Μαρτύρων και Ηρώων του Ολοκαυτώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-09",
+    "name": "Παγκόσμια Ημέρα Ελληνικής Γλώσσας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-11",
+    "name": "Ευρωπαϊκή Ημέρα του 112",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-20",
+    "name": "Τσικνοπέμπτη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 59 дней до православной Пасхи (11 дней до Чистого понедельника)"
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "name": "Επέτειος Απελευθέρωσης των Ιωαννίνων (1913)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-02",
+    "name": "Κυριακή της Τυρινής (Αποκριά)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до православной Пасхи"
+    }
+  },
+  {
+    "date": "2025-03-06",
+    "name": "Πανελλήνια Ημέρα κατά της Σχολικής Βίας και του Εκφοβισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-07",
+    "name": "Επέτειος Ενσωμάτωσης της Δωδεκανήσου (1948)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-08",
+    "name": "Παγκόσμια Ημέρα της Γυναίκας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-19",
+    "name": "Επέτειος Ίδρυσης του Λιμενικού Σώματος – Ελληνικής Ακτοφυλακής",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-27",
+    "name": "Παγκόσμια Ημέρα Θεάτρου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-01",
+    "name": "Πρωταπριλιά",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-06",
+    "name": "Ημέρα Θρακικού Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-19",
+    "name": "Ημέρα Φιλελληνισμού και Διεθνούς Αλληλεγγύης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-23",
+    "name": "Ημέρα του Στρατού Ξηράς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 апреля; если выпадает до или на православную Пасху — переносится на Светлый понедельник"
+    }
+  },
+  {
+    "date": "2025-04-24",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Αρμενίων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-09",
+    "name": "Ημέρα της Ευρώπης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-12",
+    "name": "Παγκόσμια Ημέρα Νοσηλευτών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-19",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Ελλήνων του Πόντου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-21",
+    "name": "Επέτειος Ένωσης των Επτανήσων (1864)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-10",
+    "name": "Ημέρα Μνήμης της Σφαγής του Διστόμου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-14",
+    "name": "Παγκόσμια Ημέρα Εθελοντή Αιμοδότη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-23",
+    "name": "Ευρωπαϊκή Ημέρα Μνήμης των Θυμάτων του Σταλινισμού και του Ναζισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-14",
+    "name": "Ημέρα Εθνικής Μνήμης της Γενοκτονίας των Ελλήνων της Μικράς Ασίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-26",
+    "name": "Πανελλήνια Ημέρα Σχολικού Αθλητισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница сентября (minedu.gov.gr)"
+    }
+  },
+  {
+    "date": "2025-09-27",
+    "name": "Παγκόσμια Ημέρα Τουρισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-05",
+    "name": "Παγκόσμια Ημέρα Εκπαιδευτικών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-12",
+    "name": "Επέτειος Απελευθέρωσης της Αθήνας (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-13",
+    "name": "Ημέρα Μακεδονικού Αγώνα",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-20",
+    "name": "Ημέρα της Ελληνικής Αστυνομίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-26",
+    "name": "Επέτειος Απελευθέρωσης της Θεσσαλονίκης (1912)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-08",
+    "name": "Επέτειος του Ολοκαυτώματος του Αρκαδίου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-08",
+    "name": "Ημέρα της Πολεμικής Αεροπορίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-20",
+    "name": "Παγκόσμια Ημέρα για τα Δικαιώματα του Παιδιού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-25",
+    "name": "Ημέρα Εθνικής Αντίστασης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-05",
+    "name": "Διεθνής Ημέρα Εθελοντισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-06",
+    "name": "Ημέρα του Πολεμικού Ναυτικού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-13",
+    "name": "Ημέρα Μνήμης του Ολοκαυτώματος των Καλαβρύτων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-17",
+    "name": "Ημέρα του Πυροσβεστικού Σώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-24",
+    "name": "Παραμονή Χριστουγέννων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-31",
+    "name": "Παραμονή Πρωτοχρονιάς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-01-27",
+    "name": "Ημέρα Μνήμης Ελλήνων Εβραίων Μαρτύρων και Ηρώων του Ολοκαυτώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-09",
+    "name": "Παγκόσμια Ημέρα Ελληνικής Γλώσσας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-11",
+    "name": "Ευρωπαϊκή Ημέρα του 112",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-12",
+    "name": "Τσικνοπέμπτη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 59 дней до православной Пасхи (11 дней до Чистого понедельника)"
+    }
+  },
+  {
+    "date": "2026-02-21",
+    "name": "Επέτειος Απελευθέρωσης των Ιωαννίνων (1913)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-22",
+    "name": "Κυριακή της Τυρινής (Αποκριά)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до православной Пасхи"
+    }
+  },
+  {
+    "date": "2026-03-06",
+    "name": "Πανελλήνια Ημέρα κατά της Σχολικής Βίας και του Εκφοβισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-07",
+    "name": "Επέτειος Ενσωμάτωσης της Δωδεκανήσου (1948)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-08",
+    "name": "Παγκόσμια Ημέρα της Γυναίκας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-19",
+    "name": "Επέτειος Ίδρυσης του Λιμενικού Σώματος – Ελληνικής Ακτοφυλακής",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-27",
+    "name": "Παγκόσμια Ημέρα Θεάτρου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-01",
+    "name": "Πρωταπριλιά",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-06",
+    "name": "Ημέρα Θρακικού Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-19",
+    "name": "Ημέρα Φιλελληνισμού και Διεθνούς Αλληλεγγύης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-23",
+    "name": "Ημέρα του Στρατού Ξηράς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 апреля; если выпадает до или на православную Пасху — переносится на Светлый понедельник"
+    }
+  },
+  {
+    "date": "2026-04-24",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Αρμενίων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-09",
+    "name": "Ημέρα της Ευρώπης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-12",
+    "name": "Παγκόσμια Ημέρα Νοσηλευτών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-19",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Ελλήνων του Πόντου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-21",
+    "name": "Επέτειος Ένωσης των Επτανήσων (1864)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-10",
+    "name": "Ημέρα Μνήμης της Σφαγής του Διστόμου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-14",
+    "name": "Παγκόσμια Ημέρα Εθελοντή Αιμοδότη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-23",
+    "name": "Ευρωπαϊκή Ημέρα Μνήμης των Θυμάτων του Σταλινισμού και του Ναζισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-14",
+    "name": "Ημέρα Εθνικής Μνήμης της Γενοκτονίας των Ελλήνων της Μικράς Ασίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-25",
+    "name": "Πανελλήνια Ημέρα Σχολικού Αθλητισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница сентября (minedu.gov.gr)"
+    }
+  },
+  {
+    "date": "2026-09-27",
+    "name": "Παγκόσμια Ημέρα Τουρισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-05",
+    "name": "Παγκόσμια Ημέρα Εκπαιδευτικών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-12",
+    "name": "Επέτειος Απελευθέρωσης της Αθήνας (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-13",
+    "name": "Ημέρα Μακεδονικού Αγώνα",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-20",
+    "name": "Ημέρα της Ελληνικής Αστυνομίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-26",
+    "name": "Επέτειος Απελευθέρωσης της Θεσσαλονίκης (1912)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-08",
+    "name": "Επέτειος του Ολοκαυτώματος του Αρκαδίου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-08",
+    "name": "Ημέρα της Πολεμικής Αεροπορίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-20",
+    "name": "Παγκόσμια Ημέρα για τα Δικαιώματα του Παιδιού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-25",
+    "name": "Ημέρα Εθνικής Αντίστασης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Διεθνής Ημέρα Εθελοντισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-06",
+    "name": "Ημέρα του Πολεμικού Ναυτικού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-13",
+    "name": "Ημέρα Μνήμης του Ολοκαυτώματος των Καλαβρύτων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-17",
+    "name": "Ημέρα του Πυροσβεστικού Σώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-24",
+    "name": "Παραμονή Χριστουγέννων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-31",
+    "name": "Παραμονή Πρωτοχρονιάς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-01-27",
+    "name": "Ημέρα Μνήμης Ελλήνων Εβραίων Μαρτύρων και Ηρώων του Ολοκαυτώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-09",
+    "name": "Παγκόσμια Ημέρα Ελληνικής Γλώσσας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-11",
+    "name": "Ευρωπαϊκή Ημέρα του 112",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-21",
+    "name": "Επέτειος Απελευθέρωσης των Ιωαννίνων (1913)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-04",
+    "name": "Τσικνοπέμπτη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 59 дней до православной Пасхи (11 дней до Чистого понедельника)"
+    }
+  },
+  {
+    "date": "2027-03-06",
+    "name": "Πανελλήνια Ημέρα κατά της Σχολικής Βίας και του Εκφοβισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-07",
+    "name": "Επέτειος Ενσωμάτωσης της Δωδεκανήσου (1948)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-08",
+    "name": "Παγκόσμια Ημέρα της Γυναίκας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-14",
+    "name": "Κυριακή της Τυρινής (Αποκριά)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до православной Пасхи"
+    }
+  },
+  {
+    "date": "2027-03-19",
+    "name": "Επέτειος Ίδρυσης του Λιμενικού Σώματος – Ελληνικής Ακτοφυλακής",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-27",
+    "name": "Παγκόσμια Ημέρα Θεάτρου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-01",
+    "name": "Πρωταπριλιά",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-06",
+    "name": "Ημέρα Θρακικού Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-19",
+    "name": "Ημέρα Φιλελληνισμού και Διεθνούς Αλληλεγγύης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-24",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Αρμενίων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-29",
+    "name": "Ημέρα Απόδημου Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-03",
+    "name": "Ημέρα του Στρατού Ξηράς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 апреля; если выпадает до или на православную Пасху — переносится на Светлый понедельник"
+    }
+  },
+  {
+    "date": "2027-05-09",
+    "name": "Ημέρα της Ευρώπης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-12",
+    "name": "Παγκόσμια Ημέρα Νοσηλευτών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-19",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Ελλήνων του Πόντου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-21",
+    "name": "Επέτειος Ένωσης των Επτανήσων (1864)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-10",
+    "name": "Ημέρα Μνήμης της Σφαγής του Διστόμου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-14",
+    "name": "Παγκόσμια Ημέρα Εθελοντή Αιμοδότη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-23",
+    "name": "Ευρωπαϊκή Ημέρα Μνήμης των Θυμάτων του Σταλινισμού και του Ναζισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-14",
+    "name": "Ημέρα Εθνικής Μνήμης της Γενοκτονίας των Ελλήνων της Μικράς Ασίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-24",
+    "name": "Πανελλήνια Ημέρα Σχολικού Αθλητισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница сентября (minedu.gov.gr)"
+    }
+  },
+  {
+    "date": "2027-09-27",
+    "name": "Παγκόσμια Ημέρα Τουρισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-05",
+    "name": "Παγκόσμια Ημέρα Εκπαιδευτικών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-12",
+    "name": "Επέτειος Απελευθέρωσης της Αθήνας (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-13",
+    "name": "Ημέρα Μακεδονικού Αγώνα",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-20",
+    "name": "Ημέρα της Ελληνικής Αστυνομίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-26",
+    "name": "Επέτειος Απελευθέρωσης της Θεσσαλονίκης (1912)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-30",
+    "name": "Εθνική Ημέρα Μνήμης Αγνοουμένων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-08",
+    "name": "Επέτειος του Ολοκαυτώματος του Αρκαδίου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-08",
+    "name": "Ημέρα της Πολεμικής Αεροπορίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-20",
+    "name": "Παγκόσμια Ημέρα για τα Δικαιώματα του Παιδιού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-25",
+    "name": "Ημέρα Εθνικής Αντίστασης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-05",
+    "name": "Διεθνής Ημέρα Εθελοντισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-06",
+    "name": "Ημέρα του Πολεμικού Ναυτικού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-13",
+    "name": "Ημέρα Μνήμης του Ολοκαυτώματος των Καλαβρύτων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-17",
+    "name": "Ημέρα του Πυροσβεστικού Σώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-24",
+    "name": "Παραμονή Χριστουγέννων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-31",
+    "name": "Παραμονή Πρωτοχρονιάς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-01-27",
+    "name": "Ημέρα Μνήμης Ελλήνων Εβραίων Μαρτύρων και Ηρώων του Ολοκαυτώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-09",
+    "name": "Παγκόσμια Ημέρα Ελληνικής Γλώσσας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-11",
+    "name": "Ευρωπαϊκή Ημέρα του 112",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-17",
+    "name": "Τσικνοπέμπτη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 59 дней до православной Пасхи (11 дней до Чистого понедельника)"
+    }
+  },
+  {
+    "date": "2028-02-21",
+    "name": "Επέτειος Απελευθέρωσης των Ιωαννίνων (1913)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-27",
+    "name": "Κυριακή της Τυρινής (Αποκριά)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до православной Пасхи"
+    }
+  },
+  {
+    "date": "2028-03-06",
+    "name": "Πανελλήνια Ημέρα κατά της Σχολικής Βίας και του Εκφοβισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-07",
+    "name": "Επέτειος Ενσωμάτωσης της Δωδεκανήσου (1948)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-08",
+    "name": "Παγκόσμια Ημέρα της Γυναίκας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-19",
+    "name": "Επέτειος Ίδρυσης του Λιμενικού Σώματος – Ελληνικής Ακτοφυλακής",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-27",
+    "name": "Παγκόσμια Ημέρα Θεάτρου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-01",
+    "name": "Πρωταπριλιά",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-06",
+    "name": "Ημέρα Θρακικού Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-19",
+    "name": "Ημέρα Φιλελληνισμού και Διεθνούς Αλληλεγγύης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-23",
+    "name": "Ημέρα του Στρατού Ξηράς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 апреля; если выпадает до или на православную Пасху — переносится на Светлый понедельник"
+    }
+  },
+  {
+    "date": "2028-04-24",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Αρμενίων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-29",
+    "name": "Ημέρα Απόδημου Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-09",
+    "name": "Ημέρα της Ευρώπης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-12",
+    "name": "Παγκόσμια Ημέρα Νοσηλευτών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-19",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Ελλήνων του Πόντου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-21",
+    "name": "Επέτειος Ένωσης των Επτανήσων (1864)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-10",
+    "name": "Ημέρα Μνήμης της Σφαγής του Διστόμου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-14",
+    "name": "Παγκόσμια Ημέρα Εθελοντή Αιμοδότη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-23",
+    "name": "Ευρωπαϊκή Ημέρα Μνήμης των Θυμάτων του Σταλινισμού και του Ναζισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-14",
+    "name": "Ημέρα Εθνικής Μνήμης της Γενοκτονίας των Ελλήνων της Μικράς Ασίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-27",
+    "name": "Παγκόσμια Ημέρα Τουρισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-29",
+    "name": "Πανελλήνια Ημέρα Σχολικού Αθλητισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница сентября (minedu.gov.gr)"
+    }
+  },
+  {
+    "date": "2028-10-05",
+    "name": "Παγκόσμια Ημέρα Εκπαιδευτικών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-12",
+    "name": "Επέτειος Απελευθέρωσης της Αθήνας (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-13",
+    "name": "Ημέρα Μακεδονικού Αγώνα",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-20",
+    "name": "Ημέρα της Ελληνικής Αστυνομίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-26",
+    "name": "Επέτειος Απελευθέρωσης της Θεσσαλονίκης (1912)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-30",
+    "name": "Εθνική Ημέρα Μνήμης Αγνοουμένων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-08",
+    "name": "Επέτειος του Ολοκαυτώματος του Αρκαδίου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-08",
+    "name": "Ημέρα της Πολεμικής Αεροπορίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-20",
+    "name": "Παγκόσμια Ημέρα για τα Δικαιώματα του Παιδιού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-25",
+    "name": "Ημέρα Εθνικής Αντίστασης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-05",
+    "name": "Διεθνής Ημέρα Εθελοντισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-06",
+    "name": "Ημέρα του Πολεμικού Ναυτικού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-13",
+    "name": "Ημέρα Μνήμης του Ολοκαυτώματος των Καλαβρύτων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-17",
+    "name": "Ημέρα του Πυροσβεστικού Σώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-24",
+    "name": "Παραμονή Χριστουγέννων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-31",
+    "name": "Παραμονή Πρωτοχρονιάς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-01-27",
+    "name": "Ημέρα Μνήμης Ελλήνων Εβραίων Μαρτύρων και Ηρώων του Ολοκαυτώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-08",
+    "name": "Τσικνοπέμπτη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 59 дней до православной Пасхи (11 дней до Чистого понедельника)"
+    }
+  },
+  {
+    "date": "2029-02-09",
+    "name": "Παγκόσμια Ημέρα Ελληνικής Γλώσσας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-11",
+    "name": "Ευρωπαϊκή Ημέρα του 112",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-18",
+    "name": "Κυριακή της Τυρινής (Αποκριά)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до православной Пасхи"
+    }
+  },
+  {
+    "date": "2029-02-21",
+    "name": "Επέτειος Απελευθέρωσης των Ιωαννίνων (1913)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-06",
+    "name": "Πανελλήνια Ημέρα κατά της Σχολικής Βίας και του Εκφοβισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-07",
+    "name": "Επέτειος Ενσωμάτωσης της Δωδεκανήσου (1948)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-08",
+    "name": "Παγκόσμια Ημέρα της Γυναίκας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-19",
+    "name": "Επέτειος Ίδρυσης του Λιμενικού Σώματος – Ελληνικής Ακτοφυλακής",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-27",
+    "name": "Παγκόσμια Ημέρα Θεάτρου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-01",
+    "name": "Πρωταπριλιά",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-06",
+    "name": "Ημέρα Θρακικού Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-19",
+    "name": "Ημέρα Φιλελληνισμού και Διεθνούς Αλληλεγγύης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-23",
+    "name": "Ημέρα του Στρατού Ξηράς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 апреля; если выпадает до или на православную Пасху — переносится на Светлый понедельник"
+    }
+  },
+  {
+    "date": "2029-04-24",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Αρμενίων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-29",
+    "name": "Ημέρα Απόδημου Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-09",
+    "name": "Ημέρα της Ευρώπης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-12",
+    "name": "Παγκόσμια Ημέρα Νοσηλευτών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-19",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Ελλήνων του Πόντου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-21",
+    "name": "Επέτειος Ένωσης των Επτανήσων (1864)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-10",
+    "name": "Ημέρα Μνήμης της Σφαγής του Διστόμου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-14",
+    "name": "Παγκόσμια Ημέρα Εθελοντή Αιμοδότη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-23",
+    "name": "Ευρωπαϊκή Ημέρα Μνήμης των Θυμάτων του Σταλινισμού και του Ναζισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-14",
+    "name": "Ημέρα Εθνικής Μνήμης της Γενοκτονίας των Ελλήνων της Μικράς Ασίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-27",
+    "name": "Παγκόσμια Ημέρα Τουρισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-28",
+    "name": "Πανελλήνια Ημέρα Σχολικού Αθλητισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница сентября (minedu.gov.gr)"
+    }
+  },
+  {
+    "date": "2029-10-05",
+    "name": "Παγκόσμια Ημέρα Εκπαιδευτικών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-12",
+    "name": "Επέτειος Απελευθέρωσης της Αθήνας (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-13",
+    "name": "Ημέρα Μακεδονικού Αγώνα",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-20",
+    "name": "Ημέρα της Ελληνικής Αστυνομίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-26",
+    "name": "Επέτειος Απελευθέρωσης της Θεσσαλονίκης (1912)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-30",
+    "name": "Εθνική Ημέρα Μνήμης Αγνοουμένων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-08",
+    "name": "Επέτειος του Ολοκαυτώματος του Αρκαδίου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-08",
+    "name": "Ημέρα της Πολεμικής Αεροπορίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-20",
+    "name": "Παγκόσμια Ημέρα για τα Δικαιώματα του Παιδιού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-25",
+    "name": "Ημέρα Εθνικής Αντίστασης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-05",
+    "name": "Διεθνής Ημέρα Εθελοντισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-06",
+    "name": "Ημέρα του Πολεμικού Ναυτικού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-13",
+    "name": "Ημέρα Μνήμης του Ολοκαυτώματος των Καλαβρύτων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-17",
+    "name": "Ημέρα του Πυροσβεστικού Σώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-24",
+    "name": "Παραμονή Χριστουγέννων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-31",
+    "name": "Παραμονή Πρωτοχρονιάς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-27",
+    "name": "Ημέρα Μνήμης Ελλήνων Εβραίων Μαρτύρων και Ηρώων του Ολοκαυτώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-09",
+    "name": "Παγκόσμια Ημέρα Ελληνικής Γλώσσας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-11",
+    "name": "Ευρωπαϊκή Ημέρα του 112",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-21",
+    "name": "Επέτειος Απελευθέρωσης των Ιωαννίνων (1913)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-28",
+    "name": "Τσικνοπέμπτη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 59 дней до православной Пасхи (11 дней до Чистого понедельника)"
+    }
+  },
+  {
+    "date": "2030-03-06",
+    "name": "Πανελλήνια Ημέρα κατά της Σχολικής Βίας και του Εκφοβισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-07",
+    "name": "Επέτειος Ενσωμάτωσης της Δωδεκανήσου (1948)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-08",
+    "name": "Παγκόσμια Ημέρα της Γυναίκας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-10",
+    "name": "Κυριακή της Τυρινής (Αποκριά)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до православной Пасхи"
+    }
+  },
+  {
+    "date": "2030-03-19",
+    "name": "Επέτειος Ίδρυσης του Λιμενικού Σώματος – Ελληνικής Ακτοφυλακής",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-27",
+    "name": "Παγκόσμια Ημέρα Θεάτρου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-01",
+    "name": "Πρωταπριλιά",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-06",
+    "name": "Ημέρα Θρακικού Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-19",
+    "name": "Ημέρα Φιλελληνισμού και Διεθνούς Αλληλεγγύης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-24",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Αρμενίων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-29",
+    "name": "Ημέρα Απόδημου Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-29",
+    "name": "Ημέρα του Στρατού Ξηράς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 апреля; если выпадает до или на православную Пасху — переносится на Светлый понедельник"
+    }
+  },
+  {
+    "date": "2030-05-09",
+    "name": "Ημέρα της Ευρώπης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-12",
+    "name": "Παγκόσμια Ημέρα Νοσηλευτών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-19",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Ελλήνων του Πόντου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-21",
+    "name": "Επέτειος Ένωσης των Επτανήσων (1864)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-10",
+    "name": "Ημέρα Μνήμης της Σφαγής του Διστόμου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-14",
+    "name": "Παγκόσμια Ημέρα Εθελοντή Αιμοδότη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-23",
+    "name": "Ευρωπαϊκή Ημέρα Μνήμης των Θυμάτων του Σταλινισμού και του Ναζισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-14",
+    "name": "Ημέρα Εθνικής Μνήμης της Γενοκτονίας των Ελλήνων της Μικράς Ασίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-27",
+    "name": "Παγκόσμια Ημέρα Τουρισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-27",
+    "name": "Πανελλήνια Ημέρα Σχολικού Αθλητισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница сентября (minedu.gov.gr)"
+    }
+  },
+  {
+    "date": "2030-10-05",
+    "name": "Παγκόσμια Ημέρα Εκπαιδευτικών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-12",
+    "name": "Επέτειος Απελευθέρωσης της Αθήνας (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-13",
+    "name": "Ημέρα Μακεδονικού Αγώνα",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-20",
+    "name": "Ημέρα της Ελληνικής Αστυνομίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-26",
+    "name": "Επέτειος Απελευθέρωσης της Θεσσαλονίκης (1912)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-30",
+    "name": "Εθνική Ημέρα Μνήμης Αγνοουμένων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-08",
+    "name": "Επέτειος του Ολοκαυτώματος του Αρκαδίου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-08",
+    "name": "Ημέρα της Πολεμικής Αεροπορίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-20",
+    "name": "Παγκόσμια Ημέρα για τα Δικαιώματα του Παιδιού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-25",
+    "name": "Ημέρα Εθνικής Αντίστασης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-05",
+    "name": "Διεθνής Ημέρα Εθελοντισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-06",
+    "name": "Ημέρα του Πολεμικού Ναυτικού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-13",
+    "name": "Ημέρα Μνήμης του Ολοκαυτώματος των Καλαβρύτων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-17",
+    "name": "Ημέρα του Πυροσβεστικού Σώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-24",
+    "name": "Παραμονή Χριστουγέννων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-31",
+    "name": "Παραμονή Πρωτοχρονιάς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-27",
+    "name": "Ημέρα Μνήμης Ελλήνων Εβραίων Μαρτύρων και Ηρώων του Ολοκαυτώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-09",
+    "name": "Παγκόσμια Ημέρα Ελληνικής Γλώσσας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-11",
+    "name": "Ευρωπαϊκή Ημέρα του 112",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-13",
+    "name": "Τσικνοπέμπτη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 59 дней до православной Пасхи (11 дней до Чистого понедельника)"
+    }
+  },
+  {
+    "date": "2031-02-21",
+    "name": "Επέτειος Απελευθέρωσης των Ιωαννίνων (1913)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-23",
+    "name": "Κυριακή της Τυρινής (Αποκριά)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до православной Пасхи"
+    }
+  },
+  {
+    "date": "2031-03-06",
+    "name": "Πανελλήνια Ημέρα κατά της Σχολικής Βίας και του Εκφοβισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-07",
+    "name": "Επέτειος Ενσωμάτωσης της Δωδεκανήσου (1948)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-08",
+    "name": "Παγκόσμια Ημέρα της Γυναίκας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-19",
+    "name": "Επέτειος Ίδρυσης του Λιμενικού Σώματος – Ελληνικής Ακτοφυλακής",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-27",
+    "name": "Παγκόσμια Ημέρα Θεάτρου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-01",
+    "name": "Πρωταπριλιά",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-06",
+    "name": "Ημέρα Θρακικού Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-19",
+    "name": "Ημέρα Φιλελληνισμού και Διεθνούς Αλληλεγγύης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-23",
+    "name": "Ημέρα του Στρατού Ξηράς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 апреля; если выпадает до или на православную Пасху — переносится на Светлый понедельник"
+    }
+  },
+  {
+    "date": "2031-04-24",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Αρμενίων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-29",
+    "name": "Ημέρα Απόδημου Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-09",
+    "name": "Ημέρα της Ευρώπης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-12",
+    "name": "Παγκόσμια Ημέρα Νοσηλευτών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-19",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Ελλήνων του Πόντου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-21",
+    "name": "Επέτειος Ένωσης των Επτανήσων (1864)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-10",
+    "name": "Ημέρα Μνήμης της Σφαγής του Διστόμου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-14",
+    "name": "Παγκόσμια Ημέρα Εθελοντή Αιμοδότη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-23",
+    "name": "Ευρωπαϊκή Ημέρα Μνήμης των Θυμάτων του Σταλινισμού και του Ναζισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-14",
+    "name": "Ημέρα Εθνικής Μνήμης της Γενοκτονίας των Ελλήνων της Μικράς Ασίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-26",
+    "name": "Πανελλήνια Ημέρα Σχολικού Αθλητισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница сентября (minedu.gov.gr)"
+    }
+  },
+  {
+    "date": "2031-09-27",
+    "name": "Παγκόσμια Ημέρα Τουρισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-05",
+    "name": "Παγκόσμια Ημέρα Εκπαιδευτικών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-12",
+    "name": "Επέτειος Απελευθέρωσης της Αθήνας (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-13",
+    "name": "Ημέρα Μακεδονικού Αγώνα",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-20",
+    "name": "Ημέρα της Ελληνικής Αστυνομίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-26",
+    "name": "Επέτειος Απελευθέρωσης της Θεσσαλονίκης (1912)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-30",
+    "name": "Εθνική Ημέρα Μνήμης Αγνοουμένων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-08",
+    "name": "Επέτειος του Ολοκαυτώματος του Αρκαδίου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-08",
+    "name": "Ημέρα της Πολεμικής Αεροπορίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-20",
+    "name": "Παγκόσμια Ημέρα για τα Δικαιώματα του Παιδιού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-25",
+    "name": "Ημέρα Εθνικής Αντίστασης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-05",
+    "name": "Διεθνής Ημέρα Εθελοντισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-06",
+    "name": "Ημέρα του Πολεμικού Ναυτικού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-13",
+    "name": "Ημέρα Μνήμης του Ολοκαυτώματος των Καλαβρύτων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-17",
+    "name": "Ημέρα του Πυροσβεστικού Σώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-24",
+    "name": "Παραμονή Χριστουγέννων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-31",
+    "name": "Παραμονή Πρωτοχρονιάς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-27",
+    "name": "Ημέρα Μνήμης Ελλήνων Εβραίων Μαρτύρων και Ηρώων του Ολοκαυτώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-09",
+    "name": "Παγκόσμια Ημέρα Ελληνικής Γλώσσας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-11",
+    "name": "Ευρωπαϊκή Ημέρα του 112",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-21",
+    "name": "Επέτειος Απελευθέρωσης των Ιωαννίνων (1913)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-04",
+    "name": "Τσικνοπέμπτη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 59 дней до православной Пасхи (11 дней до Чистого понедельника)"
+    }
+  },
+  {
+    "date": "2032-03-06",
+    "name": "Πανελλήνια Ημέρα κατά της Σχολικής Βίας και του Εκφοβισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-07",
+    "name": "Επέτειος Ενσωμάτωσης της Δωδεκανήσου (1948)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-08",
+    "name": "Παγκόσμια Ημέρα της Γυναίκας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-14",
+    "name": "Κυριακή της Τυρινής (Αποκριά)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до православной Пасхи"
+    }
+  },
+  {
+    "date": "2032-03-19",
+    "name": "Επέτειος Ίδρυσης του Λιμενικού Σώματος – Ελληνικής Ακτοφυλακής",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-27",
+    "name": "Παγκόσμια Ημέρα Θεάτρου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-01",
+    "name": "Πρωταπριλιά",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-06",
+    "name": "Ημέρα Θρακικού Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-19",
+    "name": "Ημέρα Φιλελληνισμού και Διεθνούς Αλληλεγγύης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-24",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Αρμενίων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-29",
+    "name": "Ημέρα Απόδημου Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-03",
+    "name": "Ημέρα του Στρατού Ξηράς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 апреля; если выпадает до или на православную Пасху — переносится на Светлый понедельник"
+    }
+  },
+  {
+    "date": "2032-05-09",
+    "name": "Ημέρα της Ευρώπης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-12",
+    "name": "Παγκόσμια Ημέρα Νοσηλευτών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-19",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Ελλήνων του Πόντου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-21",
+    "name": "Επέτειος Ένωσης των Επτανήσων (1864)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-10",
+    "name": "Ημέρα Μνήμης της Σφαγής του Διστόμου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-14",
+    "name": "Παγκόσμια Ημέρα Εθελοντή Αιμοδότη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-23",
+    "name": "Ευρωπαϊκή Ημέρα Μνήμης των Θυμάτων του Σταλινισμού και του Ναζισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-14",
+    "name": "Ημέρα Εθνικής Μνήμης της Γενοκτονίας των Ελλήνων της Μικράς Ασίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-24",
+    "name": "Πανελλήνια Ημέρα Σχολικού Αθλητισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница сентября (minedu.gov.gr)"
+    }
+  },
+  {
+    "date": "2032-09-27",
+    "name": "Παγκόσμια Ημέρα Τουρισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-05",
+    "name": "Παγκόσμια Ημέρα Εκπαιδευτικών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-12",
+    "name": "Επέτειος Απελευθέρωσης της Αθήνας (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-13",
+    "name": "Ημέρα Μακεδονικού Αγώνα",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-20",
+    "name": "Ημέρα της Ελληνικής Αστυνομίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-26",
+    "name": "Επέτειος Απελευθέρωσης της Θεσσαλονίκης (1912)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-30",
+    "name": "Εθνική Ημέρα Μνήμης Αγνοουμένων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-08",
+    "name": "Επέτειος του Ολοκαυτώματος του Αρκαδίου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-08",
+    "name": "Ημέρα της Πολεμικής Αεροπορίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-20",
+    "name": "Παγκόσμια Ημέρα για τα Δικαιώματα του Παιδιού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-25",
+    "name": "Ημέρα Εθνικής Αντίστασης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-05",
+    "name": "Διεθνής Ημέρα Εθελοντισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-06",
+    "name": "Ημέρα του Πολεμικού Ναυτικού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-13",
+    "name": "Ημέρα Μνήμης του Ολοκαυτώματος των Καλαβρύτων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-17",
+    "name": "Ημέρα του Πυροσβεστικού Σώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-24",
+    "name": "Παραμονή Χριστουγέννων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-31",
+    "name": "Παραμονή Πρωτοχρονιάς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-01-27",
+    "name": "Ημέρα Μνήμης Ελλήνων Εβραίων Μαρτύρων και Ηρώων του Ολοκαυτώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-09",
+    "name": "Παγκόσμια Ημέρα Ελληνικής Γλώσσας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-11",
+    "name": "Ευρωπαϊκή Ημέρα του 112",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-21",
+    "name": "Επέτειος Απελευθέρωσης των Ιωαννίνων (1913)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-24",
+    "name": "Τσικνοπέμπτη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 59 дней до православной Пасхи (11 дней до Чистого понедельника)"
+    }
+  },
+  {
+    "date": "2033-03-06",
+    "name": "Κυριακή της Τυρινής (Αποκριά)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до православной Пасхи"
+    }
+  },
+  {
+    "date": "2033-03-06",
+    "name": "Πανελλήνια Ημέρα κατά της Σχολικής Βίας και του Εκφοβισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-07",
+    "name": "Επέτειος Ενσωμάτωσης της Δωδεκανήσου (1948)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-08",
+    "name": "Παγκόσμια Ημέρα της Γυναίκας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-19",
+    "name": "Επέτειος Ίδρυσης του Λιμενικού Σώματος – Ελληνικής Ακτοφυλακής",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-27",
+    "name": "Παγκόσμια Ημέρα Θεάτρου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-01",
+    "name": "Πρωταπριλιά",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-06",
+    "name": "Ημέρα Θρακικού Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-19",
+    "name": "Ημέρα Φιλελληνισμού και Διεθνούς Αλληλεγγύης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-24",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Αρμενίων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-25",
+    "name": "Ημέρα του Στρατού Ξηράς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 апреля; если выпадает до или на православную Пасху — переносится на Светлый понедельник"
+    }
+  },
+  {
+    "date": "2033-04-29",
+    "name": "Ημέρα Απόδημου Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-09",
+    "name": "Ημέρα της Ευρώπης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-12",
+    "name": "Παγκόσμια Ημέρα Νοσηλευτών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-19",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Ελλήνων του Πόντου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-21",
+    "name": "Επέτειος Ένωσης των Επτανήσων (1864)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-10",
+    "name": "Ημέρα Μνήμης της Σφαγής του Διστόμου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-14",
+    "name": "Παγκόσμια Ημέρα Εθελοντή Αιμοδότη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-23",
+    "name": "Ευρωπαϊκή Ημέρα Μνήμης των Θυμάτων του Σταλινισμού και του Ναζισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-14",
+    "name": "Ημέρα Εθνικής Μνήμης της Γενοκτονίας των Ελλήνων της Μικράς Ασίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-27",
+    "name": "Παγκόσμια Ημέρα Τουρισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-30",
+    "name": "Πανελλήνια Ημέρα Σχολικού Αθλητισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница сентября (minedu.gov.gr)"
+    }
+  },
+  {
+    "date": "2033-10-05",
+    "name": "Παγκόσμια Ημέρα Εκπαιδευτικών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-12",
+    "name": "Επέτειος Απελευθέρωσης της Αθήνας (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-13",
+    "name": "Ημέρα Μακεδονικού Αγώνα",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-20",
+    "name": "Ημέρα της Ελληνικής Αστυνομίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-26",
+    "name": "Επέτειος Απελευθέρωσης της Θεσσαλονίκης (1912)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-30",
+    "name": "Εθνική Ημέρα Μνήμης Αγνοουμένων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-08",
+    "name": "Επέτειος του Ολοκαυτώματος του Αρκαδίου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-08",
+    "name": "Ημέρα της Πολεμικής Αεροπορίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-20",
+    "name": "Παγκόσμια Ημέρα για τα Δικαιώματα του Παιδιού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-25",
+    "name": "Ημέρα Εθνικής Αντίστασης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-05",
+    "name": "Διεθνής Ημέρα Εθελοντισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-06",
+    "name": "Ημέρα του Πολεμικού Ναυτικού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-13",
+    "name": "Ημέρα Μνήμης του Ολοκαυτώματος των Καλαβρύτων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-17",
+    "name": "Ημέρα του Πυροσβεστικού Σώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-24",
+    "name": "Παραμονή Χριστουγέννων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-31",
+    "name": "Παραμονή Πρωτοχρονιάς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-01-27",
+    "name": "Ημέρα Μνήμης Ελλήνων Εβραίων Μαρτύρων και Ηρώων του Ολοκαυτώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-09",
+    "name": "Παγκόσμια Ημέρα Ελληνικής Γλώσσας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-09",
+    "name": "Τσικνοπέμπτη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 59 дней до православной Пасхи (11 дней до Чистого понедельника)"
+    }
+  },
+  {
+    "date": "2034-02-11",
+    "name": "Ευρωπαϊκή Ημέρα του 112",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-19",
+    "name": "Κυριακή της Τυρινής (Αποκριά)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до православной Пасхи"
+    }
+  },
+  {
+    "date": "2034-02-21",
+    "name": "Επέτειος Απελευθέρωσης των Ιωαννίνων (1913)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-06",
+    "name": "Πανελλήνια Ημέρα κατά της Σχολικής Βίας και του Εκφοβισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-07",
+    "name": "Επέτειος Ενσωμάτωσης της Δωδεκανήσου (1948)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-08",
+    "name": "Παγκόσμια Ημέρα της Γυναίκας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-19",
+    "name": "Επέτειος Ίδρυσης του Λιμενικού Σώματος – Ελληνικής Ακτοφυλακής",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-27",
+    "name": "Παγκόσμια Ημέρα Θεάτρου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-01",
+    "name": "Πρωταπριλιά",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-06",
+    "name": "Ημέρα Θρακικού Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-19",
+    "name": "Ημέρα Φιλελληνισμού και Διεθνούς Αλληλεγγύης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-23",
+    "name": "Ημέρα του Στρατού Ξηράς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 апреля; если выпадает до или на православную Пасху — переносится на Светлый понедельник"
+    }
+  },
+  {
+    "date": "2034-04-24",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Αρμενίων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-29",
+    "name": "Ημέρα Απόδημου Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-09",
+    "name": "Ημέρα της Ευρώπης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-12",
+    "name": "Παγκόσμια Ημέρα Νοσηλευτών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-19",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Ελλήνων του Πόντου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-21",
+    "name": "Επέτειος Ένωσης των Επτανήσων (1864)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-10",
+    "name": "Ημέρα Μνήμης της Σφαγής του Διστόμου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-14",
+    "name": "Παγκόσμια Ημέρα Εθελοντή Αιμοδότη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-23",
+    "name": "Ευρωπαϊκή Ημέρα Μνήμης των Θυμάτων του Σταλινισμού και του Ναζισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-14",
+    "name": "Ημέρα Εθνικής Μνήμης της Γενοκτονίας των Ελλήνων της Μικράς Ασίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-27",
+    "name": "Παγκόσμια Ημέρα Τουρισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-29",
+    "name": "Πανελλήνια Ημέρα Σχολικού Αθλητισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница сентября (minedu.gov.gr)"
+    }
+  },
+  {
+    "date": "2034-10-05",
+    "name": "Παγκόσμια Ημέρα Εκπαιδευτικών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-12",
+    "name": "Επέτειος Απελευθέρωσης της Αθήνας (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-13",
+    "name": "Ημέρα Μακεδονικού Αγώνα",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-20",
+    "name": "Ημέρα της Ελληνικής Αστυνομίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-26",
+    "name": "Επέτειος Απελευθέρωσης της Θεσσαλονίκης (1912)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-30",
+    "name": "Εθνική Ημέρα Μνήμης Αγνοουμένων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-08",
+    "name": "Επέτειος του Ολοκαυτώματος του Αρκαδίου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-08",
+    "name": "Ημέρα της Πολεμικής Αεροπορίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-20",
+    "name": "Παγκόσμια Ημέρα για τα Δικαιώματα του Παιδιού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-25",
+    "name": "Ημέρα Εθνικής Αντίστασης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-05",
+    "name": "Διεθνής Ημέρα Εθελοντισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-06",
+    "name": "Ημέρα του Πολεμικού Ναυτικού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-13",
+    "name": "Ημέρα Μνήμης του Ολοκαυτώματος των Καλαβρύτων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-17",
+    "name": "Ημέρα του Πυροσβεστικού Σώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-24",
+    "name": "Παραμονή Χριστουγέννων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-31",
+    "name": "Παραμονή Πρωτοχρονιάς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-01-27",
+    "name": "Ημέρα Μνήμης Ελλήνων Εβραίων Μαρτύρων και Ηρώων του Ολοκαυτώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-09",
+    "name": "Παγκόσμια Ημέρα Ελληνικής Γλώσσας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-11",
+    "name": "Ευρωπαϊκή Ημέρα του 112",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-21",
+    "name": "Επέτειος Απελευθέρωσης των Ιωαννίνων (1913)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-01",
+    "name": "Τσικνοπέμπτη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 59 дней до православной Пасхи (11 дней до Чистого понедельника)"
+    }
+  },
+  {
+    "date": "2035-03-06",
+    "name": "Πανελλήνια Ημέρα κατά της Σχολικής Βίας και του Εκφοβισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-07",
+    "name": "Επέτειος Ενσωμάτωσης της Δωδεκανήσου (1948)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-08",
+    "name": "Παγκόσμια Ημέρα της Γυναίκας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-11",
+    "name": "Κυριακή της Τυρινής (Αποκριά)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до православной Пасхи"
+    }
+  },
+  {
+    "date": "2035-03-19",
+    "name": "Επέτειος Ίδρυσης του Λιμενικού Σώματος – Ελληνικής Ακτοφυλακής",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-27",
+    "name": "Παγκόσμια Ημέρα Θεάτρου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-01",
+    "name": "Πρωταπριλιά",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-06",
+    "name": "Ημέρα Θρακικού Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-19",
+    "name": "Ημέρα Φιλελληνισμού και Διεθνούς Αλληλεγγύης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-24",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Αρμενίων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-29",
+    "name": "Ημέρα Απόδημου Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-30",
+    "name": "Ημέρα του Στρατού Ξηράς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 апреля; если выпадает до или на православную Пасху — переносится на Светлый понедельник"
+    }
+  },
+  {
+    "date": "2035-05-09",
+    "name": "Ημέρα της Ευρώπης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-12",
+    "name": "Παγκόσμια Ημέρα Νοσηλευτών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-19",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Ελλήνων του Πόντου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-21",
+    "name": "Επέτειος Ένωσης των Επτανήσων (1864)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-10",
+    "name": "Ημέρα Μνήμης της Σφαγής του Διστόμου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-14",
+    "name": "Παγκόσμια Ημέρα Εθελοντή Αιμοδότη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-23",
+    "name": "Ευρωπαϊκή Ημέρα Μνήμης των Θυμάτων του Σταλινισμού και του Ναζισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-14",
+    "name": "Ημέρα Εθνικής Μνήμης της Γενοκτονίας των Ελλήνων της Μικράς Ασίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-27",
+    "name": "Παγκόσμια Ημέρα Τουρισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-28",
+    "name": "Πανελλήνια Ημέρα Σχολικού Αθλητισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница сентября (minedu.gov.gr)"
+    }
+  },
+  {
+    "date": "2035-10-05",
+    "name": "Παγκόσμια Ημέρα Εκπαιδευτικών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-12",
+    "name": "Επέτειος Απελευθέρωσης της Αθήνας (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-13",
+    "name": "Ημέρα Μακεδονικού Αγώνα",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-20",
+    "name": "Ημέρα της Ελληνικής Αστυνομίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-26",
+    "name": "Επέτειος Απελευθέρωσης της Θεσσαλονίκης (1912)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-30",
+    "name": "Εθνική Ημέρα Μνήμης Αγνοουμένων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-08",
+    "name": "Επέτειος του Ολοκαυτώματος του Αρκαδίου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-08",
+    "name": "Ημέρα της Πολεμικής Αεροπορίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-20",
+    "name": "Παγκόσμια Ημέρα για τα Δικαιώματα του Παιδιού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-25",
+    "name": "Ημέρα Εθνικής Αντίστασης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-05",
+    "name": "Διεθνής Ημέρα Εθελοντισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-06",
+    "name": "Ημέρα του Πολεμικού Ναυτικού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-13",
+    "name": "Ημέρα Μνήμης του Ολοκαυτώματος των Καλαβρύτων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-17",
+    "name": "Ημέρα του Πυροσβεστικού Σώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-24",
+    "name": "Παραμονή Χριστουγέννων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-31",
+    "name": "Παραμονή Πρωτοχρονιάς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-01-27",
+    "name": "Ημέρα Μνήμης Ελλήνων Εβραίων Μαρτύρων και Ηρώων του Ολοκαυτώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-09",
+    "name": "Παγκόσμια Ημέρα Ελληνικής Γλώσσας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-11",
+    "name": "Ευρωπαϊκή Ημέρα του 112",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-21",
+    "name": "Επέτειος Απελευθέρωσης των Ιωαννίνων (1913)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-21",
+    "name": "Τσικνοπέμπτη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 59 дней до православной Пасхи (11 дней до Чистого понедельника)"
+    }
+  },
+  {
+    "date": "2036-03-02",
+    "name": "Κυριακή της Τυρινής (Αποκριά)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до православной Пасхи"
+    }
+  },
+  {
+    "date": "2036-03-06",
+    "name": "Πανελλήνια Ημέρα κατά της Σχολικής Βίας και του Εκφοβισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-07",
+    "name": "Επέτειος Ενσωμάτωσης της Δωδεκανήσου (1948)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-08",
+    "name": "Παγκόσμια Ημέρα της Γυναίκας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-19",
+    "name": "Επέτειος Ίδρυσης του Λιμενικού Σώματος – Ελληνικής Ακτοφυλακής",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-27",
+    "name": "Παγκόσμια Ημέρα Θεάτρου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-01",
+    "name": "Πρωταπριλιά",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-06",
+    "name": "Ημέρα Θρακικού Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-19",
+    "name": "Ημέρα Φιλελληνισμού και Διεθνούς Αλληλεγγύης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-23",
+    "name": "Ημέρα του Στρατού Ξηράς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 апреля; если выпадает до или на православную Пасху — переносится на Светлый понедельник"
+    }
+  },
+  {
+    "date": "2036-04-24",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Αρμενίων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-29",
+    "name": "Ημέρα Απόδημου Ελληνισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-09",
+    "name": "Ημέρα της Ευρώπης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-12",
+    "name": "Παγκόσμια Ημέρα Νοσηλευτών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-19",
+    "name": "Ημέρα Μνήμης της Γενοκτονίας των Ελλήνων του Πόντου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-21",
+    "name": "Επέτειος Ένωσης των Επτανήσων (1864)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-10",
+    "name": "Ημέρα Μνήμης της Σφαγής του Διστόμου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-14",
+    "name": "Παγκόσμια Ημέρα Εθελοντή Αιμοδότη",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-23",
+    "name": "Ευρωπαϊκή Ημέρα Μνήμης των Θυμάτων του Σταλινισμού και του Ναζισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-14",
+    "name": "Ημέρα Εθνικής Μνήμης της Γενοκτονίας των Ελλήνων της Μικράς Ασίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-26",
+    "name": "Πανελλήνια Ημέρα Σχολικού Αθλητισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница сентября (minedu.gov.gr)"
+    }
+  },
+  {
+    "date": "2036-09-27",
+    "name": "Παγκόσμια Ημέρα Τουρισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-05",
+    "name": "Παγκόσμια Ημέρα Εκπαιδευτικών",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-12",
+    "name": "Επέτειος Απελευθέρωσης της Αθήνας (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-13",
+    "name": "Ημέρα Μακεδονικού Αγώνα",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-20",
+    "name": "Ημέρα της Ελληνικής Αστυνομίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-26",
+    "name": "Επέτειος Απελευθέρωσης της Θεσσαλονίκης (1912)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-30",
+    "name": "Εθνική Ημέρα Μνήμης Αγνοουμένων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-08",
+    "name": "Επέτειος του Ολοκαυτώματος του Αρκαδίου",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-08",
+    "name": "Ημέρα της Πολεμικής Αεροπορίας",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-20",
+    "name": "Παγκόσμια Ημέρα για τα Δικαιώματα του Παιδιού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-25",
+    "name": "Ημέρα Εθνικής Αντίστασης",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-05",
+    "name": "Διεθνής Ημέρα Εθελοντισμού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-06",
+    "name": "Ημέρα του Πολεμικού Ναυτικού",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-13",
+    "name": "Ημέρα Μνήμης του Ολοκαυτώματος των Καλαβρύτων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-17",
+    "name": "Ημέρα του Πυροσβεστικού Σώματος",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-24",
+    "name": "Παραμονή Χριστουγέννων",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-31",
+    "name": "Παραμονή Πρωτοχρονιάς",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  }
+]
