@@ -1,1 +1,6674 @@
-[]
+[
+  {
+    "date": "2025-01-06",
+    "name": "Driekoningen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-01-31",
+    "name": "Verjaardag Prinses Beatrix (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-07",
+    "name": "Warmetruiendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница февраля"
+    }
+  },
+  {
+    "date": "2025-03-02",
+    "name": "Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -49,
+      "description": "Воскресенье за 49 дней до католической Пасхи (-49 дней)"
+    }
+  },
+  {
+    "date": "2025-03-03",
+    "name": "Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -48,
+      "description": "Понедельник за 48 дней до католической Пасхи (-48 дней)"
+    }
+  },
+  {
+    "date": "2025-03-04",
+    "name": "Carnaval (Dinsdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -47,
+      "description": "Вторник за 47 дней до католической Пасхи (-47 дней)"
+    }
+  },
+  {
+    "date": "2025-03-06",
+    "name": "Dag van de Doktersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 3,
+      "occurrence": 1,
+      "description": "Первый четверг марта"
+    }
+  },
+  {
+    "date": "2025-03-08",
+    "name": "Internationale Vrouwendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-15",
+    "name": "Landelijke Opschoondag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота марта"
+    }
+  },
+  {
+    "date": "2025-04-01",
+    "name": "1 april (Aprilgrappendag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-17",
+    "name": "Secretaressedag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг апреля"
+    }
+  },
+  {
+    "date": "2025-04-25",
+    "name": "Koningsnacht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
+    }
+  },
+  {
+    "date": "2025-05-01",
+    "name": "Dag van de Arbeid",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-04",
+    "name": "Dodenherdenking",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-09",
+    "name": "Europadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-12",
+    "name": "Dag van de Verpleging (Dag van de Zorg)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-17",
+    "name": "Verjaardag Koningin Máxima (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-04",
+    "name": "Opa en Omadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-21",
+    "name": "Dag van de Bouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота июня"
+    }
+  },
+  {
+    "date": "2025-06-28",
+    "name": "Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота июня"
+    }
+  },
+  {
+    "date": "2025-08-15",
+    "name": "Nationale Indiëherdenking (15 augustus 1945)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-02",
+    "name": "Duurzame Dinsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 1,
+      "description": "Первый вторник сентября"
+    }
+  },
+  {
+    "date": "2025-09-13",
+    "name": "Open Monumentendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота сентября"
+    }
+  },
+  {
+    "date": "2025-09-16",
+    "name": "Prinsjesdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник сентября"
+    }
+  },
+  {
+    "date": "2025-09-18",
+    "name": "Dag van de Pedagogisch Medewerker (Dag van de Leidster)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг сентября"
+    }
+  },
+  {
+    "date": "2025-09-23",
+    "name": "Dag van de Apothekersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 4,
+      "description": "Четвёртый вторник сентября"
+    }
+  },
+  {
+    "date": "2025-09-27",
+    "name": "Burendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 4,
+      "description": "Четвёртая суббота сентября"
+    }
+  },
+  {
+    "date": "2025-10-03",
+    "name": "Nationale Ouderendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница октября"
+    }
+  },
+  {
+    "date": "2025-10-04",
+    "name": "Dierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-05",
+    "name": "Dag van de Leraar",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-11",
+    "name": "Coming Out Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-31",
+    "name": "Halloween",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-10",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-11",
+    "name": "Sint-Maarten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-19",
+    "name": "Nationale Boomfeestdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 2,
+      "occurrence": 3,
+      "description": "Третья среда ноября"
+    }
+  },
+  {
+    "date": "2025-11-21",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": 3,
+      "description": "Третья пятница ноября"
+    }
+  },
+  {
+    "date": "2025-12-07",
+    "name": "Verjaardag Prinses Catharina-Amalia (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-11",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": 2,
+      "description": "Второй четверг декабря"
+    }
+  },
+  {
+    "date": "2025-12-12",
+    "name": "Paarse Vrijdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница декабря"
+    }
+  },
+  {
+    "date": "2025-12-15",
+    "name": "Koninkrijksdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-01-06",
+    "name": "Driekoningen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-01-31",
+    "name": "Verjaardag Prinses Beatrix (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-06",
+    "name": "Warmetruiendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница февраля"
+    }
+  },
+  {
+    "date": "2026-02-15",
+    "name": "Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -49,
+      "description": "Воскресенье за 49 дней до католической Пасхи (-49 дней)"
+    }
+  },
+  {
+    "date": "2026-02-16",
+    "name": "Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -48,
+      "description": "Понедельник за 48 дней до католической Пасхи (-48 дней)"
+    }
+  },
+  {
+    "date": "2026-02-17",
+    "name": "Carnaval (Dinsdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -47,
+      "description": "Вторник за 47 дней до католической Пасхи (-47 дней)"
+    }
+  },
+  {
+    "date": "2026-03-05",
+    "name": "Dag van de Doktersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 3,
+      "occurrence": 1,
+      "description": "Первый четверг марта"
+    }
+  },
+  {
+    "date": "2026-03-08",
+    "name": "Internationale Vrouwendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-21",
+    "name": "Landelijke Opschoondag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота марта"
+    }
+  },
+  {
+    "date": "2026-04-01",
+    "name": "1 april (Aprilgrappendag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-16",
+    "name": "Secretaressedag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг апреля"
+    }
+  },
+  {
+    "date": "2026-04-26",
+    "name": "Koningsnacht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
+    }
+  },
+  {
+    "date": "2026-05-01",
+    "name": "Dag van de Arbeid",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-04",
+    "name": "Dodenherdenking",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-09",
+    "name": "Europadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-12",
+    "name": "Dag van de Verpleging (Dag van de Zorg)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-17",
+    "name": "Verjaardag Koningin Máxima (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-04",
+    "name": "Opa en Omadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-20",
+    "name": "Dag van de Bouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота июня"
+    }
+  },
+  {
+    "date": "2026-06-27",
+    "name": "Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота июня"
+    }
+  },
+  {
+    "date": "2026-08-15",
+    "name": "Nationale Indiëherdenking (15 augustus 1945)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-01",
+    "name": "Duurzame Dinsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 1,
+      "description": "Первый вторник сентября"
+    }
+  },
+  {
+    "date": "2026-09-12",
+    "name": "Open Monumentendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота сентября"
+    }
+  },
+  {
+    "date": "2026-09-15",
+    "name": "Prinsjesdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник сентября"
+    }
+  },
+  {
+    "date": "2026-09-17",
+    "name": "Dag van de Pedagogisch Medewerker (Dag van de Leidster)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг сентября"
+    }
+  },
+  {
+    "date": "2026-09-22",
+    "name": "Dag van de Apothekersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 4,
+      "description": "Четвёртый вторник сентября"
+    }
+  },
+  {
+    "date": "2026-09-26",
+    "name": "Burendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 4,
+      "description": "Четвёртая суббота сентября"
+    }
+  },
+  {
+    "date": "2026-10-02",
+    "name": "Nationale Ouderendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница октября"
+    }
+  },
+  {
+    "date": "2026-10-04",
+    "name": "Dierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-05",
+    "name": "Dag van de Leraar",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-11",
+    "name": "Coming Out Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-31",
+    "name": "Halloween",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-10",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-11",
+    "name": "Sint-Maarten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-18",
+    "name": "Nationale Boomfeestdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 2,
+      "occurrence": 3,
+      "description": "Третья среда ноября"
+    }
+  },
+  {
+    "date": "2026-11-20",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": 3,
+      "description": "Третья пятница ноября"
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "name": "Verjaardag Prinses Catharina-Amalia (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-10",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": 2,
+      "description": "Второй четверг декабря"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "name": "Paarse Vrijdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница декабря"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "name": "Koninkrijksdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-01-06",
+    "name": "Driekoningen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-01-31",
+    "name": "Verjaardag Prinses Beatrix (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-05",
+    "name": "Warmetruiendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница февраля"
+    }
+  },
+  {
+    "date": "2027-02-07",
+    "name": "Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -49,
+      "description": "Воскресенье за 49 дней до католической Пасхи (-49 дней)"
+    }
+  },
+  {
+    "date": "2027-02-08",
+    "name": "Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -48,
+      "description": "Понедельник за 48 дней до католической Пасхи (-48 дней)"
+    }
+  },
+  {
+    "date": "2027-02-09",
+    "name": "Carnaval (Dinsdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -47,
+      "description": "Вторник за 47 дней до католической Пасхи (-47 дней)"
+    }
+  },
+  {
+    "date": "2027-03-04",
+    "name": "Dag van de Doktersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 3,
+      "occurrence": 1,
+      "description": "Первый четверг марта"
+    }
+  },
+  {
+    "date": "2027-03-08",
+    "name": "Internationale Vrouwendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-20",
+    "name": "Landelijke Opschoondag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота марта"
+    }
+  },
+  {
+    "date": "2027-04-01",
+    "name": "1 april (Aprilgrappendag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-15",
+    "name": "Secretaressedag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг апреля"
+    }
+  },
+  {
+    "date": "2027-04-26",
+    "name": "Koningsnacht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
+    }
+  },
+  {
+    "date": "2027-05-01",
+    "name": "Dag van de Arbeid",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-04",
+    "name": "Dodenherdenking",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-09",
+    "name": "Europadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-12",
+    "name": "Dag van de Verpleging (Dag van de Zorg)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-17",
+    "name": "Verjaardag Koningin Máxima (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-04",
+    "name": "Opa en Omadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-19",
+    "name": "Dag van de Bouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота июня"
+    }
+  },
+  {
+    "date": "2027-06-26",
+    "name": "Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота июня"
+    }
+  },
+  {
+    "date": "2027-08-15",
+    "name": "Nationale Indiëherdenking (15 augustus 1945)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-07",
+    "name": "Duurzame Dinsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 1,
+      "description": "Первый вторник сентября"
+    }
+  },
+  {
+    "date": "2027-09-11",
+    "name": "Open Monumentendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота сентября"
+    }
+  },
+  {
+    "date": "2027-09-16",
+    "name": "Dag van de Pedagogisch Medewerker (Dag van de Leidster)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг сентября"
+    }
+  },
+  {
+    "date": "2027-09-21",
+    "name": "Prinsjesdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник сентября"
+    }
+  },
+  {
+    "date": "2027-09-25",
+    "name": "Burendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 4,
+      "description": "Четвёртая суббота сентября"
+    }
+  },
+  {
+    "date": "2027-09-28",
+    "name": "Dag van de Apothekersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 4,
+      "description": "Четвёртый вторник сентября"
+    }
+  },
+  {
+    "date": "2027-10-01",
+    "name": "Nationale Ouderendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница октября"
+    }
+  },
+  {
+    "date": "2027-10-04",
+    "name": "Dierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-05",
+    "name": "Dag van de Leraar",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-11",
+    "name": "Coming Out Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-31",
+    "name": "Halloween",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-10",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-11",
+    "name": "Sint-Maarten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-17",
+    "name": "Nationale Boomfeestdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 2,
+      "occurrence": 3,
+      "description": "Третья среда ноября"
+    }
+  },
+  {
+    "date": "2027-11-19",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": 3,
+      "description": "Третья пятница ноября"
+    }
+  },
+  {
+    "date": "2027-12-07",
+    "name": "Verjaardag Prinses Catharina-Amalia (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-09",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": 2,
+      "description": "Второй четверг декабря"
+    }
+  },
+  {
+    "date": "2027-12-10",
+    "name": "Paarse Vrijdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница декабря"
+    }
+  },
+  {
+    "date": "2027-12-15",
+    "name": "Koninkrijksdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-01-01",
+    "name": "Nieuwjaarsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-01-06",
+    "name": "Driekoningen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-01-31",
+    "name": "Verjaardag Prinses Beatrix (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-04",
+    "name": "Warmetruiendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница февраля"
+    }
+  },
+  {
+    "date": "2028-02-27",
+    "name": "Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -49,
+      "description": "Воскресенье за 49 дней до католической Пасхи (-49 дней)"
+    }
+  },
+  {
+    "date": "2028-02-28",
+    "name": "Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -48,
+      "description": "Понедельник за 48 дней до католической Пасхи (-48 дней)"
+    }
+  },
+  {
+    "date": "2028-02-29",
+    "name": "Carnaval (Dinsdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -47,
+      "description": "Вторник за 47 дней до католической Пасхи (-47 дней)"
+    }
+  },
+  {
+    "date": "2028-03-02",
+    "name": "Dag van de Doktersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 3,
+      "occurrence": 1,
+      "description": "Первый четверг марта"
+    }
+  },
+  {
+    "date": "2028-03-08",
+    "name": "Internationale Vrouwendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-18",
+    "name": "Landelijke Opschoondag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота марта"
+    }
+  },
+  {
+    "date": "2028-04-01",
+    "name": "1 april (Aprilgrappendag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-14",
+    "name": "Goede vrijdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2028-04-16",
+    "name": "Eerste paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2028-04-17",
+    "name": "Tweede paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2028-04-20",
+    "name": "Secretaressedag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг апреля"
+    }
+  },
+  {
+    "date": "2028-04-26",
+    "name": "Koningsnacht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
+    }
+  },
+  {
+    "date": "2028-04-27",
+    "name": "Koningsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-01",
+    "name": "Dag van de Arbeid",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-04",
+    "name": "Dodenherdenking",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-05",
+    "name": "Bevrijdingsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-09",
+    "name": "Europadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-12",
+    "name": "Dag van de Verpleging (Dag van de Zorg)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-17",
+    "name": "Verjaardag Koningin Máxima (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-25",
+    "name": "Hemelvaartsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2028-06-04",
+    "name": "Eerste pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2028-06-04",
+    "name": "Opa en Omadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-05",
+    "name": "Tweede pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2028-06-17",
+    "name": "Dag van de Bouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота июня"
+    }
+  },
+  {
+    "date": "2028-06-24",
+    "name": "Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота июня"
+    }
+  },
+  {
+    "date": "2028-08-15",
+    "name": "Nationale Indiëherdenking (15 augustus 1945)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-05",
+    "name": "Duurzame Dinsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 1,
+      "description": "Первый вторник сентября"
+    }
+  },
+  {
+    "date": "2028-09-09",
+    "name": "Open Monumentendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота сентября"
+    }
+  },
+  {
+    "date": "2028-09-19",
+    "name": "Prinsjesdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник сентября"
+    }
+  },
+  {
+    "date": "2028-09-21",
+    "name": "Dag van de Pedagogisch Medewerker (Dag van de Leidster)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг сентября"
+    }
+  },
+  {
+    "date": "2028-09-23",
+    "name": "Burendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 4,
+      "description": "Четвёртая суббота сентября"
+    }
+  },
+  {
+    "date": "2028-09-26",
+    "name": "Dag van de Apothekersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 4,
+      "description": "Четвёртый вторник сентября"
+    }
+  },
+  {
+    "date": "2028-10-04",
+    "name": "Dierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-05",
+    "name": "Dag van de Leraar",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-06",
+    "name": "Nationale Ouderendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница октября"
+    }
+  },
+  {
+    "date": "2028-10-11",
+    "name": "Coming Out Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-31",
+    "name": "Halloween",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-10",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-11",
+    "name": "Sint-Maarten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-15",
+    "name": "Nationale Boomfeestdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 2,
+      "occurrence": 3,
+      "description": "Третья среда ноября"
+    }
+  },
+  {
+    "date": "2028-11-17",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": 3,
+      "description": "Третья пятница ноября"
+    }
+  },
+  {
+    "date": "2028-12-07",
+    "name": "Verjaardag Prinses Catharina-Amalia (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-08",
+    "name": "Paarse Vrijdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница декабря"
+    }
+  },
+  {
+    "date": "2028-12-14",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": 2,
+      "description": "Второй четверг декабря"
+    }
+  },
+  {
+    "date": "2028-12-15",
+    "name": "Koninkrijksdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-25",
+    "name": "Eerste kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2028-12-26",
+    "name": "Tweede kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2029-01-01",
+    "name": "Nieuwjaarsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-01-06",
+    "name": "Driekoningen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-01-31",
+    "name": "Verjaardag Prinses Beatrix (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-02",
+    "name": "Warmetruiendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница февраля"
+    }
+  },
+  {
+    "date": "2029-02-11",
+    "name": "Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -49,
+      "description": "Воскресенье за 49 дней до католической Пасхи (-49 дней)"
+    }
+  },
+  {
+    "date": "2029-02-12",
+    "name": "Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -48,
+      "description": "Понедельник за 48 дней до католической Пасхи (-48 дней)"
+    }
+  },
+  {
+    "date": "2029-02-13",
+    "name": "Carnaval (Dinsdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -47,
+      "description": "Вторник за 47 дней до католической Пасхи (-47 дней)"
+    }
+  },
+  {
+    "date": "2029-03-01",
+    "name": "Dag van de Doktersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 3,
+      "occurrence": 1,
+      "description": "Первый четверг марта"
+    }
+  },
+  {
+    "date": "2029-03-08",
+    "name": "Internationale Vrouwendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-17",
+    "name": "Landelijke Opschoondag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота марта"
+    }
+  },
+  {
+    "date": "2029-03-30",
+    "name": "Goede vrijdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2029-04-01",
+    "name": "1 april (Aprilgrappendag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-01",
+    "name": "Eerste paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2029-04-02",
+    "name": "Tweede paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2029-04-19",
+    "name": "Secretaressedag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг апреля"
+    }
+  },
+  {
+    "date": "2029-04-26",
+    "name": "Koningsnacht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
+    }
+  },
+  {
+    "date": "2029-04-27",
+    "name": "Koningsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-01",
+    "name": "Dag van de Arbeid",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-04",
+    "name": "Dodenherdenking",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-05",
+    "name": "Bevrijdingsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-09",
+    "name": "Europadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-10",
+    "name": "Hemelvaartsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2029-05-12",
+    "name": "Dag van de Verpleging (Dag van de Zorg)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-17",
+    "name": "Verjaardag Koningin Máxima (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-20",
+    "name": "Eerste pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2029-05-21",
+    "name": "Tweede pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2029-06-04",
+    "name": "Opa en Omadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-16",
+    "name": "Dag van de Bouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота июня"
+    }
+  },
+  {
+    "date": "2029-06-30",
+    "name": "Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота июня"
+    }
+  },
+  {
+    "date": "2029-08-15",
+    "name": "Nationale Indiëherdenking (15 augustus 1945)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-04",
+    "name": "Duurzame Dinsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 1,
+      "description": "Первый вторник сентября"
+    }
+  },
+  {
+    "date": "2029-09-08",
+    "name": "Open Monumentendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота сентября"
+    }
+  },
+  {
+    "date": "2029-09-18",
+    "name": "Prinsjesdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник сентября"
+    }
+  },
+  {
+    "date": "2029-09-20",
+    "name": "Dag van de Pedagogisch Medewerker (Dag van de Leidster)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг сентября"
+    }
+  },
+  {
+    "date": "2029-09-22",
+    "name": "Burendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 4,
+      "description": "Четвёртая суббота сентября"
+    }
+  },
+  {
+    "date": "2029-09-25",
+    "name": "Dag van de Apothekersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 4,
+      "description": "Четвёртый вторник сентября"
+    }
+  },
+  {
+    "date": "2029-10-04",
+    "name": "Dierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-05",
+    "name": "Dag van de Leraar",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-05",
+    "name": "Nationale Ouderendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница октября"
+    }
+  },
+  {
+    "date": "2029-10-11",
+    "name": "Coming Out Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-31",
+    "name": "Halloween",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-10",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-11",
+    "name": "Sint-Maarten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-16",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": 3,
+      "description": "Третья пятница ноября"
+    }
+  },
+  {
+    "date": "2029-11-21",
+    "name": "Nationale Boomfeestdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 2,
+      "occurrence": 3,
+      "description": "Третья среда ноября"
+    }
+  },
+  {
+    "date": "2029-12-07",
+    "name": "Verjaardag Prinses Catharina-Amalia (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-13",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": 2,
+      "description": "Второй четверг декабря"
+    }
+  },
+  {
+    "date": "2029-12-14",
+    "name": "Paarse Vrijdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница декабря"
+    }
+  },
+  {
+    "date": "2029-12-15",
+    "name": "Koninkrijksdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-25",
+    "name": "Eerste kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2029-12-26",
+    "name": "Tweede kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2030-01-01",
+    "name": "Nieuwjaarsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-06",
+    "name": "Driekoningen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-31",
+    "name": "Verjaardag Prinses Beatrix (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-01",
+    "name": "Warmetruiendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница февраля"
+    }
+  },
+  {
+    "date": "2030-03-03",
+    "name": "Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -49,
+      "description": "Воскресенье за 49 дней до католической Пасхи (-49 дней)"
+    }
+  },
+  {
+    "date": "2030-03-04",
+    "name": "Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -48,
+      "description": "Понедельник за 48 дней до католической Пасхи (-48 дней)"
+    }
+  },
+  {
+    "date": "2030-03-05",
+    "name": "Carnaval (Dinsdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -47,
+      "description": "Вторник за 47 дней до католической Пасхи (-47 дней)"
+    }
+  },
+  {
+    "date": "2030-03-07",
+    "name": "Dag van de Doktersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 3,
+      "occurrence": 1,
+      "description": "Первый четверг марта"
+    }
+  },
+  {
+    "date": "2030-03-08",
+    "name": "Internationale Vrouwendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-16",
+    "name": "Landelijke Opschoondag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота марта"
+    }
+  },
+  {
+    "date": "2030-04-01",
+    "name": "1 april (Aprilgrappendag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-18",
+    "name": "Secretaressedag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг апреля"
+    }
+  },
+  {
+    "date": "2030-04-19",
+    "name": "Goede vrijdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2030-04-21",
+    "name": "Eerste paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2030-04-22",
+    "name": "Tweede paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2030-04-26",
+    "name": "Koningsnacht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
+    }
+  },
+  {
+    "date": "2030-04-27",
+    "name": "Koningsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-01",
+    "name": "Dag van de Arbeid",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-04",
+    "name": "Dodenherdenking",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-05",
+    "name": "Bevrijdingsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-09",
+    "name": "Europadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-12",
+    "name": "Dag van de Verpleging (Dag van de Zorg)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-17",
+    "name": "Verjaardag Koningin Máxima (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-30",
+    "name": "Hemelvaartsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2030-06-04",
+    "name": "Opa en Omadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-09",
+    "name": "Eerste pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2030-06-10",
+    "name": "Tweede pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2030-06-15",
+    "name": "Dag van de Bouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота июня"
+    }
+  },
+  {
+    "date": "2030-06-29",
+    "name": "Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота июня"
+    }
+  },
+  {
+    "date": "2030-08-15",
+    "name": "Nationale Indiëherdenking (15 augustus 1945)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-03",
+    "name": "Duurzame Dinsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 1,
+      "description": "Первый вторник сентября"
+    }
+  },
+  {
+    "date": "2030-09-14",
+    "name": "Open Monumentendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота сентября"
+    }
+  },
+  {
+    "date": "2030-09-17",
+    "name": "Prinsjesdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник сентября"
+    }
+  },
+  {
+    "date": "2030-09-19",
+    "name": "Dag van de Pedagogisch Medewerker (Dag van de Leidster)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг сентября"
+    }
+  },
+  {
+    "date": "2030-09-24",
+    "name": "Dag van de Apothekersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 4,
+      "description": "Четвёртый вторник сентября"
+    }
+  },
+  {
+    "date": "2030-09-28",
+    "name": "Burendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 4,
+      "description": "Четвёртая суббота сентября"
+    }
+  },
+  {
+    "date": "2030-10-04",
+    "name": "Dierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-04",
+    "name": "Nationale Ouderendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница октября"
+    }
+  },
+  {
+    "date": "2030-10-05",
+    "name": "Dag van de Leraar",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-11",
+    "name": "Coming Out Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-31",
+    "name": "Halloween",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-10",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-11",
+    "name": "Sint-Maarten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-15",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": 3,
+      "description": "Третья пятница ноября"
+    }
+  },
+  {
+    "date": "2030-11-20",
+    "name": "Nationale Boomfeestdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 2,
+      "occurrence": 3,
+      "description": "Третья среда ноября"
+    }
+  },
+  {
+    "date": "2030-12-07",
+    "name": "Verjaardag Prinses Catharina-Amalia (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-12",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": 2,
+      "description": "Второй четверг декабря"
+    }
+  },
+  {
+    "date": "2030-12-13",
+    "name": "Paarse Vrijdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница декабря"
+    }
+  },
+  {
+    "date": "2030-12-15",
+    "name": "Koninkrijksdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-25",
+    "name": "Eerste kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2030-12-26",
+    "name": "Tweede kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2031-01-01",
+    "name": "Nieuwjaarsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-06",
+    "name": "Driekoningen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-31",
+    "name": "Verjaardag Prinses Beatrix (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-07",
+    "name": "Warmetruiendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница февраля"
+    }
+  },
+  {
+    "date": "2031-02-23",
+    "name": "Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -49,
+      "description": "Воскресенье за 49 дней до католической Пасхи (-49 дней)"
+    }
+  },
+  {
+    "date": "2031-02-24",
+    "name": "Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -48,
+      "description": "Понедельник за 48 дней до католической Пасхи (-48 дней)"
+    }
+  },
+  {
+    "date": "2031-02-25",
+    "name": "Carnaval (Dinsdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -47,
+      "description": "Вторник за 47 дней до католической Пасхи (-47 дней)"
+    }
+  },
+  {
+    "date": "2031-03-06",
+    "name": "Dag van de Doktersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 3,
+      "occurrence": 1,
+      "description": "Первый четверг марта"
+    }
+  },
+  {
+    "date": "2031-03-08",
+    "name": "Internationale Vrouwendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-15",
+    "name": "Landelijke Opschoondag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота марта"
+    }
+  },
+  {
+    "date": "2031-04-01",
+    "name": "1 april (Aprilgrappendag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-11",
+    "name": "Goede vrijdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2031-04-13",
+    "name": "Eerste paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2031-04-14",
+    "name": "Tweede paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2031-04-17",
+    "name": "Secretaressedag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг апреля"
+    }
+  },
+  {
+    "date": "2031-04-25",
+    "name": "Koningsnacht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
+    }
+  },
+  {
+    "date": "2031-04-26",
+    "name": "Koningsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-01",
+    "name": "Dag van de Arbeid",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-04",
+    "name": "Dodenherdenking",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-05",
+    "name": "Bevrijdingsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-09",
+    "name": "Europadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-12",
+    "name": "Dag van de Verpleging (Dag van de Zorg)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-17",
+    "name": "Verjaardag Koningin Máxima (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-22",
+    "name": "Hemelvaartsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2031-06-01",
+    "name": "Eerste pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2031-06-02",
+    "name": "Tweede pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2031-06-04",
+    "name": "Opa en Omadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-21",
+    "name": "Dag van de Bouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота июня"
+    }
+  },
+  {
+    "date": "2031-06-28",
+    "name": "Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота июня"
+    }
+  },
+  {
+    "date": "2031-08-15",
+    "name": "Nationale Indiëherdenking (15 augustus 1945)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-02",
+    "name": "Duurzame Dinsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 1,
+      "description": "Первый вторник сентября"
+    }
+  },
+  {
+    "date": "2031-09-13",
+    "name": "Open Monumentendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота сентября"
+    }
+  },
+  {
+    "date": "2031-09-16",
+    "name": "Prinsjesdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник сентября"
+    }
+  },
+  {
+    "date": "2031-09-18",
+    "name": "Dag van de Pedagogisch Medewerker (Dag van de Leidster)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг сентября"
+    }
+  },
+  {
+    "date": "2031-09-23",
+    "name": "Dag van de Apothekersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 4,
+      "description": "Четвёртый вторник сентября"
+    }
+  },
+  {
+    "date": "2031-09-27",
+    "name": "Burendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 4,
+      "description": "Четвёртая суббота сентября"
+    }
+  },
+  {
+    "date": "2031-10-03",
+    "name": "Nationale Ouderendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница октября"
+    }
+  },
+  {
+    "date": "2031-10-04",
+    "name": "Dierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-05",
+    "name": "Dag van de Leraar",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-11",
+    "name": "Coming Out Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-31",
+    "name": "Halloween",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-10",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-11",
+    "name": "Sint-Maarten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-19",
+    "name": "Nationale Boomfeestdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 2,
+      "occurrence": 3,
+      "description": "Третья среда ноября"
+    }
+  },
+  {
+    "date": "2031-11-21",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": 3,
+      "description": "Третья пятница ноября"
+    }
+  },
+  {
+    "date": "2031-12-07",
+    "name": "Verjaardag Prinses Catharina-Amalia (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-11",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": 2,
+      "description": "Второй четверг декабря"
+    }
+  },
+  {
+    "date": "2031-12-12",
+    "name": "Paarse Vrijdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница декабря"
+    }
+  },
+  {
+    "date": "2031-12-15",
+    "name": "Koninkrijksdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-25",
+    "name": "Eerste kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2031-12-26",
+    "name": "Tweede kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2032-01-01",
+    "name": "Nieuwjaarsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-06",
+    "name": "Driekoningen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-31",
+    "name": "Verjaardag Prinses Beatrix (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-06",
+    "name": "Warmetruiendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница февраля"
+    }
+  },
+  {
+    "date": "2032-02-08",
+    "name": "Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -49,
+      "description": "Воскресенье за 49 дней до католической Пасхи (-49 дней)"
+    }
+  },
+  {
+    "date": "2032-02-09",
+    "name": "Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -48,
+      "description": "Понедельник за 48 дней до католической Пасхи (-48 дней)"
+    }
+  },
+  {
+    "date": "2032-02-10",
+    "name": "Carnaval (Dinsdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -47,
+      "description": "Вторник за 47 дней до католической Пасхи (-47 дней)"
+    }
+  },
+  {
+    "date": "2032-03-04",
+    "name": "Dag van de Doktersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 3,
+      "occurrence": 1,
+      "description": "Первый четверг марта"
+    }
+  },
+  {
+    "date": "2032-03-08",
+    "name": "Internationale Vrouwendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-20",
+    "name": "Landelijke Opschoondag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота марта"
+    }
+  },
+  {
+    "date": "2032-03-26",
+    "name": "Goede vrijdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2032-03-28",
+    "name": "Eerste paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2032-03-29",
+    "name": "Tweede paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2032-04-01",
+    "name": "1 april (Aprilgrappendag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-15",
+    "name": "Secretaressedag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг апреля"
+    }
+  },
+  {
+    "date": "2032-04-26",
+    "name": "Koningsnacht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
+    }
+  },
+  {
+    "date": "2032-04-27",
+    "name": "Koningsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-01",
+    "name": "Dag van de Arbeid",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-04",
+    "name": "Dodenherdenking",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-05",
+    "name": "Bevrijdingsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-06",
+    "name": "Hemelvaartsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2032-05-09",
+    "name": "Europadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-12",
+    "name": "Dag van de Verpleging (Dag van de Zorg)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-16",
+    "name": "Eerste pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2032-05-17",
+    "name": "Tweede pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2032-05-17",
+    "name": "Verjaardag Koningin Máxima (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-04",
+    "name": "Opa en Omadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-19",
+    "name": "Dag van de Bouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота июня"
+    }
+  },
+  {
+    "date": "2032-06-26",
+    "name": "Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота июня"
+    }
+  },
+  {
+    "date": "2032-08-15",
+    "name": "Nationale Indiëherdenking (15 augustus 1945)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-07",
+    "name": "Duurzame Dinsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 1,
+      "description": "Первый вторник сентября"
+    }
+  },
+  {
+    "date": "2032-09-11",
+    "name": "Open Monumentendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота сентября"
+    }
+  },
+  {
+    "date": "2032-09-16",
+    "name": "Dag van de Pedagogisch Medewerker (Dag van de Leidster)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг сентября"
+    }
+  },
+  {
+    "date": "2032-09-21",
+    "name": "Prinsjesdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник сентября"
+    }
+  },
+  {
+    "date": "2032-09-25",
+    "name": "Burendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 4,
+      "description": "Четвёртая суббота сентября"
+    }
+  },
+  {
+    "date": "2032-09-28",
+    "name": "Dag van de Apothekersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 4,
+      "description": "Четвёртый вторник сентября"
+    }
+  },
+  {
+    "date": "2032-10-01",
+    "name": "Nationale Ouderendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница октября"
+    }
+  },
+  {
+    "date": "2032-10-04",
+    "name": "Dierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-05",
+    "name": "Dag van de Leraar",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-11",
+    "name": "Coming Out Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-31",
+    "name": "Halloween",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-10",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-11",
+    "name": "Sint-Maarten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-17",
+    "name": "Nationale Boomfeestdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 2,
+      "occurrence": 3,
+      "description": "Третья среда ноября"
+    }
+  },
+  {
+    "date": "2032-11-19",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": 3,
+      "description": "Третья пятница ноября"
+    }
+  },
+  {
+    "date": "2032-12-07",
+    "name": "Verjaardag Prinses Catharina-Amalia (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-09",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": 2,
+      "description": "Второй четверг декабря"
+    }
+  },
+  {
+    "date": "2032-12-10",
+    "name": "Paarse Vrijdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница декабря"
+    }
+  },
+  {
+    "date": "2032-12-15",
+    "name": "Koninkrijksdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-25",
+    "name": "Eerste kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2032-12-26",
+    "name": "Tweede kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2033-01-01",
+    "name": "Nieuwjaarsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-01-06",
+    "name": "Driekoningen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-01-31",
+    "name": "Verjaardag Prinses Beatrix (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-04",
+    "name": "Warmetruiendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница февраля"
+    }
+  },
+  {
+    "date": "2033-02-27",
+    "name": "Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -49,
+      "description": "Воскресенье за 49 дней до католической Пасхи (-49 дней)"
+    }
+  },
+  {
+    "date": "2033-02-28",
+    "name": "Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -48,
+      "description": "Понедельник за 48 дней до католической Пасхи (-48 дней)"
+    }
+  },
+  {
+    "date": "2033-03-01",
+    "name": "Carnaval (Dinsdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -47,
+      "description": "Вторник за 47 дней до католической Пасхи (-47 дней)"
+    }
+  },
+  {
+    "date": "2033-03-03",
+    "name": "Dag van de Doktersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 3,
+      "occurrence": 1,
+      "description": "Первый четверг марта"
+    }
+  },
+  {
+    "date": "2033-03-08",
+    "name": "Internationale Vrouwendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-19",
+    "name": "Landelijke Opschoondag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота марта"
+    }
+  },
+  {
+    "date": "2033-04-01",
+    "name": "1 april (Aprilgrappendag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-15",
+    "name": "Goede vrijdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2033-04-17",
+    "name": "Eerste paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2033-04-18",
+    "name": "Tweede paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2033-04-21",
+    "name": "Secretaressedag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг апреля"
+    }
+  },
+  {
+    "date": "2033-04-26",
+    "name": "Koningsnacht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
+    }
+  },
+  {
+    "date": "2033-04-27",
+    "name": "Koningsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-01",
+    "name": "Dag van de Arbeid",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-04",
+    "name": "Dodenherdenking",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-05",
+    "name": "Bevrijdingsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-09",
+    "name": "Europadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-12",
+    "name": "Dag van de Verpleging (Dag van de Zorg)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-17",
+    "name": "Verjaardag Koningin Máxima (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-26",
+    "name": "Hemelvaartsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2033-06-04",
+    "name": "Opa en Omadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-05",
+    "name": "Eerste pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2033-06-06",
+    "name": "Tweede pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2033-06-18",
+    "name": "Dag van de Bouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота июня"
+    }
+  },
+  {
+    "date": "2033-06-25",
+    "name": "Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота июня"
+    }
+  },
+  {
+    "date": "2033-08-15",
+    "name": "Nationale Indiëherdenking (15 augustus 1945)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-06",
+    "name": "Duurzame Dinsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 1,
+      "description": "Первый вторник сентября"
+    }
+  },
+  {
+    "date": "2033-09-10",
+    "name": "Open Monumentendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота сентября"
+    }
+  },
+  {
+    "date": "2033-09-15",
+    "name": "Dag van de Pedagogisch Medewerker (Dag van de Leidster)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг сентября"
+    }
+  },
+  {
+    "date": "2033-09-20",
+    "name": "Prinsjesdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник сентября"
+    }
+  },
+  {
+    "date": "2033-09-24",
+    "name": "Burendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 4,
+      "description": "Четвёртая суббота сентября"
+    }
+  },
+  {
+    "date": "2033-09-27",
+    "name": "Dag van de Apothekersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 4,
+      "description": "Четвёртый вторник сентября"
+    }
+  },
+  {
+    "date": "2033-10-04",
+    "name": "Dierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-05",
+    "name": "Dag van de Leraar",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-07",
+    "name": "Nationale Ouderendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница октября"
+    }
+  },
+  {
+    "date": "2033-10-11",
+    "name": "Coming Out Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-31",
+    "name": "Halloween",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-10",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-11",
+    "name": "Sint-Maarten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-16",
+    "name": "Nationale Boomfeestdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 2,
+      "occurrence": 3,
+      "description": "Третья среда ноября"
+    }
+  },
+  {
+    "date": "2033-11-18",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": 3,
+      "description": "Третья пятница ноября"
+    }
+  },
+  {
+    "date": "2033-12-07",
+    "name": "Verjaardag Prinses Catharina-Amalia (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-08",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": 2,
+      "description": "Второй четверг декабря"
+    }
+  },
+  {
+    "date": "2033-12-09",
+    "name": "Paarse Vrijdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница декабря"
+    }
+  },
+  {
+    "date": "2033-12-15",
+    "name": "Koninkrijksdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-25",
+    "name": "Eerste kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2033-12-26",
+    "name": "Tweede kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2034-01-01",
+    "name": "Nieuwjaarsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-01-06",
+    "name": "Driekoningen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-01-31",
+    "name": "Verjaardag Prinses Beatrix (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-03",
+    "name": "Warmetruiendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница февраля"
+    }
+  },
+  {
+    "date": "2034-02-19",
+    "name": "Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -49,
+      "description": "Воскресенье за 49 дней до католической Пасхи (-49 дней)"
+    }
+  },
+  {
+    "date": "2034-02-20",
+    "name": "Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -48,
+      "description": "Понедельник за 48 дней до католической Пасхи (-48 дней)"
+    }
+  },
+  {
+    "date": "2034-02-21",
+    "name": "Carnaval (Dinsdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -47,
+      "description": "Вторник за 47 дней до католической Пасхи (-47 дней)"
+    }
+  },
+  {
+    "date": "2034-03-02",
+    "name": "Dag van de Doktersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 3,
+      "occurrence": 1,
+      "description": "Первый четверг марта"
+    }
+  },
+  {
+    "date": "2034-03-08",
+    "name": "Internationale Vrouwendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-18",
+    "name": "Landelijke Opschoondag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота марта"
+    }
+  },
+  {
+    "date": "2034-04-01",
+    "name": "1 april (Aprilgrappendag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-07",
+    "name": "Goede vrijdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2034-04-09",
+    "name": "Eerste paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2034-04-10",
+    "name": "Tweede paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2034-04-20",
+    "name": "Secretaressedag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг апреля"
+    }
+  },
+  {
+    "date": "2034-04-26",
+    "name": "Koningsnacht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
+    }
+  },
+  {
+    "date": "2034-04-27",
+    "name": "Koningsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-01",
+    "name": "Dag van de Arbeid",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-04",
+    "name": "Dodenherdenking",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-05",
+    "name": "Bevrijdingsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-09",
+    "name": "Europadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-12",
+    "name": "Dag van de Verpleging (Dag van de Zorg)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-17",
+    "name": "Verjaardag Koningin Máxima (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-18",
+    "name": "Hemelvaartsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2034-05-28",
+    "name": "Eerste pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2034-05-29",
+    "name": "Tweede pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2034-06-04",
+    "name": "Opa en Omadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-17",
+    "name": "Dag van de Bouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота июня"
+    }
+  },
+  {
+    "date": "2034-06-24",
+    "name": "Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота июня"
+    }
+  },
+  {
+    "date": "2034-08-15",
+    "name": "Nationale Indiëherdenking (15 augustus 1945)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-05",
+    "name": "Duurzame Dinsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 1,
+      "description": "Первый вторник сентября"
+    }
+  },
+  {
+    "date": "2034-09-09",
+    "name": "Open Monumentendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота сентября"
+    }
+  },
+  {
+    "date": "2034-09-19",
+    "name": "Prinsjesdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник сентября"
+    }
+  },
+  {
+    "date": "2034-09-21",
+    "name": "Dag van de Pedagogisch Medewerker (Dag van de Leidster)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг сентября"
+    }
+  },
+  {
+    "date": "2034-09-23",
+    "name": "Burendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 4,
+      "description": "Четвёртая суббота сентября"
+    }
+  },
+  {
+    "date": "2034-09-26",
+    "name": "Dag van de Apothekersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 4,
+      "description": "Четвёртый вторник сентября"
+    }
+  },
+  {
+    "date": "2034-10-04",
+    "name": "Dierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-05",
+    "name": "Dag van de Leraar",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-06",
+    "name": "Nationale Ouderendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница октября"
+    }
+  },
+  {
+    "date": "2034-10-11",
+    "name": "Coming Out Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-31",
+    "name": "Halloween",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-10",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-11",
+    "name": "Sint-Maarten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-15",
+    "name": "Nationale Boomfeestdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 2,
+      "occurrence": 3,
+      "description": "Третья среда ноября"
+    }
+  },
+  {
+    "date": "2034-11-17",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": 3,
+      "description": "Третья пятница ноября"
+    }
+  },
+  {
+    "date": "2034-12-07",
+    "name": "Verjaardag Prinses Catharina-Amalia (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-08",
+    "name": "Paarse Vrijdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница декабря"
+    }
+  },
+  {
+    "date": "2034-12-14",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": 2,
+      "description": "Второй четверг декабря"
+    }
+  },
+  {
+    "date": "2034-12-15",
+    "name": "Koninkrijksdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-25",
+    "name": "Eerste kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2034-12-26",
+    "name": "Tweede kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2035-01-01",
+    "name": "Nieuwjaarsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-01-06",
+    "name": "Driekoningen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-01-31",
+    "name": "Verjaardag Prinses Beatrix (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-02",
+    "name": "Warmetruiendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница февраля"
+    }
+  },
+  {
+    "date": "2035-02-04",
+    "name": "Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -49,
+      "description": "Воскресенье за 49 дней до католической Пасхи (-49 дней)"
+    }
+  },
+  {
+    "date": "2035-02-05",
+    "name": "Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -48,
+      "description": "Понедельник за 48 дней до католической Пасхи (-48 дней)"
+    }
+  },
+  {
+    "date": "2035-02-06",
+    "name": "Carnaval (Dinsdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -47,
+      "description": "Вторник за 47 дней до католической Пасхи (-47 дней)"
+    }
+  },
+  {
+    "date": "2035-03-01",
+    "name": "Dag van de Doktersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 3,
+      "occurrence": 1,
+      "description": "Первый четверг марта"
+    }
+  },
+  {
+    "date": "2035-03-08",
+    "name": "Internationale Vrouwendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-17",
+    "name": "Landelijke Opschoondag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота марта"
+    }
+  },
+  {
+    "date": "2035-03-23",
+    "name": "Goede vrijdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2035-03-25",
+    "name": "Eerste paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2035-03-26",
+    "name": "Tweede paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2035-04-01",
+    "name": "1 april (Aprilgrappendag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-19",
+    "name": "Secretaressedag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг апреля"
+    }
+  },
+  {
+    "date": "2035-04-26",
+    "name": "Koningsnacht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
+    }
+  },
+  {
+    "date": "2035-04-27",
+    "name": "Koningsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-01",
+    "name": "Dag van de Arbeid",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-03",
+    "name": "Hemelvaartsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2035-05-04",
+    "name": "Dodenherdenking",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-05",
+    "name": "Bevrijdingsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-09",
+    "name": "Europadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-12",
+    "name": "Dag van de Verpleging (Dag van de Zorg)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-13",
+    "name": "Eerste pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2035-05-14",
+    "name": "Tweede pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2035-05-17",
+    "name": "Verjaardag Koningin Máxima (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-04",
+    "name": "Opa en Omadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-16",
+    "name": "Dag van de Bouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота июня"
+    }
+  },
+  {
+    "date": "2035-06-30",
+    "name": "Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота июня"
+    }
+  },
+  {
+    "date": "2035-08-15",
+    "name": "Nationale Indiëherdenking (15 augustus 1945)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-04",
+    "name": "Duurzame Dinsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 1,
+      "description": "Первый вторник сентября"
+    }
+  },
+  {
+    "date": "2035-09-08",
+    "name": "Open Monumentendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота сентября"
+    }
+  },
+  {
+    "date": "2035-09-18",
+    "name": "Prinsjesdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник сентября"
+    }
+  },
+  {
+    "date": "2035-09-20",
+    "name": "Dag van de Pedagogisch Medewerker (Dag van de Leidster)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг сентября"
+    }
+  },
+  {
+    "date": "2035-09-22",
+    "name": "Burendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 4,
+      "description": "Четвёртая суббота сентября"
+    }
+  },
+  {
+    "date": "2035-09-25",
+    "name": "Dag van de Apothekersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 4,
+      "description": "Четвёртый вторник сентября"
+    }
+  },
+  {
+    "date": "2035-10-04",
+    "name": "Dierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-05",
+    "name": "Dag van de Leraar",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-05",
+    "name": "Nationale Ouderendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница октября"
+    }
+  },
+  {
+    "date": "2035-10-11",
+    "name": "Coming Out Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-31",
+    "name": "Halloween",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-10",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-11",
+    "name": "Sint-Maarten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-16",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": 3,
+      "description": "Третья пятница ноября"
+    }
+  },
+  {
+    "date": "2035-11-21",
+    "name": "Nationale Boomfeestdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 2,
+      "occurrence": 3,
+      "description": "Третья среда ноября"
+    }
+  },
+  {
+    "date": "2035-12-07",
+    "name": "Verjaardag Prinses Catharina-Amalia (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-13",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": 2,
+      "description": "Второй четверг декабря"
+    }
+  },
+  {
+    "date": "2035-12-14",
+    "name": "Paarse Vrijdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница декабря"
+    }
+  },
+  {
+    "date": "2035-12-15",
+    "name": "Koninkrijksdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-25",
+    "name": "Eerste kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2035-12-26",
+    "name": "Tweede kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2036-01-01",
+    "name": "Nieuwjaarsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-01-06",
+    "name": "Driekoningen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-01-31",
+    "name": "Verjaardag Prinses Beatrix (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-01",
+    "name": "Warmetruiendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница февраля"
+    }
+  },
+  {
+    "date": "2036-02-24",
+    "name": "Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -49,
+      "description": "Воскресенье за 49 дней до католической Пасхи (-49 дней)"
+    }
+  },
+  {
+    "date": "2036-02-25",
+    "name": "Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -48,
+      "description": "Понедельник за 48 дней до католической Пасхи (-48 дней)"
+    }
+  },
+  {
+    "date": "2036-02-26",
+    "name": "Carnaval (Dinsdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "easter",
+      "calendar": "western",
+      "offset": -47,
+      "description": "Вторник за 47 дней до католической Пасхи (-47 дней)"
+    }
+  },
+  {
+    "date": "2036-03-06",
+    "name": "Dag van de Doktersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 3,
+      "occurrence": 1,
+      "description": "Первый четверг марта"
+    }
+  },
+  {
+    "date": "2036-03-08",
+    "name": "Internationale Vrouwendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-15",
+    "name": "Landelijke Opschoondag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота марта"
+    }
+  },
+  {
+    "date": "2036-04-01",
+    "name": "1 april (Aprilgrappendag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-11",
+    "name": "Goede vrijdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2036-04-13",
+    "name": "Eerste paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2036-04-14",
+    "name": "Tweede paasdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2036-04-17",
+    "name": "Secretaressedag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг апреля"
+    }
+  },
+  {
+    "date": "2036-04-25",
+    "name": "Koningsnacht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
+    }
+  },
+  {
+    "date": "2036-04-26",
+    "name": "Koningsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-01",
+    "name": "Dag van de Arbeid",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-04",
+    "name": "Dodenherdenking",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-05",
+    "name": "Bevrijdingsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-09",
+    "name": "Europadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-12",
+    "name": "Dag van de Verpleging (Dag van de Zorg)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-17",
+    "name": "Verjaardag Koningin Máxima (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-22",
+    "name": "Hemelvaartsdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2036-06-01",
+    "name": "Eerste pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2036-06-02",
+    "name": "Tweede pinksterdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2036-06-04",
+    "name": "Opa en Omadag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-21",
+    "name": "Dag van de Bouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота июня"
+    }
+  },
+  {
+    "date": "2036-06-28",
+    "name": "Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота июня"
+    }
+  },
+  {
+    "date": "2036-08-15",
+    "name": "Nationale Indiëherdenking (15 augustus 1945)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-02",
+    "name": "Duurzame Dinsdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 1,
+      "description": "Первый вторник сентября"
+    }
+  },
+  {
+    "date": "2036-09-13",
+    "name": "Open Monumentendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота сентября"
+    }
+  },
+  {
+    "date": "2036-09-16",
+    "name": "Prinsjesdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник сентября"
+    }
+  },
+  {
+    "date": "2036-09-18",
+    "name": "Dag van de Pedagogisch Medewerker (Dag van de Leidster)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг сентября"
+    }
+  },
+  {
+    "date": "2036-09-23",
+    "name": "Dag van de Apothekersassistent",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 1,
+      "occurrence": 4,
+      "description": "Четвёртый вторник сентября"
+    }
+  },
+  {
+    "date": "2036-09-27",
+    "name": "Burendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 4,
+      "description": "Четвёртая суббота сентября"
+    }
+  },
+  {
+    "date": "2036-10-03",
+    "name": "Nationale Ouderendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница октября"
+    }
+  },
+  {
+    "date": "2036-10-04",
+    "name": "Dierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-05",
+    "name": "Dag van de Leraar",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-11",
+    "name": "Coming Out Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-31",
+    "name": "Halloween",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-10",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-11",
+    "name": "Sint-Maarten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-19",
+    "name": "Nationale Boomfeestdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 2,
+      "occurrence": 3,
+      "description": "Третья среда ноября"
+    }
+  },
+  {
+    "date": "2036-11-21",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": 3,
+      "description": "Третья пятница ноября"
+    }
+  },
+  {
+    "date": "2036-12-07",
+    "name": "Verjaardag Prinses Catharina-Amalia (vlagdag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-11",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": 2,
+      "description": "Второй четверг декабря"
+    }
+  },
+  {
+    "date": "2036-12-12",
+    "name": "Paarse Vrijdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница декабря"
+    }
+  },
+  {
+    "date": "2036-12-15",
+    "name": "Koninkrijksdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-25",
+    "name": "Eerste kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2036-12-26",
+    "name": "Tweede kerstdag",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  }
+]
