@@ -1,1 +1,7682 @@
-[]
+[
+  {
+    "date": "2025-01-08",
+    "name": "Prokuratura organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-01-19",
+    "name": "Mahmudxoʻja Behbudiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-01-26",
+    "name": "Davlat bojxona xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-01",
+    "name": "Transport xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-09",
+    "name": "Alisher Navoiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-14",
+    "name": "Zahiriddin Muhammad Bobur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-21",
+    "name": "Xalqaro ona tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-01",
+    "name": "Zulfiya tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-02",
+    "name": "Oʻzbekiston Respublikasining BMTga aʼzo boʻlgan kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-22",
+    "name": "Butunjahon suv kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-22",
+    "name": "Mahalla tizimi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-22",
+    "name": "Mirzo Ulugʻbek tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-27",
+    "name": "Xalqaro teatr kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-01",
+    "name": "Kulgi va hazil kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-06",
+    "name": "Geologiya sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье апреля"
+    }
+  },
+  {
+    "date": "2025-04-07",
+    "name": "Jahon salomatlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-09",
+    "name": "Amir Temur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-09",
+    "name": "Qoraqalpogʻiston Respublikasi Konstitutsiyasi va Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-12",
+    "name": "Jahon aviatsiya va kosmonavtika kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-15",
+    "name": "Madaniyat va sanʼat xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-18",
+    "name": "Uy-joy kommunal xizmat koʻrsatish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-26",
+    "name": "Xalqaro intellektual mulk kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-03",
+    "name": "Jahon matbuoti erkinligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-07",
+    "name": "Axborot-kommunikatsiya texnologiyalari sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-15",
+    "name": "Xalqaro oila kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-18",
+    "name": "Konchilik va metallurgiya sanoati xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье мая"
+    }
+  },
+  {
+    "date": "2025-05-18",
+    "name": "Xalqaro muzeylar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-25",
+    "name": "Maktab bitiruvchilari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-31",
+    "name": "Butunjahon tamakisiz kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-01",
+    "name": "Xalqaro bolalarni himoya qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-05",
+    "name": "Butunjahon atrof-muhitni muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-09",
+    "name": "Arxiv xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-14",
+    "name": "Butunjahon qon donorlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-23",
+    "name": "Xalqaro Olimpiya kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-27",
+    "name": "Matbuot va ommaviy axborot vositalari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-29",
+    "name": "Savdo, matlubot kooperatsiyasi va aholiga maishiy xizmat koʻrsatish xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье июня"
+    }
+  },
+  {
+    "date": "2025-06-30",
+    "name": "Yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-02",
+    "name": "Oʻzbekiston Respublikasi Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-20",
+    "name": "Xalqaro shaxmat kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-30",
+    "name": "Xalqlar doʻstligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-03",
+    "name": "Temir yoʻl transporti xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье августа"
+    }
+  },
+  {
+    "date": "2025-08-04",
+    "name": "Milliy gvardiya organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-10",
+    "name": "Qurilish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2025-08-12",
+    "name": "Xalqaro yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-17",
+    "name": "Oʻzbekiston Respublikasining Havo floti kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье августа"
+    }
+  },
+  {
+    "date": "2025-08-20",
+    "name": "Tadbirkorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-31",
+    "name": "Qatagʻon qurbonlarini yod etish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-01",
+    "name": "Bilimlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-02",
+    "name": "Oʻzbekiston Respublikasining Birinchi Prezidenti Islom Karimovni xotirlash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-08",
+    "name": "Xalqaro savodxonlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-16",
+    "name": "Xalqaro ozon qatlamini muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-21",
+    "name": "Xalqaro tinchlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-26",
+    "name": "Davlat xavfsizlik xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-27",
+    "name": "Butunjahon turizm kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-09",
+    "name": "Butunjahon pochta kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-18",
+    "name": "Samarqand shahri kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-20",
+    "name": "Oʻzbekiston qutqaruvchilar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-21",
+    "name": "Oʻzbek tili bayrami kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-25",
+    "name": "Ichki ishlar organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-09",
+    "name": "Tibbiyot xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье ноября"
+    }
+  },
+  {
+    "date": "2025-11-11",
+    "name": "Oʻzbekiston kasaba uyushmalari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-14",
+    "name": "Butunjahon diabetga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-17",
+    "name": "Xalqaro talabalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-18",
+    "name": "Oʻzbekiston Respublikasi Davlat bayrogʻi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-20",
+    "name": "Butunjahon bolalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-01",
+    "name": "Butunjahon OITSga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-01",
+    "name": "Qoraqalpoq tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-03",
+    "name": "Xalqaro nogironligi boʻlgan shaxslar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-05",
+    "name": "Xalqaro volontyorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-10",
+    "name": "Oʻzbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-10",
+    "name": "Xalqaro inson huquqlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-14",
+    "name": "Qishloq xoʻjaligi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье декабря"
+    }
+  },
+  {
+    "date": "2026-01-08",
+    "name": "Prokuratura organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-01-19",
+    "name": "Mahmudxoʻja Behbudiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-01-26",
+    "name": "Davlat bojxona xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-01",
+    "name": "Transport xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-09",
+    "name": "Alisher Navoiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-14",
+    "name": "Zahiriddin Muhammad Bobur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-21",
+    "name": "Xalqaro ona tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-01",
+    "name": "Zulfiya tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-02",
+    "name": "Oʻzbekiston Respublikasining BMTga aʼzo boʻlgan kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-22",
+    "name": "Butunjahon suv kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-22",
+    "name": "Mahalla tizimi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-22",
+    "name": "Mirzo Ulugʻbek tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-27",
+    "name": "Xalqaro teatr kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-01",
+    "name": "Kulgi va hazil kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-05",
+    "name": "Geologiya sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье апреля"
+    }
+  },
+  {
+    "date": "2026-04-07",
+    "name": "Jahon salomatlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-09",
+    "name": "Amir Temur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-09",
+    "name": "Qoraqalpogʻiston Respublikasi Konstitutsiyasi va Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-12",
+    "name": "Jahon aviatsiya va kosmonavtika kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-15",
+    "name": "Madaniyat va sanʼat xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-18",
+    "name": "Uy-joy kommunal xizmat koʻrsatish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-26",
+    "name": "Xalqaro intellektual mulk kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-03",
+    "name": "Jahon matbuoti erkinligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-07",
+    "name": "Axborot-kommunikatsiya texnologiyalari sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-15",
+    "name": "Xalqaro oila kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-17",
+    "name": "Konchilik va metallurgiya sanoati xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье мая"
+    }
+  },
+  {
+    "date": "2026-05-18",
+    "name": "Xalqaro muzeylar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-25",
+    "name": "Maktab bitiruvchilari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-31",
+    "name": "Butunjahon tamakisiz kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-01",
+    "name": "Xalqaro bolalarni himoya qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-05",
+    "name": "Butunjahon atrof-muhitni muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-09",
+    "name": "Arxiv xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-14",
+    "name": "Butunjahon qon donorlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-23",
+    "name": "Xalqaro Olimpiya kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-27",
+    "name": "Matbuot va ommaviy axborot vositalari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-28",
+    "name": "Savdo, matlubot kooperatsiyasi va aholiga maishiy xizmat koʻrsatish xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье июня"
+    }
+  },
+  {
+    "date": "2026-06-30",
+    "name": "Yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-02",
+    "name": "Oʻzbekiston Respublikasi Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-20",
+    "name": "Xalqaro shaxmat kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-30",
+    "name": "Xalqlar doʻstligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-02",
+    "name": "Temir yoʻl transporti xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье августа"
+    }
+  },
+  {
+    "date": "2026-08-04",
+    "name": "Milliy gvardiya organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-09",
+    "name": "Qurilish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2026-08-12",
+    "name": "Xalqaro yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-16",
+    "name": "Oʻzbekiston Respublikasining Havo floti kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье августа"
+    }
+  },
+  {
+    "date": "2026-08-20",
+    "name": "Tadbirkorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-31",
+    "name": "Qatagʻon qurbonlarini yod etish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-01",
+    "name": "Bilimlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-02",
+    "name": "Oʻzbekiston Respublikasining Birinchi Prezidenti Islom Karimovni xotirlash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-08",
+    "name": "Xalqaro savodxonlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-16",
+    "name": "Xalqaro ozon qatlamini muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-21",
+    "name": "Xalqaro tinchlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-26",
+    "name": "Davlat xavfsizlik xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-27",
+    "name": "Butunjahon turizm kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-09",
+    "name": "Butunjahon pochta kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-18",
+    "name": "Samarqand shahri kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-20",
+    "name": "Oʻzbekiston qutqaruvchilar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-21",
+    "name": "Oʻzbek tili bayrami kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-25",
+    "name": "Ichki ishlar organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-08",
+    "name": "Tibbiyot xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье ноября"
+    }
+  },
+  {
+    "date": "2026-11-11",
+    "name": "Oʻzbekiston kasaba uyushmalari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-14",
+    "name": "Butunjahon diabetga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-17",
+    "name": "Xalqaro talabalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-18",
+    "name": "Oʻzbekiston Respublikasi Davlat bayrogʻi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-20",
+    "name": "Butunjahon bolalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-01",
+    "name": "Butunjahon OITSga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-01",
+    "name": "Qoraqalpoq tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-03",
+    "name": "Xalqaro nogironligi boʻlgan shaxslar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Xalqaro volontyorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-10",
+    "name": "Oʻzbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-10",
+    "name": "Xalqaro inson huquqlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-13",
+    "name": "Qishloq xoʻjaligi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье декабря"
+    }
+  },
+  {
+    "date": "2027-01-08",
+    "name": "Prokuratura organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-01-19",
+    "name": "Mahmudxoʻja Behbudiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-01-26",
+    "name": "Davlat bojxona xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-01",
+    "name": "Transport xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-09",
+    "name": "Alisher Navoiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-14",
+    "name": "Zahiriddin Muhammad Bobur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-21",
+    "name": "Xalqaro ona tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-01",
+    "name": "Zulfiya tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-02",
+    "name": "Oʻzbekiston Respublikasining BMTga aʼzo boʻlgan kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-22",
+    "name": "Butunjahon suv kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-22",
+    "name": "Mahalla tizimi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-22",
+    "name": "Mirzo Ulugʻbek tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-27",
+    "name": "Xalqaro teatr kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-01",
+    "name": "Kulgi va hazil kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-04",
+    "name": "Geologiya sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье апреля"
+    }
+  },
+  {
+    "date": "2027-04-07",
+    "name": "Jahon salomatlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-09",
+    "name": "Amir Temur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-09",
+    "name": "Qoraqalpogʻiston Respublikasi Konstitutsiyasi va Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-12",
+    "name": "Jahon aviatsiya va kosmonavtika kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-15",
+    "name": "Madaniyat va sanʼat xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-18",
+    "name": "Uy-joy kommunal xizmat koʻrsatish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-26",
+    "name": "Xalqaro intellektual mulk kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-03",
+    "name": "Jahon matbuoti erkinligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-07",
+    "name": "Axborot-kommunikatsiya texnologiyalari sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-15",
+    "name": "Xalqaro oila kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-16",
+    "name": "Konchilik va metallurgiya sanoati xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье мая"
+    }
+  },
+  {
+    "date": "2027-05-18",
+    "name": "Xalqaro muzeylar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-25",
+    "name": "Maktab bitiruvchilari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-31",
+    "name": "Butunjahon tamakisiz kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-01",
+    "name": "Xalqaro bolalarni himoya qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-05",
+    "name": "Butunjahon atrof-muhitni muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-09",
+    "name": "Arxiv xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-14",
+    "name": "Butunjahon qon donorlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-23",
+    "name": "Xalqaro Olimpiya kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-27",
+    "name": "Matbuot va ommaviy axborot vositalari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-27",
+    "name": "Savdo, matlubot kooperatsiyasi va aholiga maishiy xizmat koʻrsatish xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье июня"
+    }
+  },
+  {
+    "date": "2027-06-30",
+    "name": "Yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-02",
+    "name": "Oʻzbekiston Respublikasi Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-20",
+    "name": "Xalqaro shaxmat kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-30",
+    "name": "Xalqlar doʻstligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-01",
+    "name": "Temir yoʻl transporti xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье августа"
+    }
+  },
+  {
+    "date": "2027-08-04",
+    "name": "Milliy gvardiya organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-08",
+    "name": "Qurilish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2027-08-12",
+    "name": "Xalqaro yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-15",
+    "name": "Oʻzbekiston Respublikasining Havo floti kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье августа"
+    }
+  },
+  {
+    "date": "2027-08-20",
+    "name": "Tadbirkorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-31",
+    "name": "Qatagʻon qurbonlarini yod etish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-01",
+    "name": "Bilimlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-02",
+    "name": "Oʻzbekiston Respublikasining Birinchi Prezidenti Islom Karimovni xotirlash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-08",
+    "name": "Xalqaro savodxonlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-16",
+    "name": "Xalqaro ozon qatlamini muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-21",
+    "name": "Xalqaro tinchlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-26",
+    "name": "Davlat xavfsizlik xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-27",
+    "name": "Butunjahon turizm kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-09",
+    "name": "Butunjahon pochta kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-18",
+    "name": "Samarqand shahri kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-20",
+    "name": "Oʻzbekiston qutqaruvchilar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-21",
+    "name": "Oʻzbek tili bayrami kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-25",
+    "name": "Ichki ishlar organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-11",
+    "name": "Oʻzbekiston kasaba uyushmalari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-14",
+    "name": "Butunjahon diabetga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-14",
+    "name": "Tibbiyot xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье ноября"
+    }
+  },
+  {
+    "date": "2027-11-17",
+    "name": "Xalqaro talabalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-18",
+    "name": "Oʻzbekiston Respublikasi Davlat bayrogʻi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-20",
+    "name": "Butunjahon bolalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-01",
+    "name": "Butunjahon OITSga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-01",
+    "name": "Qoraqalpoq tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-03",
+    "name": "Xalqaro nogironligi boʻlgan shaxslar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-05",
+    "name": "Xalqaro volontyorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-10",
+    "name": "Oʻzbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-10",
+    "name": "Xalqaro inson huquqlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-12",
+    "name": "Qishloq xoʻjaligi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье декабря"
+    }
+  },
+  {
+    "date": "2028-01-08",
+    "name": "Prokuratura organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-01-19",
+    "name": "Mahmudxoʻja Behbudiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-01-26",
+    "name": "Davlat bojxona xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-01",
+    "name": "Transport xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-09",
+    "name": "Alisher Navoiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-14",
+    "name": "Zahiriddin Muhammad Bobur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-21",
+    "name": "Xalqaro ona tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-01",
+    "name": "Zulfiya tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-02",
+    "name": "Oʻzbekiston Respublikasining BMTga aʼzo boʻlgan kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-22",
+    "name": "Butunjahon suv kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-22",
+    "name": "Mahalla tizimi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-22",
+    "name": "Mirzo Ulugʻbek tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-27",
+    "name": "Xalqaro teatr kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-01",
+    "name": "Kulgi va hazil kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-02",
+    "name": "Geologiya sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье апреля"
+    }
+  },
+  {
+    "date": "2028-04-07",
+    "name": "Jahon salomatlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-09",
+    "name": "Amir Temur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-09",
+    "name": "Qoraqalpogʻiston Respublikasi Konstitutsiyasi va Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-12",
+    "name": "Jahon aviatsiya va kosmonavtika kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-15",
+    "name": "Madaniyat va sanʼat xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-18",
+    "name": "Uy-joy kommunal xizmat koʻrsatish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-26",
+    "name": "Xalqaro intellektual mulk kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-03",
+    "name": "Jahon matbuoti erkinligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-07",
+    "name": "Axborot-kommunikatsiya texnologiyalari sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-15",
+    "name": "Xalqaro oila kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-18",
+    "name": "Xalqaro muzeylar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-21",
+    "name": "Konchilik va metallurgiya sanoati xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье мая"
+    }
+  },
+  {
+    "date": "2028-05-25",
+    "name": "Maktab bitiruvchilari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-31",
+    "name": "Butunjahon tamakisiz kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-01",
+    "name": "Xalqaro bolalarni himoya qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-05",
+    "name": "Butunjahon atrof-muhitni muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-09",
+    "name": "Arxiv xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-14",
+    "name": "Butunjahon qon donorlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-23",
+    "name": "Xalqaro Olimpiya kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-25",
+    "name": "Savdo, matlubot kooperatsiyasi va aholiga maishiy xizmat koʻrsatish xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье июня"
+    }
+  },
+  {
+    "date": "2028-06-27",
+    "name": "Matbuot va ommaviy axborot vositalari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-30",
+    "name": "Yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-02",
+    "name": "Oʻzbekiston Respublikasi Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-20",
+    "name": "Xalqaro shaxmat kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-30",
+    "name": "Xalqlar doʻstligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-04",
+    "name": "Milliy gvardiya organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-06",
+    "name": "Temir yoʻl transporti xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье августа"
+    }
+  },
+  {
+    "date": "2028-08-12",
+    "name": "Xalqaro yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-13",
+    "name": "Qurilish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2028-08-20",
+    "name": "Oʻzbekiston Respublikasining Havo floti kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье августа"
+    }
+  },
+  {
+    "date": "2028-08-20",
+    "name": "Tadbirkorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-31",
+    "name": "Qatagʻon qurbonlarini yod etish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-01",
+    "name": "Bilimlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-02",
+    "name": "Oʻzbekiston Respublikasining Birinchi Prezidenti Islom Karimovni xotirlash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-08",
+    "name": "Xalqaro savodxonlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-16",
+    "name": "Xalqaro ozon qatlamini muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-21",
+    "name": "Xalqaro tinchlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-26",
+    "name": "Davlat xavfsizlik xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-27",
+    "name": "Butunjahon turizm kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-09",
+    "name": "Butunjahon pochta kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-18",
+    "name": "Samarqand shahri kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-20",
+    "name": "Oʻzbekiston qutqaruvchilar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-21",
+    "name": "Oʻzbek tili bayrami kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-25",
+    "name": "Ichki ishlar organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-11",
+    "name": "Oʻzbekiston kasaba uyushmalari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-12",
+    "name": "Tibbiyot xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье ноября"
+    }
+  },
+  {
+    "date": "2028-11-14",
+    "name": "Butunjahon diabetga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-17",
+    "name": "Xalqaro talabalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-18",
+    "name": "Oʻzbekiston Respublikasi Davlat bayrogʻi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-20",
+    "name": "Butunjahon bolalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-01",
+    "name": "Butunjahon OITSga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-01",
+    "name": "Qoraqalpoq tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-03",
+    "name": "Xalqaro nogironligi boʻlgan shaxslar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-05",
+    "name": "Xalqaro volontyorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-10",
+    "name": "Oʻzbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-10",
+    "name": "Qishloq xoʻjaligi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье декабря"
+    }
+  },
+  {
+    "date": "2028-12-10",
+    "name": "Xalqaro inson huquqlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-01-08",
+    "name": "Prokuratura organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-01-19",
+    "name": "Mahmudxoʻja Behbudiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-01-26",
+    "name": "Davlat bojxona xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-01",
+    "name": "Transport xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-09",
+    "name": "Alisher Navoiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-14",
+    "name": "Zahiriddin Muhammad Bobur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-21",
+    "name": "Xalqaro ona tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-01",
+    "name": "Zulfiya tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-02",
+    "name": "Oʻzbekiston Respublikasining BMTga aʼzo boʻlgan kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-22",
+    "name": "Butunjahon suv kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-22",
+    "name": "Mahalla tizimi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-22",
+    "name": "Mirzo Ulugʻbek tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-27",
+    "name": "Xalqaro teatr kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-01",
+    "name": "Geologiya sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье апреля"
+    }
+  },
+  {
+    "date": "2029-04-01",
+    "name": "Kulgi va hazil kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-07",
+    "name": "Jahon salomatlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-09",
+    "name": "Amir Temur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-09",
+    "name": "Qoraqalpogʻiston Respublikasi Konstitutsiyasi va Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-12",
+    "name": "Jahon aviatsiya va kosmonavtika kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-15",
+    "name": "Madaniyat va sanʼat xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-18",
+    "name": "Uy-joy kommunal xizmat koʻrsatish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-26",
+    "name": "Xalqaro intellektual mulk kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-03",
+    "name": "Jahon matbuoti erkinligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-07",
+    "name": "Axborot-kommunikatsiya texnologiyalari sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-15",
+    "name": "Xalqaro oila kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-18",
+    "name": "Xalqaro muzeylar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-20",
+    "name": "Konchilik va metallurgiya sanoati xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье мая"
+    }
+  },
+  {
+    "date": "2029-05-25",
+    "name": "Maktab bitiruvchilari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-31",
+    "name": "Butunjahon tamakisiz kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-01",
+    "name": "Xalqaro bolalarni himoya qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-05",
+    "name": "Butunjahon atrof-muhitni muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-09",
+    "name": "Arxiv xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-14",
+    "name": "Butunjahon qon donorlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-23",
+    "name": "Xalqaro Olimpiya kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-24",
+    "name": "Savdo, matlubot kooperatsiyasi va aholiga maishiy xizmat koʻrsatish xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье июня"
+    }
+  },
+  {
+    "date": "2029-06-27",
+    "name": "Matbuot va ommaviy axborot vositalari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-30",
+    "name": "Yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-02",
+    "name": "Oʻzbekiston Respublikasi Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-20",
+    "name": "Xalqaro shaxmat kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-30",
+    "name": "Xalqlar doʻstligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-04",
+    "name": "Milliy gvardiya organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-05",
+    "name": "Temir yoʻl transporti xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье августа"
+    }
+  },
+  {
+    "date": "2029-08-12",
+    "name": "Qurilish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2029-08-12",
+    "name": "Xalqaro yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-19",
+    "name": "Oʻzbekiston Respublikasining Havo floti kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье августа"
+    }
+  },
+  {
+    "date": "2029-08-20",
+    "name": "Tadbirkorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-31",
+    "name": "Qatagʻon qurbonlarini yod etish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-01",
+    "name": "Bilimlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-02",
+    "name": "Oʻzbekiston Respublikasining Birinchi Prezidenti Islom Karimovni xotirlash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-08",
+    "name": "Xalqaro savodxonlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-16",
+    "name": "Xalqaro ozon qatlamini muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-21",
+    "name": "Xalqaro tinchlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-26",
+    "name": "Davlat xavfsizlik xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-27",
+    "name": "Butunjahon turizm kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-09",
+    "name": "Butunjahon pochta kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-18",
+    "name": "Samarqand shahri kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-20",
+    "name": "Oʻzbekiston qutqaruvchilar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-21",
+    "name": "Oʻzbek tili bayrami kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-25",
+    "name": "Ichki ishlar organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-11",
+    "name": "Oʻzbekiston kasaba uyushmalari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-11",
+    "name": "Tibbiyot xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье ноября"
+    }
+  },
+  {
+    "date": "2029-11-14",
+    "name": "Butunjahon diabetga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-17",
+    "name": "Xalqaro talabalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-18",
+    "name": "Oʻzbekiston Respublikasi Davlat bayrogʻi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-20",
+    "name": "Butunjahon bolalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-01",
+    "name": "Butunjahon OITSga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-01",
+    "name": "Qoraqalpoq tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-03",
+    "name": "Xalqaro nogironligi boʻlgan shaxslar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-05",
+    "name": "Xalqaro volontyorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-09",
+    "name": "Qishloq xoʻjaligi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье декабря"
+    }
+  },
+  {
+    "date": "2029-12-10",
+    "name": "Oʻzbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-10",
+    "name": "Xalqaro inson huquqlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-08",
+    "name": "Prokuratura organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-19",
+    "name": "Mahmudxoʻja Behbudiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-26",
+    "name": "Davlat bojxona xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-01",
+    "name": "Transport xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-09",
+    "name": "Alisher Navoiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-14",
+    "name": "Zahiriddin Muhammad Bobur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-21",
+    "name": "Xalqaro ona tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-01",
+    "name": "Zulfiya tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-02",
+    "name": "Oʻzbekiston Respublikasining BMTga aʼzo boʻlgan kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-22",
+    "name": "Butunjahon suv kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-22",
+    "name": "Mahalla tizimi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-22",
+    "name": "Mirzo Ulugʻbek tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-27",
+    "name": "Xalqaro teatr kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-01",
+    "name": "Kulgi va hazil kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-07",
+    "name": "Geologiya sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье апреля"
+    }
+  },
+  {
+    "date": "2030-04-07",
+    "name": "Jahon salomatlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-09",
+    "name": "Amir Temur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-09",
+    "name": "Qoraqalpogʻiston Respublikasi Konstitutsiyasi va Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-12",
+    "name": "Jahon aviatsiya va kosmonavtika kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-15",
+    "name": "Madaniyat va sanʼat xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-18",
+    "name": "Uy-joy kommunal xizmat koʻrsatish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-26",
+    "name": "Xalqaro intellektual mulk kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-03",
+    "name": "Jahon matbuoti erkinligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-07",
+    "name": "Axborot-kommunikatsiya texnologiyalari sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-15",
+    "name": "Xalqaro oila kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-18",
+    "name": "Xalqaro muzeylar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-19",
+    "name": "Konchilik va metallurgiya sanoati xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье мая"
+    }
+  },
+  {
+    "date": "2030-05-25",
+    "name": "Maktab bitiruvchilari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-31",
+    "name": "Butunjahon tamakisiz kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-01",
+    "name": "Xalqaro bolalarni himoya qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-05",
+    "name": "Butunjahon atrof-muhitni muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-09",
+    "name": "Arxiv xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-14",
+    "name": "Butunjahon qon donorlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-23",
+    "name": "Xalqaro Olimpiya kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-27",
+    "name": "Matbuot va ommaviy axborot vositalari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-30",
+    "name": "Savdo, matlubot kooperatsiyasi va aholiga maishiy xizmat koʻrsatish xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье июня"
+    }
+  },
+  {
+    "date": "2030-06-30",
+    "name": "Yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-02",
+    "name": "Oʻzbekiston Respublikasi Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-20",
+    "name": "Xalqaro shaxmat kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-30",
+    "name": "Xalqlar doʻstligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-04",
+    "name": "Milliy gvardiya organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-04",
+    "name": "Temir yoʻl transporti xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье августа"
+    }
+  },
+  {
+    "date": "2030-08-11",
+    "name": "Qurilish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2030-08-12",
+    "name": "Xalqaro yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-18",
+    "name": "Oʻzbekiston Respublikasining Havo floti kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье августа"
+    }
+  },
+  {
+    "date": "2030-08-20",
+    "name": "Tadbirkorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-31",
+    "name": "Qatagʻon qurbonlarini yod etish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-01",
+    "name": "Bilimlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-02",
+    "name": "Oʻzbekiston Respublikasining Birinchi Prezidenti Islom Karimovni xotirlash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-08",
+    "name": "Xalqaro savodxonlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-16",
+    "name": "Xalqaro ozon qatlamini muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-21",
+    "name": "Xalqaro tinchlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-26",
+    "name": "Davlat xavfsizlik xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-27",
+    "name": "Butunjahon turizm kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-09",
+    "name": "Butunjahon pochta kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-18",
+    "name": "Samarqand shahri kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-20",
+    "name": "Oʻzbekiston qutqaruvchilar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-21",
+    "name": "Oʻzbek tili bayrami kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-25",
+    "name": "Ichki ishlar organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-10",
+    "name": "Tibbiyot xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье ноября"
+    }
+  },
+  {
+    "date": "2030-11-11",
+    "name": "Oʻzbekiston kasaba uyushmalari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-14",
+    "name": "Butunjahon diabetga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-17",
+    "name": "Xalqaro talabalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-18",
+    "name": "Oʻzbekiston Respublikasi Davlat bayrogʻi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-20",
+    "name": "Butunjahon bolalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-01",
+    "name": "Butunjahon OITSga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-01",
+    "name": "Qoraqalpoq tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-03",
+    "name": "Xalqaro nogironligi boʻlgan shaxslar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-05",
+    "name": "Xalqaro volontyorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-08",
+    "name": "Qishloq xoʻjaligi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье декабря"
+    }
+  },
+  {
+    "date": "2030-12-10",
+    "name": "Oʻzbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-10",
+    "name": "Xalqaro inson huquqlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-08",
+    "name": "Prokuratura organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-19",
+    "name": "Mahmudxoʻja Behbudiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-26",
+    "name": "Davlat bojxona xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-01",
+    "name": "Transport xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-09",
+    "name": "Alisher Navoiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-14",
+    "name": "Zahiriddin Muhammad Bobur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-21",
+    "name": "Xalqaro ona tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-01",
+    "name": "Zulfiya tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-02",
+    "name": "Oʻzbekiston Respublikasining BMTga aʼzo boʻlgan kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-22",
+    "name": "Butunjahon suv kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-22",
+    "name": "Mahalla tizimi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-22",
+    "name": "Mirzo Ulugʻbek tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-27",
+    "name": "Xalqaro teatr kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-01",
+    "name": "Kulgi va hazil kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-06",
+    "name": "Geologiya sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье апреля"
+    }
+  },
+  {
+    "date": "2031-04-07",
+    "name": "Jahon salomatlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-09",
+    "name": "Amir Temur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-09",
+    "name": "Qoraqalpogʻiston Respublikasi Konstitutsiyasi va Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-12",
+    "name": "Jahon aviatsiya va kosmonavtika kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-15",
+    "name": "Madaniyat va sanʼat xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-18",
+    "name": "Uy-joy kommunal xizmat koʻrsatish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-26",
+    "name": "Xalqaro intellektual mulk kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-03",
+    "name": "Jahon matbuoti erkinligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-07",
+    "name": "Axborot-kommunikatsiya texnologiyalari sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-15",
+    "name": "Xalqaro oila kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-18",
+    "name": "Konchilik va metallurgiya sanoati xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье мая"
+    }
+  },
+  {
+    "date": "2031-05-18",
+    "name": "Xalqaro muzeylar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-25",
+    "name": "Maktab bitiruvchilari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-31",
+    "name": "Butunjahon tamakisiz kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-01",
+    "name": "Xalqaro bolalarni himoya qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-05",
+    "name": "Butunjahon atrof-muhitni muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-09",
+    "name": "Arxiv xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-14",
+    "name": "Butunjahon qon donorlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-23",
+    "name": "Xalqaro Olimpiya kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-27",
+    "name": "Matbuot va ommaviy axborot vositalari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-29",
+    "name": "Savdo, matlubot kooperatsiyasi va aholiga maishiy xizmat koʻrsatish xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье июня"
+    }
+  },
+  {
+    "date": "2031-06-30",
+    "name": "Yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-02",
+    "name": "Oʻzbekiston Respublikasi Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-20",
+    "name": "Xalqaro shaxmat kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-30",
+    "name": "Xalqlar doʻstligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-03",
+    "name": "Temir yoʻl transporti xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье августа"
+    }
+  },
+  {
+    "date": "2031-08-04",
+    "name": "Milliy gvardiya organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-10",
+    "name": "Qurilish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2031-08-12",
+    "name": "Xalqaro yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-17",
+    "name": "Oʻzbekiston Respublikasining Havo floti kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье августа"
+    }
+  },
+  {
+    "date": "2031-08-20",
+    "name": "Tadbirkorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-31",
+    "name": "Qatagʻon qurbonlarini yod etish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-01",
+    "name": "Bilimlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-02",
+    "name": "Oʻzbekiston Respublikasining Birinchi Prezidenti Islom Karimovni xotirlash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-08",
+    "name": "Xalqaro savodxonlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-16",
+    "name": "Xalqaro ozon qatlamini muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-21",
+    "name": "Xalqaro tinchlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-26",
+    "name": "Davlat xavfsizlik xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-27",
+    "name": "Butunjahon turizm kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-09",
+    "name": "Butunjahon pochta kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-18",
+    "name": "Samarqand shahri kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-20",
+    "name": "Oʻzbekiston qutqaruvchilar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-21",
+    "name": "Oʻzbek tili bayrami kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-25",
+    "name": "Ichki ishlar organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-09",
+    "name": "Tibbiyot xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье ноября"
+    }
+  },
+  {
+    "date": "2031-11-11",
+    "name": "Oʻzbekiston kasaba uyushmalari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-14",
+    "name": "Butunjahon diabetga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-17",
+    "name": "Xalqaro talabalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-18",
+    "name": "Oʻzbekiston Respublikasi Davlat bayrogʻi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-20",
+    "name": "Butunjahon bolalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-01",
+    "name": "Butunjahon OITSga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-01",
+    "name": "Qoraqalpoq tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-03",
+    "name": "Xalqaro nogironligi boʻlgan shaxslar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-05",
+    "name": "Xalqaro volontyorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-10",
+    "name": "Oʻzbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-10",
+    "name": "Xalqaro inson huquqlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-14",
+    "name": "Qishloq xoʻjaligi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье декабря"
+    }
+  },
+  {
+    "date": "2032-01-08",
+    "name": "Prokuratura organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-19",
+    "name": "Mahmudxoʻja Behbudiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-26",
+    "name": "Davlat bojxona xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-01",
+    "name": "Transport xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-09",
+    "name": "Alisher Navoiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-14",
+    "name": "Zahiriddin Muhammad Bobur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-21",
+    "name": "Xalqaro ona tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-01",
+    "name": "Zulfiya tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-02",
+    "name": "Oʻzbekiston Respublikasining BMTga aʼzo boʻlgan kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-22",
+    "name": "Butunjahon suv kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-22",
+    "name": "Mahalla tizimi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-22",
+    "name": "Mirzo Ulugʻbek tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-27",
+    "name": "Xalqaro teatr kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-01",
+    "name": "Kulgi va hazil kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-04",
+    "name": "Geologiya sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье апреля"
+    }
+  },
+  {
+    "date": "2032-04-07",
+    "name": "Jahon salomatlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-09",
+    "name": "Amir Temur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-09",
+    "name": "Qoraqalpogʻiston Respublikasi Konstitutsiyasi va Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-12",
+    "name": "Jahon aviatsiya va kosmonavtika kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-15",
+    "name": "Madaniyat va sanʼat xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-18",
+    "name": "Uy-joy kommunal xizmat koʻrsatish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-26",
+    "name": "Xalqaro intellektual mulk kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-03",
+    "name": "Jahon matbuoti erkinligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-07",
+    "name": "Axborot-kommunikatsiya texnologiyalari sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-15",
+    "name": "Xalqaro oila kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-16",
+    "name": "Konchilik va metallurgiya sanoati xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье мая"
+    }
+  },
+  {
+    "date": "2032-05-18",
+    "name": "Xalqaro muzeylar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-25",
+    "name": "Maktab bitiruvchilari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-31",
+    "name": "Butunjahon tamakisiz kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-01",
+    "name": "Xalqaro bolalarni himoya qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-05",
+    "name": "Butunjahon atrof-muhitni muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-09",
+    "name": "Arxiv xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-14",
+    "name": "Butunjahon qon donorlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-23",
+    "name": "Xalqaro Olimpiya kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-27",
+    "name": "Matbuot va ommaviy axborot vositalari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-27",
+    "name": "Savdo, matlubot kooperatsiyasi va aholiga maishiy xizmat koʻrsatish xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье июня"
+    }
+  },
+  {
+    "date": "2032-06-30",
+    "name": "Yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-02",
+    "name": "Oʻzbekiston Respublikasi Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-20",
+    "name": "Xalqaro shaxmat kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-30",
+    "name": "Xalqlar doʻstligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-01",
+    "name": "Temir yoʻl transporti xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье августа"
+    }
+  },
+  {
+    "date": "2032-08-04",
+    "name": "Milliy gvardiya organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-08",
+    "name": "Qurilish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2032-08-12",
+    "name": "Xalqaro yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-15",
+    "name": "Oʻzbekiston Respublikasining Havo floti kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье августа"
+    }
+  },
+  {
+    "date": "2032-08-20",
+    "name": "Tadbirkorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-31",
+    "name": "Qatagʻon qurbonlarini yod etish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-01",
+    "name": "Bilimlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-02",
+    "name": "Oʻzbekiston Respublikasining Birinchi Prezidenti Islom Karimovni xotirlash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-08",
+    "name": "Xalqaro savodxonlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-16",
+    "name": "Xalqaro ozon qatlamini muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-21",
+    "name": "Xalqaro tinchlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-26",
+    "name": "Davlat xavfsizlik xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-27",
+    "name": "Butunjahon turizm kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-09",
+    "name": "Butunjahon pochta kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-18",
+    "name": "Samarqand shahri kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-20",
+    "name": "Oʻzbekiston qutqaruvchilar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-21",
+    "name": "Oʻzbek tili bayrami kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-25",
+    "name": "Ichki ishlar organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-11",
+    "name": "Oʻzbekiston kasaba uyushmalari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-14",
+    "name": "Butunjahon diabetga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-14",
+    "name": "Tibbiyot xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье ноября"
+    }
+  },
+  {
+    "date": "2032-11-17",
+    "name": "Xalqaro talabalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-18",
+    "name": "Oʻzbekiston Respublikasi Davlat bayrogʻi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-20",
+    "name": "Butunjahon bolalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-01",
+    "name": "Butunjahon OITSga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-01",
+    "name": "Qoraqalpoq tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-03",
+    "name": "Xalqaro nogironligi boʻlgan shaxslar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-05",
+    "name": "Xalqaro volontyorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-10",
+    "name": "Oʻzbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-10",
+    "name": "Xalqaro inson huquqlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-12",
+    "name": "Qishloq xoʻjaligi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье декабря"
+    }
+  },
+  {
+    "date": "2033-01-08",
+    "name": "Prokuratura organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-01-19",
+    "name": "Mahmudxoʻja Behbudiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-01-26",
+    "name": "Davlat bojxona xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-01",
+    "name": "Transport xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-09",
+    "name": "Alisher Navoiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-14",
+    "name": "Zahiriddin Muhammad Bobur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-21",
+    "name": "Xalqaro ona tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-01",
+    "name": "Zulfiya tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-02",
+    "name": "Oʻzbekiston Respublikasining BMTga aʼzo boʻlgan kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-22",
+    "name": "Butunjahon suv kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-22",
+    "name": "Mahalla tizimi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-22",
+    "name": "Mirzo Ulugʻbek tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-27",
+    "name": "Xalqaro teatr kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-01",
+    "name": "Kulgi va hazil kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-03",
+    "name": "Geologiya sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье апреля"
+    }
+  },
+  {
+    "date": "2033-04-07",
+    "name": "Jahon salomatlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-09",
+    "name": "Amir Temur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-09",
+    "name": "Qoraqalpogʻiston Respublikasi Konstitutsiyasi va Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-12",
+    "name": "Jahon aviatsiya va kosmonavtika kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-15",
+    "name": "Madaniyat va sanʼat xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-18",
+    "name": "Uy-joy kommunal xizmat koʻrsatish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-26",
+    "name": "Xalqaro intellektual mulk kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-03",
+    "name": "Jahon matbuoti erkinligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-07",
+    "name": "Axborot-kommunikatsiya texnologiyalari sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-15",
+    "name": "Konchilik va metallurgiya sanoati xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье мая"
+    }
+  },
+  {
+    "date": "2033-05-15",
+    "name": "Xalqaro oila kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-18",
+    "name": "Xalqaro muzeylar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-25",
+    "name": "Maktab bitiruvchilari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-31",
+    "name": "Butunjahon tamakisiz kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-01",
+    "name": "Xalqaro bolalarni himoya qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-05",
+    "name": "Butunjahon atrof-muhitni muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-09",
+    "name": "Arxiv xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-14",
+    "name": "Butunjahon qon donorlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-23",
+    "name": "Xalqaro Olimpiya kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-26",
+    "name": "Savdo, matlubot kooperatsiyasi va aholiga maishiy xizmat koʻrsatish xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье июня"
+    }
+  },
+  {
+    "date": "2033-06-27",
+    "name": "Matbuot va ommaviy axborot vositalari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-30",
+    "name": "Yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-02",
+    "name": "Oʻzbekiston Respublikasi Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-20",
+    "name": "Xalqaro shaxmat kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-30",
+    "name": "Xalqlar doʻstligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-04",
+    "name": "Milliy gvardiya organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-07",
+    "name": "Temir yoʻl transporti xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье августа"
+    }
+  },
+  {
+    "date": "2033-08-12",
+    "name": "Xalqaro yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-14",
+    "name": "Qurilish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2033-08-20",
+    "name": "Tadbirkorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-21",
+    "name": "Oʻzbekiston Respublikasining Havo floti kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье августа"
+    }
+  },
+  {
+    "date": "2033-08-31",
+    "name": "Qatagʻon qurbonlarini yod etish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-01",
+    "name": "Bilimlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-02",
+    "name": "Oʻzbekiston Respublikasining Birinchi Prezidenti Islom Karimovni xotirlash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-08",
+    "name": "Xalqaro savodxonlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-16",
+    "name": "Xalqaro ozon qatlamini muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-21",
+    "name": "Xalqaro tinchlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-26",
+    "name": "Davlat xavfsizlik xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-27",
+    "name": "Butunjahon turizm kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-09",
+    "name": "Butunjahon pochta kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-18",
+    "name": "Samarqand shahri kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-20",
+    "name": "Oʻzbekiston qutqaruvchilar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-21",
+    "name": "Oʻzbek tili bayrami kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-25",
+    "name": "Ichki ishlar organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-11",
+    "name": "Oʻzbekiston kasaba uyushmalari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-13",
+    "name": "Tibbiyot xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье ноября"
+    }
+  },
+  {
+    "date": "2033-11-14",
+    "name": "Butunjahon diabetga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-17",
+    "name": "Xalqaro talabalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-18",
+    "name": "Oʻzbekiston Respublikasi Davlat bayrogʻi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-20",
+    "name": "Butunjahon bolalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-01",
+    "name": "Butunjahon OITSga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-01",
+    "name": "Qoraqalpoq tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-03",
+    "name": "Xalqaro nogironligi boʻlgan shaxslar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-05",
+    "name": "Xalqaro volontyorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-10",
+    "name": "Oʻzbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-10",
+    "name": "Xalqaro inson huquqlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-11",
+    "name": "Qishloq xoʻjaligi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье декабря"
+    }
+  },
+  {
+    "date": "2034-01-08",
+    "name": "Prokuratura organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-01-19",
+    "name": "Mahmudxoʻja Behbudiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-01-26",
+    "name": "Davlat bojxona xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-01",
+    "name": "Transport xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-09",
+    "name": "Alisher Navoiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-14",
+    "name": "Zahiriddin Muhammad Bobur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-21",
+    "name": "Xalqaro ona tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-01",
+    "name": "Zulfiya tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-02",
+    "name": "Oʻzbekiston Respublikasining BMTga aʼzo boʻlgan kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-22",
+    "name": "Butunjahon suv kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-22",
+    "name": "Mahalla tizimi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-22",
+    "name": "Mirzo Ulugʻbek tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-27",
+    "name": "Xalqaro teatr kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-01",
+    "name": "Kulgi va hazil kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-02",
+    "name": "Geologiya sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье апреля"
+    }
+  },
+  {
+    "date": "2034-04-07",
+    "name": "Jahon salomatlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-09",
+    "name": "Amir Temur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-09",
+    "name": "Qoraqalpogʻiston Respublikasi Konstitutsiyasi va Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-12",
+    "name": "Jahon aviatsiya va kosmonavtika kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-15",
+    "name": "Madaniyat va sanʼat xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-18",
+    "name": "Uy-joy kommunal xizmat koʻrsatish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-26",
+    "name": "Xalqaro intellektual mulk kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-03",
+    "name": "Jahon matbuoti erkinligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-07",
+    "name": "Axborot-kommunikatsiya texnologiyalari sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-15",
+    "name": "Xalqaro oila kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-18",
+    "name": "Xalqaro muzeylar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-21",
+    "name": "Konchilik va metallurgiya sanoati xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье мая"
+    }
+  },
+  {
+    "date": "2034-05-25",
+    "name": "Maktab bitiruvchilari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-31",
+    "name": "Butunjahon tamakisiz kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-01",
+    "name": "Xalqaro bolalarni himoya qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-05",
+    "name": "Butunjahon atrof-muhitni muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-09",
+    "name": "Arxiv xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-14",
+    "name": "Butunjahon qon donorlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-23",
+    "name": "Xalqaro Olimpiya kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-25",
+    "name": "Savdo, matlubot kooperatsiyasi va aholiga maishiy xizmat koʻrsatish xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье июня"
+    }
+  },
+  {
+    "date": "2034-06-27",
+    "name": "Matbuot va ommaviy axborot vositalari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-30",
+    "name": "Yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-02",
+    "name": "Oʻzbekiston Respublikasi Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-20",
+    "name": "Xalqaro shaxmat kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-30",
+    "name": "Xalqlar doʻstligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-04",
+    "name": "Milliy gvardiya organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-06",
+    "name": "Temir yoʻl transporti xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье августа"
+    }
+  },
+  {
+    "date": "2034-08-12",
+    "name": "Xalqaro yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-13",
+    "name": "Qurilish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2034-08-20",
+    "name": "Oʻzbekiston Respublikasining Havo floti kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье августа"
+    }
+  },
+  {
+    "date": "2034-08-20",
+    "name": "Tadbirkorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-31",
+    "name": "Qatagʻon qurbonlarini yod etish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-01",
+    "name": "Bilimlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-02",
+    "name": "Oʻzbekiston Respublikasining Birinchi Prezidenti Islom Karimovni xotirlash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-08",
+    "name": "Xalqaro savodxonlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-16",
+    "name": "Xalqaro ozon qatlamini muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-21",
+    "name": "Xalqaro tinchlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-26",
+    "name": "Davlat xavfsizlik xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-27",
+    "name": "Butunjahon turizm kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-09",
+    "name": "Butunjahon pochta kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-18",
+    "name": "Samarqand shahri kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-20",
+    "name": "Oʻzbekiston qutqaruvchilar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-21",
+    "name": "Oʻzbek tili bayrami kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-25",
+    "name": "Ichki ishlar organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-11",
+    "name": "Oʻzbekiston kasaba uyushmalari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-12",
+    "name": "Tibbiyot xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье ноября"
+    }
+  },
+  {
+    "date": "2034-11-14",
+    "name": "Butunjahon diabetga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-17",
+    "name": "Xalqaro talabalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-18",
+    "name": "Oʻzbekiston Respublikasi Davlat bayrogʻi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-20",
+    "name": "Butunjahon bolalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-01",
+    "name": "Butunjahon OITSga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-01",
+    "name": "Qoraqalpoq tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-03",
+    "name": "Xalqaro nogironligi boʻlgan shaxslar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-05",
+    "name": "Xalqaro volontyorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-10",
+    "name": "Oʻzbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-10",
+    "name": "Qishloq xoʻjaligi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье декабря"
+    }
+  },
+  {
+    "date": "2034-12-10",
+    "name": "Xalqaro inson huquqlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-01-08",
+    "name": "Prokuratura organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-01-19",
+    "name": "Mahmudxoʻja Behbudiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-01-26",
+    "name": "Davlat bojxona xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-01",
+    "name": "Transport xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-09",
+    "name": "Alisher Navoiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-14",
+    "name": "Zahiriddin Muhammad Bobur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-21",
+    "name": "Xalqaro ona tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-01",
+    "name": "Zulfiya tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-02",
+    "name": "Oʻzbekiston Respublikasining BMTga aʼzo boʻlgan kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-22",
+    "name": "Butunjahon suv kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-22",
+    "name": "Mahalla tizimi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-22",
+    "name": "Mirzo Ulugʻbek tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-27",
+    "name": "Xalqaro teatr kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-01",
+    "name": "Geologiya sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье апреля"
+    }
+  },
+  {
+    "date": "2035-04-01",
+    "name": "Kulgi va hazil kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-07",
+    "name": "Jahon salomatlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-09",
+    "name": "Amir Temur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-09",
+    "name": "Qoraqalpogʻiston Respublikasi Konstitutsiyasi va Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-12",
+    "name": "Jahon aviatsiya va kosmonavtika kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-15",
+    "name": "Madaniyat va sanʼat xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-18",
+    "name": "Uy-joy kommunal xizmat koʻrsatish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-26",
+    "name": "Xalqaro intellektual mulk kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-03",
+    "name": "Jahon matbuoti erkinligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-07",
+    "name": "Axborot-kommunikatsiya texnologiyalari sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-15",
+    "name": "Xalqaro oila kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-18",
+    "name": "Xalqaro muzeylar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-20",
+    "name": "Konchilik va metallurgiya sanoati xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье мая"
+    }
+  },
+  {
+    "date": "2035-05-25",
+    "name": "Maktab bitiruvchilari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-31",
+    "name": "Butunjahon tamakisiz kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-01",
+    "name": "Xalqaro bolalarni himoya qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-05",
+    "name": "Butunjahon atrof-muhitni muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-09",
+    "name": "Arxiv xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-14",
+    "name": "Butunjahon qon donorlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-23",
+    "name": "Xalqaro Olimpiya kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-24",
+    "name": "Savdo, matlubot kooperatsiyasi va aholiga maishiy xizmat koʻrsatish xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье июня"
+    }
+  },
+  {
+    "date": "2035-06-27",
+    "name": "Matbuot va ommaviy axborot vositalari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-30",
+    "name": "Yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-02",
+    "name": "Oʻzbekiston Respublikasi Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-20",
+    "name": "Xalqaro shaxmat kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-30",
+    "name": "Xalqlar doʻstligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-04",
+    "name": "Milliy gvardiya organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-05",
+    "name": "Temir yoʻl transporti xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье августа"
+    }
+  },
+  {
+    "date": "2035-08-12",
+    "name": "Qurilish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2035-08-12",
+    "name": "Xalqaro yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-19",
+    "name": "Oʻzbekiston Respublikasining Havo floti kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье августа"
+    }
+  },
+  {
+    "date": "2035-08-20",
+    "name": "Tadbirkorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-31",
+    "name": "Qatagʻon qurbonlarini yod etish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-01",
+    "name": "Bilimlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-02",
+    "name": "Oʻzbekiston Respublikasining Birinchi Prezidenti Islom Karimovni xotirlash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-08",
+    "name": "Xalqaro savodxonlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-16",
+    "name": "Xalqaro ozon qatlamini muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-21",
+    "name": "Xalqaro tinchlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-26",
+    "name": "Davlat xavfsizlik xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-27",
+    "name": "Butunjahon turizm kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-09",
+    "name": "Butunjahon pochta kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-18",
+    "name": "Samarqand shahri kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-20",
+    "name": "Oʻzbekiston qutqaruvchilar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-21",
+    "name": "Oʻzbek tili bayrami kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-25",
+    "name": "Ichki ishlar organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-11",
+    "name": "Oʻzbekiston kasaba uyushmalari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-11",
+    "name": "Tibbiyot xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье ноября"
+    }
+  },
+  {
+    "date": "2035-11-14",
+    "name": "Butunjahon diabetga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-17",
+    "name": "Xalqaro talabalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-18",
+    "name": "Oʻzbekiston Respublikasi Davlat bayrogʻi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-20",
+    "name": "Butunjahon bolalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-01",
+    "name": "Butunjahon OITSga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-01",
+    "name": "Qoraqalpoq tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-03",
+    "name": "Xalqaro nogironligi boʻlgan shaxslar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-05",
+    "name": "Xalqaro volontyorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-09",
+    "name": "Qishloq xoʻjaligi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье декабря"
+    }
+  },
+  {
+    "date": "2035-12-10",
+    "name": "Oʻzbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-10",
+    "name": "Xalqaro inson huquqlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-01-08",
+    "name": "Prokuratura organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-01-19",
+    "name": "Mahmudxoʻja Behbudiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-01-26",
+    "name": "Davlat bojxona xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-01",
+    "name": "Transport xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-09",
+    "name": "Alisher Navoiy tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-14",
+    "name": "Zahiriddin Muhammad Bobur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-21",
+    "name": "Xalqaro ona tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-01",
+    "name": "Zulfiya tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-02",
+    "name": "Oʻzbekiston Respublikasining BMTga aʼzo boʻlgan kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-22",
+    "name": "Butunjahon suv kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-22",
+    "name": "Mahalla tizimi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-22",
+    "name": "Mirzo Ulugʻbek tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-27",
+    "name": "Xalqaro teatr kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-01",
+    "name": "Kulgi va hazil kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-06",
+    "name": "Geologiya sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье апреля"
+    }
+  },
+  {
+    "date": "2036-04-07",
+    "name": "Jahon salomatlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-09",
+    "name": "Amir Temur tavallud topgan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-09",
+    "name": "Qoraqalpogʻiston Respublikasi Konstitutsiyasi va Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-12",
+    "name": "Jahon aviatsiya va kosmonavtika kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-15",
+    "name": "Madaniyat va sanʼat xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-18",
+    "name": "Uy-joy kommunal xizmat koʻrsatish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-26",
+    "name": "Xalqaro intellektual mulk kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-03",
+    "name": "Jahon matbuoti erkinligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-07",
+    "name": "Axborot-kommunikatsiya texnologiyalari sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-15",
+    "name": "Xalqaro oila kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-18",
+    "name": "Konchilik va metallurgiya sanoati xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье мая"
+    }
+  },
+  {
+    "date": "2036-05-18",
+    "name": "Xalqaro muzeylar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-25",
+    "name": "Maktab bitiruvchilari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-31",
+    "name": "Butunjahon tamakisiz kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-01",
+    "name": "Xalqaro bolalarni himoya qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-05",
+    "name": "Butunjahon atrof-muhitni muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-09",
+    "name": "Arxiv xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-14",
+    "name": "Butunjahon qon donorlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-23",
+    "name": "Xalqaro Olimpiya kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-27",
+    "name": "Matbuot va ommaviy axborot vositalari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-29",
+    "name": "Savdo, matlubot kooperatsiyasi va aholiga maishiy xizmat koʻrsatish xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье июня"
+    }
+  },
+  {
+    "date": "2036-06-30",
+    "name": "Yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-02",
+    "name": "Oʻzbekiston Respublikasi Davlat gerbi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-20",
+    "name": "Xalqaro shaxmat kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-30",
+    "name": "Xalqlar doʻstligi kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-03",
+    "name": "Temir yoʻl transporti xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье августа"
+    }
+  },
+  {
+    "date": "2036-08-04",
+    "name": "Milliy gvardiya organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-10",
+    "name": "Qurilish sohasi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2036-08-12",
+    "name": "Xalqaro yoshlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-17",
+    "name": "Oʻzbekiston Respublikasining Havo floti kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье августа"
+    }
+  },
+  {
+    "date": "2036-08-20",
+    "name": "Tadbirkorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-31",
+    "name": "Qatagʻon qurbonlarini yod etish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-01",
+    "name": "Bilimlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-02",
+    "name": "Oʻzbekiston Respublikasining Birinchi Prezidenti Islom Karimovni xotirlash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-08",
+    "name": "Xalqaro savodxonlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-16",
+    "name": "Xalqaro ozon qatlamini muhofaza qilish kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-21",
+    "name": "Xalqaro tinchlik kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-26",
+    "name": "Davlat xavfsizlik xizmati organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-27",
+    "name": "Butunjahon turizm kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-09",
+    "name": "Butunjahon pochta kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-18",
+    "name": "Samarqand shahri kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-20",
+    "name": "Oʻzbekiston qutqaruvchilar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-21",
+    "name": "Oʻzbek tili bayrami kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-25",
+    "name": "Ichki ishlar organlari xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-09",
+    "name": "Tibbiyot xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье ноября"
+    }
+  },
+  {
+    "date": "2036-11-11",
+    "name": "Oʻzbekiston kasaba uyushmalari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-14",
+    "name": "Butunjahon diabetga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-17",
+    "name": "Xalqaro talabalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-18",
+    "name": "Oʻzbekiston Respublikasi Davlat bayrogʻi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-20",
+    "name": "Butunjahon bolalar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-01",
+    "name": "Butunjahon OITSga qarshi kurash kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-01",
+    "name": "Qoraqalpoq tili kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-03",
+    "name": "Xalqaro nogironligi boʻlgan shaxslar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-05",
+    "name": "Xalqaro volontyorlar kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-10",
+    "name": "Oʻzbekiston Respublikasi Davlat madhiyasi qabul qilingan kun",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-10",
+    "name": "Xalqaro inson huquqlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-14",
+    "name": "Qishloq xoʻjaligi xodimlari kuni",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 12,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье декабря"
+    }
+  }
+]
