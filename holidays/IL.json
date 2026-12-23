@@ -1,1 +1,3218 @@
-[]
+[
+  {
+    "date": "2025-01-11",
+    "name": "Israeli Doctors' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-01-21",
+    "name": "Hebrew Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "21 тевета по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2025-01-27",
+    "name": "International Holocaust Remembrance Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-13",
+    "name": "Tu BiShvat (New Year of the Trees)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2025-02-28",
+    "name": "Family Day (Yom HaMishpacha)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "30 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2025-03-14",
+    "name": "Israeli Science Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-22",
+    "name": "Earth Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-04",
+    "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-08",
+    "name": "Herzl Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 ияра по еврейскому календарю (закон 5764–2004)"
+    }
+  },
+  {
+    "date": "2025-05-12",
+    "name": "International Nurses Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-05",
+    "name": "World Environment Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-14",
+    "name": "World Blood Donor Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-25",
+    "name": "Jabotinsky Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "29 таммуза; если суббота — перенос на 1 ава (закон 5765–2005)"
+    }
+  },
+  {
+    "date": "2025-08-09",
+    "name": "Tu B'Av (Day of Love)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 ава по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2025-10-05",
+    "name": "World Teachers' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-10",
+    "name": "World Mental Health Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-16",
+    "name": "October 7 National Remembrance Day (24 Tishrei)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "24 тишрея по еврейскому календарю (закон Кнессета 2026)"
+    }
+  },
+  {
+    "date": "2025-10-29",
+    "name": "Yom HaAliyah",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "7 хешвана; если пятница — перенос на среду (закон 5776–2016)"
+    }
+  },
+  {
+    "date": "2025-11-03",
+    "name": "Yitzhak Rabin Memorial Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "12 хешвана; если пт/сб — перенос на четверг (закон 5757–1997)"
+    }
+  },
+  {
+    "date": "2025-11-20",
+    "name": "Universal Children's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-26",
+    "name": "David Ben-Gurion Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "6 кислева; если пт/сб — перенос на воскресенье (закон 5737–1976)"
+    }
+  },
+  {
+    "date": "2025-11-30",
+    "name": "Day of Departure and Expulsion of Jews from Arab Countries and Iran",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-05",
+    "name": "International Volunteer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-07",
+    "name": "Appreciation Day for Wounded IDF Soldiers and Victims of Terrorism",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "17 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2025-12-10",
+    "name": "Human Rights Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-13",
+    "name": "Teachers' Day (Yom HaMoreh)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2026-01-10",
+    "name": "Hebrew Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "21 тевета по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2026-01-11",
+    "name": "Israeli Doctors' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-01-27",
+    "name": "International Holocaust Remembrance Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-02",
+    "name": "Tu BiShvat (New Year of the Trees)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2026-02-17",
+    "name": "Family Day (Yom HaMishpacha)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "30 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2026-03-14",
+    "name": "Israeli Science Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-22",
+    "name": "Earth Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-27",
+    "name": "Herzl Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 ияра по еврейскому календарю (закон 5764–2004)"
+    }
+  },
+  {
+    "date": "2026-05-04",
+    "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-12",
+    "name": "International Nurses Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-05",
+    "name": "World Environment Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-14",
+    "name": "World Blood Donor Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-14",
+    "name": "Jabotinsky Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "29 таммуза; если суббота — перенос на 1 ава (закон 5765–2005)"
+    }
+  },
+  {
+    "date": "2026-07-29",
+    "name": "Tu B'Av (Day of Love)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 ава по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2026-10-05",
+    "name": "October 7 National Remembrance Day (24 Tishrei)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "24 тишрея по еврейскому календарю (закон Кнессета 2026)"
+    }
+  },
+  {
+    "date": "2026-10-05",
+    "name": "World Teachers' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-10",
+    "name": "World Mental Health Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-18",
+    "name": "Yom HaAliyah",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "7 хешвана; если пятница — перенос на среду (закон 5776–2016)"
+    }
+  },
+  {
+    "date": "2026-10-22",
+    "name": "Yitzhak Rabin Memorial Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "12 хешвана; если пт/сб — перенос на четверг (закон 5757–1997)"
+    }
+  },
+  {
+    "date": "2026-11-16",
+    "name": "David Ben-Gurion Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "6 кислева; если пт/сб — перенос на воскресенье (закон 5737–1976)"
+    }
+  },
+  {
+    "date": "2026-11-20",
+    "name": "Universal Children's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-27",
+    "name": "Appreciation Day for Wounded IDF Soldiers and Victims of Terrorism",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "17 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "name": "Day of Departure and Expulsion of Jews from Arab Countries and Iran",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-03",
+    "name": "Teachers' Day (Yom HaMoreh)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "name": "International Volunteer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-10",
+    "name": "Human Rights Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-31",
+    "name": "Hebrew Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "21 тевета по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2027-01-11",
+    "name": "Israeli Doctors' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-01-23",
+    "name": "Tu BiShvat (New Year of the Trees)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2027-01-27",
+    "name": "International Holocaust Remembrance Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-07",
+    "name": "Family Day (Yom HaMishpacha)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "30 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2027-03-14",
+    "name": "Israeli Science Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-22",
+    "name": "Earth Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-04",
+    "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-12",
+    "name": "International Nurses Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-17",
+    "name": "Herzl Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 ияра по еврейскому календарю (закон 5764–2004)"
+    }
+  },
+  {
+    "date": "2027-06-05",
+    "name": "World Environment Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-14",
+    "name": "World Blood Donor Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-03",
+    "name": "Jabotinsky Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "29 таммуза; если суббота — перенос на 1 ава (закон 5765–2005)"
+    }
+  },
+  {
+    "date": "2027-08-18",
+    "name": "Tu B'Av (Day of Love)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 ава по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2027-10-05",
+    "name": "World Teachers' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-10",
+    "name": "World Mental Health Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-25",
+    "name": "October 7 National Remembrance Day (24 Tishrei)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "24 тишрея по еврейскому календарю (закон Кнессета 2026)"
+    }
+  },
+  {
+    "date": "2027-11-07",
+    "name": "Yom HaAliyah",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "7 хешвана; если пятница — перенос на среду (закон 5776–2016)"
+    }
+  },
+  {
+    "date": "2027-11-11",
+    "name": "Yitzhak Rabin Memorial Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "12 хешвана; если пт/сб — перенос на четверг (закон 5757–1997)"
+    }
+  },
+  {
+    "date": "2027-11-20",
+    "name": "Universal Children's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-30",
+    "name": "Day of Departure and Expulsion of Jews from Arab Countries and Iran",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-05",
+    "name": "International Volunteer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-06",
+    "name": "David Ben-Gurion Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "6 кислева; если пт/сб — перенос на воскресенье (закон 5737–1976)"
+    }
+  },
+  {
+    "date": "2027-12-10",
+    "name": "Human Rights Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-17",
+    "name": "Appreciation Day for Wounded IDF Soldiers and Victims of Terrorism",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "17 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2027-12-23",
+    "name": "Teachers' Day (Yom HaMoreh)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2028-01-11",
+    "name": "Israeli Doctors' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-01-20",
+    "name": "Hebrew Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "21 тевета по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2028-01-27",
+    "name": "International Holocaust Remembrance Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-12",
+    "name": "Tu BiShvat (New Year of the Trees)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2028-02-27",
+    "name": "Family Day (Yom HaMishpacha)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "30 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2028-03-14",
+    "name": "Israeli Science Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-22",
+    "name": "Earth Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-04",
+    "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-06",
+    "name": "Herzl Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 ияра по еврейскому календарю (закон 5764–2004)"
+    }
+  },
+  {
+    "date": "2028-05-12",
+    "name": "International Nurses Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-05",
+    "name": "World Environment Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-14",
+    "name": "World Blood Donor Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-23",
+    "name": "Jabotinsky Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "29 таммуза; если суббота — перенос на 1 ава (закон 5765–2005)"
+    }
+  },
+  {
+    "date": "2028-08-07",
+    "name": "Tu B'Av (Day of Love)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 ава по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2028-10-05",
+    "name": "World Teachers' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-10",
+    "name": "World Mental Health Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-14",
+    "name": "October 7 National Remembrance Day (24 Tishrei)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "24 тишрея по еврейскому календарю (закон Кнессета 2026)"
+    }
+  },
+  {
+    "date": "2028-10-25",
+    "name": "Yom HaAliyah",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "7 хешвана; если пятница — перенос на среду (закон 5776–2016)"
+    }
+  },
+  {
+    "date": "2028-11-01",
+    "name": "Yitzhak Rabin Memorial Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "12 хешвана; если пт/сб — перенос на четверг (закон 5757–1997)"
+    }
+  },
+  {
+    "date": "2028-11-20",
+    "name": "Universal Children's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-26",
+    "name": "David Ben-Gurion Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "6 кислева; если пт/сб — перенос на воскресенье (закон 5737–1976)"
+    }
+  },
+  {
+    "date": "2028-11-30",
+    "name": "Day of Departure and Expulsion of Jews from Arab Countries and Iran",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-05",
+    "name": "Appreciation Day for Wounded IDF Soldiers and Victims of Terrorism",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "17 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2028-12-05",
+    "name": "International Volunteer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-10",
+    "name": "Human Rights Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-11",
+    "name": "Teachers' Day (Yom HaMoreh)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2029-01-08",
+    "name": "Hebrew Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "21 тевета по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2029-01-11",
+    "name": "Israeli Doctors' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-01-27",
+    "name": "International Holocaust Remembrance Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-01-31",
+    "name": "Tu BiShvat (New Year of the Trees)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2029-02-15",
+    "name": "Family Day (Yom HaMishpacha)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "30 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2029-03-14",
+    "name": "Israeli Science Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-22",
+    "name": "Earth Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-25",
+    "name": "Herzl Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 ияра по еврейскому календарю (закон 5764–2004)"
+    }
+  },
+  {
+    "date": "2029-05-04",
+    "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-12",
+    "name": "International Nurses Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-05",
+    "name": "World Environment Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-14",
+    "name": "World Blood Donor Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-12",
+    "name": "Jabotinsky Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "29 таммуза; если суббота — перенос на 1 ава (закон 5765–2005)"
+    }
+  },
+  {
+    "date": "2029-07-27",
+    "name": "Tu B'Av (Day of Love)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 ава по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2029-10-03",
+    "name": "October 7 National Remembrance Day (24 Tishrei)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "24 тишрея по еврейскому календарю (закон Кнессета 2026)"
+    }
+  },
+  {
+    "date": "2029-10-05",
+    "name": "World Teachers' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-10",
+    "name": "World Mental Health Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-16",
+    "name": "Yom HaAliyah",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "7 хешвана; если пятница — перенос на среду (закон 5776–2016)"
+    }
+  },
+  {
+    "date": "2029-10-21",
+    "name": "Yitzhak Rabin Memorial Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "12 хешвана; если пт/сб — перенос на четверг (закон 5757–1997)"
+    }
+  },
+  {
+    "date": "2029-11-13",
+    "name": "David Ben-Gurion Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "6 кислева; если пт/сб — перенос на воскресенье (закон 5737–1976)"
+    }
+  },
+  {
+    "date": "2029-11-20",
+    "name": "Universal Children's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-24",
+    "name": "Appreciation Day for Wounded IDF Soldiers and Victims of Terrorism",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "17 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2029-11-30",
+    "name": "Day of Departure and Expulsion of Jews from Arab Countries and Iran",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-30",
+    "name": "Teachers' Day (Yom HaMoreh)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2029-12-05",
+    "name": "International Volunteer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-10",
+    "name": "Human Rights Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-27",
+    "name": "Hebrew Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "21 тевета по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2030-01-11",
+    "name": "Israeli Doctors' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-19",
+    "name": "Tu BiShvat (New Year of the Trees)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2030-01-27",
+    "name": "International Holocaust Remembrance Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-03",
+    "name": "Family Day (Yom HaMishpacha)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "30 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2030-03-14",
+    "name": "Israeli Science Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-22",
+    "name": "Earth Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-04",
+    "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-12",
+    "name": "International Nurses Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-13",
+    "name": "Herzl Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 ияра по еврейскому календарю (закон 5764–2004)"
+    }
+  },
+  {
+    "date": "2030-06-05",
+    "name": "World Environment Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-14",
+    "name": "World Blood Donor Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-30",
+    "name": "Jabotinsky Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "29 таммуза; если суббота — перенос на 1 ава (закон 5765–2005)"
+    }
+  },
+  {
+    "date": "2030-08-14",
+    "name": "Tu B'Av (Day of Love)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 ава по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2030-10-05",
+    "name": "World Teachers' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-10",
+    "name": "World Mental Health Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-21",
+    "name": "October 7 National Remembrance Day (24 Tishrei)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "24 тишрея по еврейскому календарю (закон Кнессета 2026)"
+    }
+  },
+  {
+    "date": "2030-11-03",
+    "name": "Yom HaAliyah",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "7 хешвана; если пятница — перенос на среду (закон 5776–2016)"
+    }
+  },
+  {
+    "date": "2030-11-07",
+    "name": "Yitzhak Rabin Memorial Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "12 хешвана; если пт/сб — перенос на четверг (закон 5757–1997)"
+    }
+  },
+  {
+    "date": "2030-11-20",
+    "name": "Universal Children's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-30",
+    "name": "Day of Departure and Expulsion of Jews from Arab Countries and Iran",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-02",
+    "name": "David Ben-Gurion Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "6 кислева; если пт/сб — перенос на воскресенье (закон 5737–1976)"
+    }
+  },
+  {
+    "date": "2030-12-05",
+    "name": "International Volunteer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-10",
+    "name": "Human Rights Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-13",
+    "name": "Appreciation Day for Wounded IDF Soldiers and Victims of Terrorism",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "17 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2030-12-19",
+    "name": "Teachers' Day (Yom HaMoreh)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2031-01-11",
+    "name": "Israeli Doctors' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-16",
+    "name": "Hebrew Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "21 тевета по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2031-01-27",
+    "name": "International Holocaust Remembrance Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-08",
+    "name": "Tu BiShvat (New Year of the Trees)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2031-02-23",
+    "name": "Family Day (Yom HaMishpacha)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "30 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2031-03-14",
+    "name": "Israeli Science Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-22",
+    "name": "Earth Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-03",
+    "name": "Herzl Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 ияра по еврейскому календарю (закон 5764–2004)"
+    }
+  },
+  {
+    "date": "2031-05-04",
+    "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-12",
+    "name": "International Nurses Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-05",
+    "name": "World Environment Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-14",
+    "name": "World Blood Donor Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-20",
+    "name": "Jabotinsky Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "29 таммуза; если суббота — перенос на 1 ава (закон 5765–2005)"
+    }
+  },
+  {
+    "date": "2031-08-04",
+    "name": "Tu B'Av (Day of Love)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 ава по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2031-10-05",
+    "name": "World Teachers' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-10",
+    "name": "World Mental Health Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-11",
+    "name": "October 7 National Remembrance Day (24 Tishrei)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "24 тишрея по еврейскому календарю (закон Кнессета 2026)"
+    }
+  },
+  {
+    "date": "2031-10-22",
+    "name": "Yom HaAliyah",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "7 хешвана; если пятница — перенос на среду (закон 5776–2016)"
+    }
+  },
+  {
+    "date": "2031-10-29",
+    "name": "Yitzhak Rabin Memorial Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "12 хешвана; если пт/сб — перенос на четверг (закон 5757–1997)"
+    }
+  },
+  {
+    "date": "2031-11-20",
+    "name": "Universal Children's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-23",
+    "name": "David Ben-Gurion Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "6 кислева; если пт/сб — перенос на воскресенье (закон 5737–1976)"
+    }
+  },
+  {
+    "date": "2031-11-30",
+    "name": "Day of Departure and Expulsion of Jews from Arab Countries and Iran",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-02",
+    "name": "Appreciation Day for Wounded IDF Soldiers and Victims of Terrorism",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "17 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2031-12-05",
+    "name": "International Volunteer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-08",
+    "name": "Teachers' Day (Yom HaMoreh)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2031-12-10",
+    "name": "Human Rights Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-05",
+    "name": "Hebrew Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "21 тевета по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2032-01-11",
+    "name": "Israeli Doctors' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-27",
+    "name": "International Holocaust Remembrance Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-28",
+    "name": "Tu BiShvat (New Year of the Trees)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2032-02-12",
+    "name": "Family Day (Yom HaMishpacha)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "30 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2032-03-14",
+    "name": "Israeli Science Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-21",
+    "name": "Herzl Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 ияра по еврейскому календарю (закон 5764–2004)"
+    }
+  },
+  {
+    "date": "2032-04-22",
+    "name": "Earth Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-04",
+    "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-12",
+    "name": "International Nurses Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-05",
+    "name": "World Environment Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-14",
+    "name": "World Blood Donor Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-08",
+    "name": "Jabotinsky Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "29 таммуза; если суббота — перенос на 1 ава (закон 5765–2005)"
+    }
+  },
+  {
+    "date": "2032-07-23",
+    "name": "Tu B'Av (Day of Love)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 ава по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2032-09-29",
+    "name": "October 7 National Remembrance Day (24 Tishrei)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "24 тишрея по еврейскому календарю (закон Кнессета 2026)"
+    }
+  },
+  {
+    "date": "2032-10-05",
+    "name": "World Teachers' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-10",
+    "name": "World Mental Health Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-12",
+    "name": "Yom HaAliyah",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "7 хешвана; если пятница — перенос на среду (закон 5776–2016)"
+    }
+  },
+  {
+    "date": "2032-10-17",
+    "name": "Yitzhak Rabin Memorial Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "12 хешвана; если пт/сб — перенос на четверг (закон 5757–1997)"
+    }
+  },
+  {
+    "date": "2032-11-09",
+    "name": "David Ben-Gurion Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "6 кислева; если пт/сб — перенос на воскресенье (закон 5737–1976)"
+    }
+  },
+  {
+    "date": "2032-11-20",
+    "name": "Appreciation Day for Wounded IDF Soldiers and Victims of Terrorism",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "17 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2032-11-20",
+    "name": "Universal Children's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-26",
+    "name": "Teachers' Day (Yom HaMoreh)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2032-11-30",
+    "name": "Day of Departure and Expulsion of Jews from Arab Countries and Iran",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-05",
+    "name": "International Volunteer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-10",
+    "name": "Human Rights Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-23",
+    "name": "Hebrew Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "21 тевета по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2033-01-11",
+    "name": "Israeli Doctors' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-01-15",
+    "name": "Tu BiShvat (New Year of the Trees)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2033-01-27",
+    "name": "International Holocaust Remembrance Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-01-30",
+    "name": "Family Day (Yom HaMishpacha)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "30 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2033-03-14",
+    "name": "Israeli Science Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-22",
+    "name": "Earth Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-04",
+    "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-09",
+    "name": "Herzl Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 ияра по еврейскому календарю (закон 5764–2004)"
+    }
+  },
+  {
+    "date": "2033-05-12",
+    "name": "International Nurses Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-05",
+    "name": "World Environment Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-14",
+    "name": "World Blood Donor Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-26",
+    "name": "Jabotinsky Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "29 таммуза; если суббота — перенос на 1 ава (закон 5765–2005)"
+    }
+  },
+  {
+    "date": "2033-08-10",
+    "name": "Tu B'Av (Day of Love)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 ава по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2033-10-05",
+    "name": "World Teachers' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-10",
+    "name": "World Mental Health Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-17",
+    "name": "October 7 National Remembrance Day (24 Tishrei)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "24 тишрея по еврейскому календарю (закон Кнессета 2026)"
+    }
+  },
+  {
+    "date": "2033-10-30",
+    "name": "Yom HaAliyah",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "7 хешвана; если пятница — перенос на среду (закон 5776–2016)"
+    }
+  },
+  {
+    "date": "2033-11-03",
+    "name": "Yitzhak Rabin Memorial Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "12 хешвана; если пт/сб — перенос на четверг (закон 5757–1997)"
+    }
+  },
+  {
+    "date": "2033-11-20",
+    "name": "Universal Children's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-28",
+    "name": "David Ben-Gurion Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "6 кислева; если пт/сб — перенос на воскресенье (закон 5737–1976)"
+    }
+  },
+  {
+    "date": "2033-11-30",
+    "name": "Day of Departure and Expulsion of Jews from Arab Countries and Iran",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-05",
+    "name": "International Volunteer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-09",
+    "name": "Appreciation Day for Wounded IDF Soldiers and Victims of Terrorism",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "17 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2033-12-10",
+    "name": "Human Rights Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-15",
+    "name": "Teachers' Day (Yom HaMoreh)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2034-01-11",
+    "name": "Israeli Doctors' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-01-12",
+    "name": "Hebrew Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "21 тевета по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2034-01-27",
+    "name": "International Holocaust Remembrance Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-04",
+    "name": "Tu BiShvat (New Year of the Trees)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2034-02-19",
+    "name": "Family Day (Yom HaMishpacha)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "30 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2034-03-14",
+    "name": "Israeli Science Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-22",
+    "name": "Earth Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-29",
+    "name": "Herzl Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 ияра по еврейскому календарю (закон 5764–2004)"
+    }
+  },
+  {
+    "date": "2034-05-04",
+    "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-12",
+    "name": "International Nurses Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-05",
+    "name": "World Environment Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-14",
+    "name": "World Blood Donor Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-16",
+    "name": "Jabotinsky Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "29 таммуза; если суббота — перенос на 1 ава (закон 5765–2005)"
+    }
+  },
+  {
+    "date": "2034-07-31",
+    "name": "Tu B'Av (Day of Love)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 ава по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2034-10-05",
+    "name": "World Teachers' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-07",
+    "name": "October 7 National Remembrance Day (24 Tishrei)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "24 тишрея по еврейскому календарю (закон Кнессета 2026)"
+    }
+  },
+  {
+    "date": "2034-10-10",
+    "name": "World Mental Health Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-18",
+    "name": "Yom HaAliyah",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "7 хешвана; если пятница — перенос на среду (закон 5776–2016)"
+    }
+  },
+  {
+    "date": "2034-10-25",
+    "name": "Yitzhak Rabin Memorial Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "12 хешвана; если пт/сб — перенос на четверг (закон 5757–1997)"
+    }
+  },
+  {
+    "date": "2034-11-19",
+    "name": "David Ben-Gurion Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "6 кислева; если пт/сб — перенос на воскресенье (закон 5737–1976)"
+    }
+  },
+  {
+    "date": "2034-11-20",
+    "name": "Universal Children's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-29",
+    "name": "Appreciation Day for Wounded IDF Soldiers and Victims of Terrorism",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "17 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2034-11-30",
+    "name": "Day of Departure and Expulsion of Jews from Arab Countries and Iran",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-05",
+    "name": "International Volunteer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-05",
+    "name": "Teachers' Day (Yom HaMoreh)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2034-12-10",
+    "name": "Human Rights Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-01-02",
+    "name": "Hebrew Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "21 тевета по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2035-01-11",
+    "name": "Israeli Doctors' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-01-25",
+    "name": "Tu BiShvat (New Year of the Trees)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2035-01-27",
+    "name": "International Holocaust Remembrance Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-09",
+    "name": "Family Day (Yom HaMishpacha)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "30 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2035-03-14",
+    "name": "Israeli Science Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-22",
+    "name": "Earth Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-04",
+    "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-12",
+    "name": "International Nurses Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-19",
+    "name": "Herzl Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 ияра по еврейскому календарю (закон 5764–2004)"
+    }
+  },
+  {
+    "date": "2035-06-05",
+    "name": "World Environment Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-14",
+    "name": "World Blood Donor Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-05",
+    "name": "Jabotinsky Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "29 таммуза; если суббота — перенос на 1 ава (закон 5765–2005)"
+    }
+  },
+  {
+    "date": "2035-08-20",
+    "name": "Tu B'Av (Day of Love)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 ава по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2035-10-05",
+    "name": "World Teachers' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-10",
+    "name": "World Mental Health Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-27",
+    "name": "October 7 National Remembrance Day (24 Tishrei)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "24 тишрея по еврейскому календарю (закон Кнессета 2026)"
+    }
+  },
+  {
+    "date": "2035-11-07",
+    "name": "Yom HaAliyah",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "7 хешвана; если пятница — перенос на среду (закон 5776–2016)"
+    }
+  },
+  {
+    "date": "2035-11-14",
+    "name": "Yitzhak Rabin Memorial Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "12 хешвана; если пт/сб — перенос на четверг (закон 5757–1997)"
+    }
+  },
+  {
+    "date": "2035-11-20",
+    "name": "Universal Children's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-30",
+    "name": "Day of Departure and Expulsion of Jews from Arab Countries and Iran",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-05",
+    "name": "International Volunteer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-09",
+    "name": "David Ben-Gurion Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "6 кислева; если пт/сб — перенос на воскресенье (закон 5737–1976)"
+    }
+  },
+  {
+    "date": "2035-12-10",
+    "name": "Human Rights Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-18",
+    "name": "Appreciation Day for Wounded IDF Soldiers and Victims of Terrorism",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "17 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2035-12-24",
+    "name": "Teachers' Day (Yom HaMoreh)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2036-01-11",
+    "name": "Israeli Doctors' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-01-21",
+    "name": "Hebrew Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "21 тевета по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2036-01-27",
+    "name": "International Holocaust Remembrance Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-13",
+    "name": "Tu BiShvat (New Year of the Trees)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2036-02-28",
+    "name": "Family Day (Yom HaMishpacha)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "30 швата по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2036-03-14",
+    "name": "Israeli Science Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-22",
+    "name": "Earth Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-04",
+    "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-07",
+    "name": "Herzl Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 ияра по еврейскому календарю (закон 5764–2004)"
+    }
+  },
+  {
+    "date": "2036-05-12",
+    "name": "International Nurses Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-05",
+    "name": "World Environment Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-14",
+    "name": "World Blood Donor Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-24",
+    "name": "Jabotinsky Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "29 таммуза; если суббота — перенос на 1 ава (закон 5765–2005)"
+    }
+  },
+  {
+    "date": "2036-08-08",
+    "name": "Tu B'Av (Day of Love)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15 ава по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2036-10-05",
+    "name": "World Teachers' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-10",
+    "name": "World Mental Health Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-15",
+    "name": "October 7 National Remembrance Day (24 Tishrei)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "24 тишрея по еврейскому календарю (закон Кнессета 2026)"
+    }
+  },
+  {
+    "date": "2036-10-28",
+    "name": "Yom HaAliyah",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "7 хешвана; если пятница — перенос на среду (закон 5776–2016)"
+    }
+  },
+  {
+    "date": "2036-11-02",
+    "name": "Yitzhak Rabin Memorial Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "12 хешвана; если пт/сб — перенос на четверг (закон 5757–1997)"
+    }
+  },
+  {
+    "date": "2036-11-20",
+    "name": "Universal Children's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-25",
+    "name": "David Ben-Gurion Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "6 кислева; если пт/сб — перенос на воскресенье (закон 5737–1976)"
+    }
+  },
+  {
+    "date": "2036-11-30",
+    "name": "Day of Departure and Expulsion of Jews from Arab Countries and Iran",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-05",
+    "name": "International Volunteer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-06",
+    "name": "Appreciation Day for Wounded IDF Soldiers and Victims of Terrorism",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "17 кислева по еврейскому календарю"
+    }
+  },
+  {
+    "date": "2036-12-10",
+    "name": "Human Rights Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-12",
+    "name": "Teachers' Day (Yom HaMoreh)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "23 кислева по еврейскому календарю"
+    }
+  }
+]
