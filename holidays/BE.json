@@ -1,1 +1,6366 @@
-[]
+[
+  {
+    "date": "2025-01-13",
+    "name": "Verloren Maandag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник после 1-го воскресенья после 6 января"
+    }
+  },
+  {
+    "date": "2025-01-27",
+    "name": "Internationale Herdenkingsdag voor de Slachtoffers van de Holocaust",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-01-30",
+    "name": "Gedichtendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний четверг января (старт Poëzieweek)"
+    }
+  },
+  {
+    "date": "2025-02-02",
+    "name": "Maria Lichtmis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-11",
+    "name": "Europese 112-dag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-17",
+    "name": "Herdenking van de overleden leden van de Koninklijke Familie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-01",
+    "name": "Week van de Vrijwilliger (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Официальная дата Vlaams Steunpunt Vrijwilligerswerk (зависит от школьных каникул; подтверждено на 2025–2028)"
+    }
+  },
+  {
+    "date": "2025-03-02",
+    "name": "Aalst Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2025-03-03",
+    "name": "Aalst Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 48 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2025-03-04",
+    "name": "Vastenavond (Mardi Gras / Carnaval van Binche)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 47 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2025-03-05",
+    "name": "Aswoensdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2025-03-16",
+    "name": "Dag van de Zorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье марта"
+    }
+  },
+  {
+    "date": "2025-03-19",
+    "name": "Vaderdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-22",
+    "name": "Nationale herdenkingsdag voor de slachtoffers van terroristische aanslagen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-01",
+    "name": "1 april (Aprilgrap)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-07",
+    "name": "Nationale Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-08",
+    "name": "Feest van het Brussels Hoofdstedelijk Gewest (Irisfeest)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-08",
+    "name": "V-dag (Einde van de Tweede Wereldoorlog in Europa)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-09",
+    "name": "Dag van Europa",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-10",
+    "name": "Herdenking van de inval van 10 mei 1940",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-12",
+    "name": "Dag van de Verpleegkunde",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-30",
+    "name": "Dag van de Buren",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница мая"
+    }
+  },
+  {
+    "date": "2025-06-15",
+    "name": "Ducasse van Bergen (Doudou)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Троица (+56 дней после католической Пасхи)"
+    }
+  },
+  {
+    "date": "2025-06-21",
+    "name": "Fête de la Musique",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-23",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-11",
+    "name": "Feestdag van de Vlaamse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-15",
+    "name": "Moederdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-07",
+    "name": "Gordelfestival",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2025-09-08",
+    "name": "Herdenking van de bevrijding van België (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-13",
+    "name": "Open Monumentendagen (Wallonië en Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота сентября"
+    }
+  },
+  {
+    "date": "2025-09-14",
+    "name": "Dag van de Landbouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2025-09-14",
+    "name": "Grootouderdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2025-09-14",
+    "name": "Open Monumentendag (Vlaanderen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2025-09-16",
+    "name": "Week van de Mobiliteit (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-21",
+    "name": "Autoloze Zondag (Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье в рамках недели мобильности 16–22 сентября"
+    }
+  },
+  {
+    "date": "2025-09-21",
+    "name": "Feestdag van het Waalse Gewest",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье сентября (декрет Валлонии 1998)"
+    }
+  },
+  {
+    "date": "2025-09-27",
+    "name": "Feestdag van de Franse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-29",
+    "name": "Sint-Michiel (Paracommando's)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-04",
+    "name": "Werelddierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-05",
+    "name": "Dag van de Leerkracht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-05",
+    "name": "Weekend van de Klant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье октября"
+    }
+  },
+  {
+    "date": "2025-10-11",
+    "name": "Nacht van de Duisternis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота октября"
+    }
+  },
+  {
+    "date": "2025-10-17",
+    "name": "Werelddag van verzet tegen armoede",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-18",
+    "name": "Dag van de Kringwinkel",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я суббота октября"
+    }
+  },
+  {
+    "date": "2025-11-02",
+    "name": "Allerzielen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-15",
+    "name": "Feestdag van de Duitstalige Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-15",
+    "name": "Koningsdag (Feest van de Dynastie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-16",
+    "name": "Dag van de Ambachten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье ноября"
+    }
+  },
+  {
+    "date": "2025-11-21",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я пятница ноября"
+    }
+  },
+  {
+    "date": "2025-12-04",
+    "name": "Sint-Barbara (Artillerie en Genie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-05",
+    "name": "Internationale Dag van de Vrijwilliger",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-11",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-й четверг декабря"
+    }
+  },
+  {
+    "date": "2026-01-12",
+    "name": "Verloren Maandag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник после 1-го воскресенья после 6 января"
+    }
+  },
+  {
+    "date": "2026-01-27",
+    "name": "Internationale Herdenkingsdag voor de Slachtoffers van de Holocaust",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-01-29",
+    "name": "Gedichtendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний четверг января (старт Poëzieweek)"
+    }
+  },
+  {
+    "date": "2026-02-02",
+    "name": "Maria Lichtmis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-11",
+    "name": "Europese 112-dag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-15",
+    "name": "Aalst Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2026-02-16",
+    "name": "Aalst Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 48 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2026-02-17",
+    "name": "Herdenking van de overleden leden van de Koninklijke Familie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-17",
+    "name": "Vastenavond (Mardi Gras / Carnaval van Binche)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 47 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2026-02-18",
+    "name": "Aswoensdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2026-02-28",
+    "name": "Week van de Vrijwilliger (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Официальная дата Vlaams Steunpunt Vrijwilligerswerk (зависит от школьных каникул; подтверждено на 2025–2028)"
+    }
+  },
+  {
+    "date": "2026-03-15",
+    "name": "Dag van de Zorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье марта"
+    }
+  },
+  {
+    "date": "2026-03-19",
+    "name": "Vaderdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-22",
+    "name": "Nationale herdenkingsdag voor de slachtoffers van terroristische aanslagen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-01",
+    "name": "1 april (Aprilgrap)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-07",
+    "name": "Nationale Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-08",
+    "name": "Feest van het Brussels Hoofdstedelijk Gewest (Irisfeest)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-08",
+    "name": "V-dag (Einde van de Tweede Wereldoorlog in Europa)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-09",
+    "name": "Dag van Europa",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-10",
+    "name": "Herdenking van de inval van 10 mei 1940",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-12",
+    "name": "Dag van de Verpleegkunde",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-29",
+    "name": "Dag van de Buren",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница мая"
+    }
+  },
+  {
+    "date": "2026-05-31",
+    "name": "Ducasse van Bergen (Doudou)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Троица (+56 дней после католической Пасхи)"
+    }
+  },
+  {
+    "date": "2026-06-21",
+    "name": "Fête de la Musique",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-23",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-11",
+    "name": "Feestdag van de Vlaamse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-15",
+    "name": "Moederdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-06",
+    "name": "Gordelfestival",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2026-09-08",
+    "name": "Herdenking van de bevrijding van België (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-12",
+    "name": "Open Monumentendagen (Wallonië en Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота сентября"
+    }
+  },
+  {
+    "date": "2026-09-13",
+    "name": "Dag van de Landbouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2026-09-13",
+    "name": "Grootouderdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2026-09-13",
+    "name": "Open Monumentendag (Vlaanderen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2026-09-16",
+    "name": "Week van de Mobiliteit (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-20",
+    "name": "Autoloze Zondag (Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье в рамках недели мобильности 16–22 сентября"
+    }
+  },
+  {
+    "date": "2026-09-20",
+    "name": "Feestdag van het Waalse Gewest",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье сентября (декрет Валлонии 1998)"
+    }
+  },
+  {
+    "date": "2026-09-27",
+    "name": "Feestdag van de Franse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-29",
+    "name": "Sint-Michiel (Paracommando's)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-04",
+    "name": "Weekend van de Klant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье октября"
+    }
+  },
+  {
+    "date": "2026-10-04",
+    "name": "Werelddierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-05",
+    "name": "Dag van de Leerkracht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-10",
+    "name": "Nacht van de Duisternis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота октября"
+    }
+  },
+  {
+    "date": "2026-10-17",
+    "name": "Dag van de Kringwinkel",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я суббота октября"
+    }
+  },
+  {
+    "date": "2026-10-17",
+    "name": "Werelddag van verzet tegen armoede",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-02",
+    "name": "Allerzielen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-15",
+    "name": "Dag van de Ambachten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье ноября"
+    }
+  },
+  {
+    "date": "2026-11-15",
+    "name": "Feestdag van de Duitstalige Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-15",
+    "name": "Koningsdag (Feest van de Dynastie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-20",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я пятница ноября"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "name": "Sint-Barbara (Artillerie en Genie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Internationale Dag van de Vrijwilliger",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-10",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-й четверг декабря"
+    }
+  },
+  {
+    "date": "2027-01-11",
+    "name": "Verloren Maandag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник после 1-го воскресенья после 6 января"
+    }
+  },
+  {
+    "date": "2027-01-27",
+    "name": "Internationale Herdenkingsdag voor de Slachtoffers van de Holocaust",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-01-28",
+    "name": "Gedichtendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний четверг января (старт Poëzieweek)"
+    }
+  },
+  {
+    "date": "2027-02-02",
+    "name": "Maria Lichtmis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-07",
+    "name": "Aalst Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2027-02-08",
+    "name": "Aalst Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 48 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2027-02-09",
+    "name": "Vastenavond (Mardi Gras / Carnaval van Binche)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 47 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2027-02-10",
+    "name": "Aswoensdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2027-02-11",
+    "name": "Europese 112-dag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-17",
+    "name": "Herdenking van de overleden leden van de Koninklijke Familie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-27",
+    "name": "Week van de Vrijwilliger (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Официальная дата Vlaams Steunpunt Vrijwilligerswerk (зависит от школьных каникул; подтверждено на 2025–2028)"
+    }
+  },
+  {
+    "date": "2027-03-19",
+    "name": "Vaderdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-21",
+    "name": "Dag van de Zorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье марта"
+    }
+  },
+  {
+    "date": "2027-03-22",
+    "name": "Nationale herdenkingsdag voor de slachtoffers van terroristische aanslagen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-01",
+    "name": "1 april (Aprilgrap)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-07",
+    "name": "Nationale Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-08",
+    "name": "Feest van het Brussels Hoofdstedelijk Gewest (Irisfeest)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-08",
+    "name": "V-dag (Einde van de Tweede Wereldoorlog in Europa)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-09",
+    "name": "Dag van Europa",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-10",
+    "name": "Herdenking van de inval van 10 mei 1940",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-12",
+    "name": "Dag van de Verpleegkunde",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-23",
+    "name": "Ducasse van Bergen (Doudou)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Троица (+56 дней после католической Пасхи)"
+    }
+  },
+  {
+    "date": "2027-05-28",
+    "name": "Dag van de Buren",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница мая"
+    }
+  },
+  {
+    "date": "2027-06-21",
+    "name": "Fête de la Musique",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-23",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-11",
+    "name": "Feestdag van de Vlaamse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-15",
+    "name": "Moederdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-05",
+    "name": "Gordelfestival",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2027-09-08",
+    "name": "Herdenking van de bevrijding van België (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-11",
+    "name": "Open Monumentendagen (Wallonië en Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота сентября"
+    }
+  },
+  {
+    "date": "2027-09-12",
+    "name": "Dag van de Landbouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2027-09-12",
+    "name": "Grootouderdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2027-09-12",
+    "name": "Open Monumentendag (Vlaanderen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2027-09-16",
+    "name": "Week van de Mobiliteit (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-19",
+    "name": "Autoloze Zondag (Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье в рамках недели мобильности 16–22 сентября"
+    }
+  },
+  {
+    "date": "2027-09-19",
+    "name": "Feestdag van het Waalse Gewest",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье сентября (декрет Валлонии 1998)"
+    }
+  },
+  {
+    "date": "2027-09-27",
+    "name": "Feestdag van de Franse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-29",
+    "name": "Sint-Michiel (Paracommando's)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-03",
+    "name": "Weekend van de Klant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье октября"
+    }
+  },
+  {
+    "date": "2027-10-04",
+    "name": "Werelddierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-05",
+    "name": "Dag van de Leerkracht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-09",
+    "name": "Nacht van de Duisternis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота октября"
+    }
+  },
+  {
+    "date": "2027-10-16",
+    "name": "Dag van de Kringwinkel",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я суббота октября"
+    }
+  },
+  {
+    "date": "2027-10-17",
+    "name": "Werelddag van verzet tegen armoede",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-02",
+    "name": "Allerzielen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-15",
+    "name": "Feestdag van de Duitstalige Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-15",
+    "name": "Koningsdag (Feest van de Dynastie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-19",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я пятница ноября"
+    }
+  },
+  {
+    "date": "2027-11-21",
+    "name": "Dag van de Ambachten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье ноября"
+    }
+  },
+  {
+    "date": "2027-12-04",
+    "name": "Sint-Barbara (Artillerie en Genie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-05",
+    "name": "Internationale Dag van de Vrijwilliger",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-09",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-й четверг декабря"
+    }
+  },
+  {
+    "date": "2028-01-10",
+    "name": "Verloren Maandag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник после 1-го воскресенья после 6 января"
+    }
+  },
+  {
+    "date": "2028-01-27",
+    "name": "Gedichtendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний четверг января (старт Poëzieweek)"
+    }
+  },
+  {
+    "date": "2028-01-27",
+    "name": "Internationale Herdenkingsdag voor de Slachtoffers van de Holocaust",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-02",
+    "name": "Maria Lichtmis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-11",
+    "name": "Europese 112-dag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-17",
+    "name": "Herdenking van de overleden leden van de Koninklijke Familie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-27",
+    "name": "Aalst Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2028-02-28",
+    "name": "Aalst Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 48 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2028-02-29",
+    "name": "Vastenavond (Mardi Gras / Carnaval van Binche)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 47 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2028-03-01",
+    "name": "Aswoensdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2028-03-04",
+    "name": "Week van de Vrijwilliger (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Официальная дата Vlaams Steunpunt Vrijwilligerswerk (зависит от школьных каникул; подтверждено на 2025–2028)"
+    }
+  },
+  {
+    "date": "2028-03-19",
+    "name": "Dag van de Zorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье марта"
+    }
+  },
+  {
+    "date": "2028-03-19",
+    "name": "Vaderdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-22",
+    "name": "Nationale herdenkingsdag voor de slachtoffers van terroristische aanslagen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-01",
+    "name": "1 april (Aprilgrap)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-07",
+    "name": "Nationale Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-08",
+    "name": "Feest van het Brussels Hoofdstedelijk Gewest (Irisfeest)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-08",
+    "name": "V-dag (Einde van de Tweede Wereldoorlog in Europa)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-09",
+    "name": "Dag van Europa",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-10",
+    "name": "Herdenking van de inval van 10 mei 1940",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-12",
+    "name": "Dag van de Verpleegkunde",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-26",
+    "name": "Dag van de Buren",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница мая"
+    }
+  },
+  {
+    "date": "2028-06-11",
+    "name": "Ducasse van Bergen (Doudou)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Троица (+56 дней после католической Пасхи)"
+    }
+  },
+  {
+    "date": "2028-06-21",
+    "name": "Fête de la Musique",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-23",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-11",
+    "name": "Feestdag van de Vlaamse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-15",
+    "name": "Moederdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-03",
+    "name": "Gordelfestival",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2028-09-08",
+    "name": "Herdenking van de bevrijding van België (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-09",
+    "name": "Open Monumentendagen (Wallonië en Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота сентября"
+    }
+  },
+  {
+    "date": "2028-09-10",
+    "name": "Dag van de Landbouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2028-09-10",
+    "name": "Grootouderdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2028-09-10",
+    "name": "Open Monumentendag (Vlaanderen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2028-09-16",
+    "name": "Week van de Mobiliteit (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-17",
+    "name": "Autoloze Zondag (Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье в рамках недели мобильности 16–22 сентября"
+    }
+  },
+  {
+    "date": "2028-09-17",
+    "name": "Feestdag van het Waalse Gewest",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье сентября (декрет Валлонии 1998)"
+    }
+  },
+  {
+    "date": "2028-09-27",
+    "name": "Feestdag van de Franse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-29",
+    "name": "Sint-Michiel (Paracommando's)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-01",
+    "name": "Weekend van de Klant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье октября"
+    }
+  },
+  {
+    "date": "2028-10-04",
+    "name": "Werelddierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-05",
+    "name": "Dag van de Leerkracht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-14",
+    "name": "Nacht van de Duisternis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота октября"
+    }
+  },
+  {
+    "date": "2028-10-17",
+    "name": "Werelddag van verzet tegen armoede",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-21",
+    "name": "Dag van de Kringwinkel",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я суббота октября"
+    }
+  },
+  {
+    "date": "2028-11-02",
+    "name": "Allerzielen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-15",
+    "name": "Feestdag van de Duitstalige Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-15",
+    "name": "Koningsdag (Feest van de Dynastie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-17",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я пятница ноября"
+    }
+  },
+  {
+    "date": "2028-11-19",
+    "name": "Dag van de Ambachten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье ноября"
+    }
+  },
+  {
+    "date": "2028-12-04",
+    "name": "Sint-Barbara (Artillerie en Genie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-05",
+    "name": "Internationale Dag van de Vrijwilliger",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-14",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-й четверг декабря"
+    }
+  },
+  {
+    "date": "2029-01-08",
+    "name": "Verloren Maandag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник после 1-го воскресенья после 6 января"
+    }
+  },
+  {
+    "date": "2029-01-25",
+    "name": "Gedichtendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний четверг января (старт Poëzieweek)"
+    }
+  },
+  {
+    "date": "2029-01-27",
+    "name": "Internationale Herdenkingsdag voor de Slachtoffers van de Holocaust",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-02",
+    "name": "Maria Lichtmis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-11",
+    "name": "Aalst Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2029-02-11",
+    "name": "Europese 112-dag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-12",
+    "name": "Aalst Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 48 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2029-02-13",
+    "name": "Vastenavond (Mardi Gras / Carnaval van Binche)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 47 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2029-02-14",
+    "name": "Aswoensdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2029-02-17",
+    "name": "Herdenking van de overleden leden van de Koninklijke Familie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-18",
+    "name": "Dag van de Zorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье марта"
+    }
+  },
+  {
+    "date": "2029-03-19",
+    "name": "Vaderdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-22",
+    "name": "Nationale herdenkingsdag voor de slachtoffers van terroristische aanslagen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-01",
+    "name": "1 april (Aprilgrap)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-07",
+    "name": "Nationale Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-08",
+    "name": "Feest van het Brussels Hoofdstedelijk Gewest (Irisfeest)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-08",
+    "name": "V-dag (Einde van de Tweede Wereldoorlog in Europa)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-09",
+    "name": "Dag van Europa",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-10",
+    "name": "Herdenking van de inval van 10 mei 1940",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-12",
+    "name": "Dag van de Verpleegkunde",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-25",
+    "name": "Dag van de Buren",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница мая"
+    }
+  },
+  {
+    "date": "2029-05-27",
+    "name": "Ducasse van Bergen (Doudou)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Троица (+56 дней после католической Пасхи)"
+    }
+  },
+  {
+    "date": "2029-06-21",
+    "name": "Fête de la Musique",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-23",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-11",
+    "name": "Feestdag van de Vlaamse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-15",
+    "name": "Moederdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-02",
+    "name": "Gordelfestival",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2029-09-08",
+    "name": "Herdenking van de bevrijding van België (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-08",
+    "name": "Open Monumentendagen (Wallonië en Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота сентября"
+    }
+  },
+  {
+    "date": "2029-09-09",
+    "name": "Dag van de Landbouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2029-09-09",
+    "name": "Grootouderdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2029-09-09",
+    "name": "Open Monumentendag (Vlaanderen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2029-09-16",
+    "name": "Autoloze Zondag (Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье в рамках недели мобильности 16–22 сентября"
+    }
+  },
+  {
+    "date": "2029-09-16",
+    "name": "Feestdag van het Waalse Gewest",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье сентября (декрет Валлонии 1998)"
+    }
+  },
+  {
+    "date": "2029-09-16",
+    "name": "Week van de Mobiliteit (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-27",
+    "name": "Feestdag van de Franse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-29",
+    "name": "Sint-Michiel (Paracommando's)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-04",
+    "name": "Werelddierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-05",
+    "name": "Dag van de Leerkracht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-07",
+    "name": "Weekend van de Klant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье октября"
+    }
+  },
+  {
+    "date": "2029-10-13",
+    "name": "Nacht van de Duisternis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота октября"
+    }
+  },
+  {
+    "date": "2029-10-17",
+    "name": "Werelddag van verzet tegen armoede",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-20",
+    "name": "Dag van de Kringwinkel",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я суббота октября"
+    }
+  },
+  {
+    "date": "2029-11-02",
+    "name": "Allerzielen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-15",
+    "name": "Feestdag van de Duitstalige Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-15",
+    "name": "Koningsdag (Feest van de Dynastie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-16",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я пятница ноября"
+    }
+  },
+  {
+    "date": "2029-11-18",
+    "name": "Dag van de Ambachten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье ноября"
+    }
+  },
+  {
+    "date": "2029-12-04",
+    "name": "Sint-Barbara (Artillerie en Genie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-05",
+    "name": "Internationale Dag van de Vrijwilliger",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-13",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-й четверг декабря"
+    }
+  },
+  {
+    "date": "2030-01-14",
+    "name": "Verloren Maandag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник после 1-го воскресенья после 6 января"
+    }
+  },
+  {
+    "date": "2030-01-27",
+    "name": "Internationale Herdenkingsdag voor de Slachtoffers van de Holocaust",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-31",
+    "name": "Gedichtendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний четверг января (старт Poëzieweek)"
+    }
+  },
+  {
+    "date": "2030-02-02",
+    "name": "Maria Lichtmis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-11",
+    "name": "Europese 112-dag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-17",
+    "name": "Herdenking van de overleden leden van de Koninklijke Familie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-03",
+    "name": "Aalst Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2030-03-04",
+    "name": "Aalst Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 48 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2030-03-05",
+    "name": "Vastenavond (Mardi Gras / Carnaval van Binche)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 47 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2030-03-06",
+    "name": "Aswoensdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2030-03-17",
+    "name": "Dag van de Zorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье марта"
+    }
+  },
+  {
+    "date": "2030-03-19",
+    "name": "Vaderdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-22",
+    "name": "Nationale herdenkingsdag voor de slachtoffers van terroristische aanslagen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-01",
+    "name": "1 april (Aprilgrap)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-07",
+    "name": "Nationale Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-08",
+    "name": "Feest van het Brussels Hoofdstedelijk Gewest (Irisfeest)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-08",
+    "name": "V-dag (Einde van de Tweede Wereldoorlog in Europa)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-09",
+    "name": "Dag van Europa",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-10",
+    "name": "Herdenking van de inval van 10 mei 1940",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-12",
+    "name": "Dag van de Verpleegkunde",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-31",
+    "name": "Dag van de Buren",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница мая"
+    }
+  },
+  {
+    "date": "2030-06-16",
+    "name": "Ducasse van Bergen (Doudou)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Троица (+56 дней после католической Пасхи)"
+    }
+  },
+  {
+    "date": "2030-06-21",
+    "name": "Fête de la Musique",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-23",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-11",
+    "name": "Feestdag van de Vlaamse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-15",
+    "name": "Moederdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-01",
+    "name": "Gordelfestival",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2030-09-08",
+    "name": "Dag van de Landbouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2030-09-08",
+    "name": "Grootouderdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2030-09-08",
+    "name": "Herdenking van de bevrijding van België (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-08",
+    "name": "Open Monumentendag (Vlaanderen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2030-09-14",
+    "name": "Open Monumentendagen (Wallonië en Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота сентября"
+    }
+  },
+  {
+    "date": "2030-09-15",
+    "name": "Feestdag van het Waalse Gewest",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье сентября (декрет Валлонии 1998)"
+    }
+  },
+  {
+    "date": "2030-09-16",
+    "name": "Week van de Mobiliteit (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-22",
+    "name": "Autoloze Zondag (Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье в рамках недели мобильности 16–22 сентября"
+    }
+  },
+  {
+    "date": "2030-09-27",
+    "name": "Feestdag van de Franse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-29",
+    "name": "Sint-Michiel (Paracommando's)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-04",
+    "name": "Werelddierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-05",
+    "name": "Dag van de Leerkracht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-06",
+    "name": "Weekend van de Klant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье октября"
+    }
+  },
+  {
+    "date": "2030-10-12",
+    "name": "Nacht van de Duisternis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота октября"
+    }
+  },
+  {
+    "date": "2030-10-17",
+    "name": "Werelddag van verzet tegen armoede",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-19",
+    "name": "Dag van de Kringwinkel",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я суббота октября"
+    }
+  },
+  {
+    "date": "2030-11-02",
+    "name": "Allerzielen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-15",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я пятница ноября"
+    }
+  },
+  {
+    "date": "2030-11-15",
+    "name": "Feestdag van de Duitstalige Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-15",
+    "name": "Koningsdag (Feest van de Dynastie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-17",
+    "name": "Dag van de Ambachten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье ноября"
+    }
+  },
+  {
+    "date": "2030-12-04",
+    "name": "Sint-Barbara (Artillerie en Genie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-05",
+    "name": "Internationale Dag van de Vrijwilliger",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-12",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-й четверг декабря"
+    }
+  },
+  {
+    "date": "2031-01-13",
+    "name": "Verloren Maandag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник после 1-го воскресенья после 6 января"
+    }
+  },
+  {
+    "date": "2031-01-27",
+    "name": "Internationale Herdenkingsdag voor de Slachtoffers van de Holocaust",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-30",
+    "name": "Gedichtendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний четверг января (старт Poëzieweek)"
+    }
+  },
+  {
+    "date": "2031-02-02",
+    "name": "Maria Lichtmis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-11",
+    "name": "Europese 112-dag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-17",
+    "name": "Herdenking van de overleden leden van de Koninklijke Familie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-23",
+    "name": "Aalst Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2031-02-24",
+    "name": "Aalst Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 48 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2031-02-25",
+    "name": "Vastenavond (Mardi Gras / Carnaval van Binche)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 47 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2031-02-26",
+    "name": "Aswoensdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2031-03-16",
+    "name": "Dag van de Zorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье марта"
+    }
+  },
+  {
+    "date": "2031-03-19",
+    "name": "Vaderdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-22",
+    "name": "Nationale herdenkingsdag voor de slachtoffers van terroristische aanslagen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-01",
+    "name": "1 april (Aprilgrap)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-07",
+    "name": "Nationale Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-08",
+    "name": "Feest van het Brussels Hoofdstedelijk Gewest (Irisfeest)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-08",
+    "name": "V-dag (Einde van de Tweede Wereldoorlog in Europa)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-09",
+    "name": "Dag van Europa",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-10",
+    "name": "Herdenking van de inval van 10 mei 1940",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-12",
+    "name": "Dag van de Verpleegkunde",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-30",
+    "name": "Dag van de Buren",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница мая"
+    }
+  },
+  {
+    "date": "2031-06-08",
+    "name": "Ducasse van Bergen (Doudou)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Троица (+56 дней после католической Пасхи)"
+    }
+  },
+  {
+    "date": "2031-06-21",
+    "name": "Fête de la Musique",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-23",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-11",
+    "name": "Feestdag van de Vlaamse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-15",
+    "name": "Moederdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-07",
+    "name": "Gordelfestival",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2031-09-08",
+    "name": "Herdenking van de bevrijding van België (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-13",
+    "name": "Open Monumentendagen (Wallonië en Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота сентября"
+    }
+  },
+  {
+    "date": "2031-09-14",
+    "name": "Dag van de Landbouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2031-09-14",
+    "name": "Grootouderdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2031-09-14",
+    "name": "Open Monumentendag (Vlaanderen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2031-09-16",
+    "name": "Week van de Mobiliteit (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-21",
+    "name": "Autoloze Zondag (Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье в рамках недели мобильности 16–22 сентября"
+    }
+  },
+  {
+    "date": "2031-09-21",
+    "name": "Feestdag van het Waalse Gewest",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье сентября (декрет Валлонии 1998)"
+    }
+  },
+  {
+    "date": "2031-09-27",
+    "name": "Feestdag van de Franse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-29",
+    "name": "Sint-Michiel (Paracommando's)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-04",
+    "name": "Werelddierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-05",
+    "name": "Dag van de Leerkracht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-05",
+    "name": "Weekend van de Klant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье октября"
+    }
+  },
+  {
+    "date": "2031-10-11",
+    "name": "Nacht van de Duisternis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота октября"
+    }
+  },
+  {
+    "date": "2031-10-17",
+    "name": "Werelddag van verzet tegen armoede",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-18",
+    "name": "Dag van de Kringwinkel",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я суббота октября"
+    }
+  },
+  {
+    "date": "2031-11-02",
+    "name": "Allerzielen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-15",
+    "name": "Feestdag van de Duitstalige Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-15",
+    "name": "Koningsdag (Feest van de Dynastie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-16",
+    "name": "Dag van de Ambachten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье ноября"
+    }
+  },
+  {
+    "date": "2031-11-21",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я пятница ноября"
+    }
+  },
+  {
+    "date": "2031-12-04",
+    "name": "Sint-Barbara (Artillerie en Genie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-05",
+    "name": "Internationale Dag van de Vrijwilliger",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-11",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-й четверг декабря"
+    }
+  },
+  {
+    "date": "2032-01-12",
+    "name": "Verloren Maandag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник после 1-го воскресенья после 6 января"
+    }
+  },
+  {
+    "date": "2032-01-27",
+    "name": "Internationale Herdenkingsdag voor de Slachtoffers van de Holocaust",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-29",
+    "name": "Gedichtendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний четверг января (старт Poëzieweek)"
+    }
+  },
+  {
+    "date": "2032-02-02",
+    "name": "Maria Lichtmis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-08",
+    "name": "Aalst Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2032-02-09",
+    "name": "Aalst Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 48 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2032-02-10",
+    "name": "Vastenavond (Mardi Gras / Carnaval van Binche)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 47 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2032-02-11",
+    "name": "Aswoensdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2032-02-11",
+    "name": "Europese 112-dag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-17",
+    "name": "Herdenking van de overleden leden van de Koninklijke Familie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-19",
+    "name": "Vaderdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-21",
+    "name": "Dag van de Zorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье марта"
+    }
+  },
+  {
+    "date": "2032-03-22",
+    "name": "Nationale herdenkingsdag voor de slachtoffers van terroristische aanslagen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-01",
+    "name": "1 april (Aprilgrap)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-07",
+    "name": "Nationale Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-08",
+    "name": "Feest van het Brussels Hoofdstedelijk Gewest (Irisfeest)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-08",
+    "name": "V-dag (Einde van de Tweede Wereldoorlog in Europa)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-09",
+    "name": "Dag van Europa",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-10",
+    "name": "Herdenking van de inval van 10 mei 1940",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-12",
+    "name": "Dag van de Verpleegkunde",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-23",
+    "name": "Ducasse van Bergen (Doudou)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Троица (+56 дней после католической Пасхи)"
+    }
+  },
+  {
+    "date": "2032-05-28",
+    "name": "Dag van de Buren",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница мая"
+    }
+  },
+  {
+    "date": "2032-06-21",
+    "name": "Fête de la Musique",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-23",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-11",
+    "name": "Feestdag van de Vlaamse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-15",
+    "name": "Moederdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-05",
+    "name": "Gordelfestival",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2032-09-08",
+    "name": "Herdenking van de bevrijding van België (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-11",
+    "name": "Open Monumentendagen (Wallonië en Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота сентября"
+    }
+  },
+  {
+    "date": "2032-09-12",
+    "name": "Dag van de Landbouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2032-09-12",
+    "name": "Grootouderdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2032-09-12",
+    "name": "Open Monumentendag (Vlaanderen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2032-09-16",
+    "name": "Week van de Mobiliteit (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-19",
+    "name": "Autoloze Zondag (Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье в рамках недели мобильности 16–22 сентября"
+    }
+  },
+  {
+    "date": "2032-09-19",
+    "name": "Feestdag van het Waalse Gewest",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье сентября (декрет Валлонии 1998)"
+    }
+  },
+  {
+    "date": "2032-09-27",
+    "name": "Feestdag van de Franse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-29",
+    "name": "Sint-Michiel (Paracommando's)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-03",
+    "name": "Weekend van de Klant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье октября"
+    }
+  },
+  {
+    "date": "2032-10-04",
+    "name": "Werelddierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-05",
+    "name": "Dag van de Leerkracht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-09",
+    "name": "Nacht van de Duisternis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота октября"
+    }
+  },
+  {
+    "date": "2032-10-16",
+    "name": "Dag van de Kringwinkel",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я суббота октября"
+    }
+  },
+  {
+    "date": "2032-10-17",
+    "name": "Werelddag van verzet tegen armoede",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-02",
+    "name": "Allerzielen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-15",
+    "name": "Feestdag van de Duitstalige Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-15",
+    "name": "Koningsdag (Feest van de Dynastie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-19",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я пятница ноября"
+    }
+  },
+  {
+    "date": "2032-11-21",
+    "name": "Dag van de Ambachten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье ноября"
+    }
+  },
+  {
+    "date": "2032-12-04",
+    "name": "Sint-Barbara (Artillerie en Genie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-05",
+    "name": "Internationale Dag van de Vrijwilliger",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-09",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-й четверг декабря"
+    }
+  },
+  {
+    "date": "2033-01-10",
+    "name": "Verloren Maandag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник после 1-го воскресенья после 6 января"
+    }
+  },
+  {
+    "date": "2033-01-27",
+    "name": "Gedichtendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний четверг января (старт Poëzieweek)"
+    }
+  },
+  {
+    "date": "2033-01-27",
+    "name": "Internationale Herdenkingsdag voor de Slachtoffers van de Holocaust",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-02",
+    "name": "Maria Lichtmis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-11",
+    "name": "Europese 112-dag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-17",
+    "name": "Herdenking van de overleden leden van de Koninklijke Familie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-27",
+    "name": "Aalst Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2033-02-28",
+    "name": "Aalst Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 48 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2033-03-01",
+    "name": "Vastenavond (Mardi Gras / Carnaval van Binche)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 47 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2033-03-02",
+    "name": "Aswoensdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2033-03-19",
+    "name": "Vaderdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-20",
+    "name": "Dag van de Zorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье марта"
+    }
+  },
+  {
+    "date": "2033-03-22",
+    "name": "Nationale herdenkingsdag voor de slachtoffers van terroristische aanslagen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-01",
+    "name": "1 april (Aprilgrap)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-07",
+    "name": "Nationale Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-08",
+    "name": "Feest van het Brussels Hoofdstedelijk Gewest (Irisfeest)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-08",
+    "name": "V-dag (Einde van de Tweede Wereldoorlog in Europa)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-09",
+    "name": "Dag van Europa",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-10",
+    "name": "Herdenking van de inval van 10 mei 1940",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-12",
+    "name": "Dag van de Verpleegkunde",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-27",
+    "name": "Dag van de Buren",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница мая"
+    }
+  },
+  {
+    "date": "2033-06-12",
+    "name": "Ducasse van Bergen (Doudou)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Троица (+56 дней после католической Пасхи)"
+    }
+  },
+  {
+    "date": "2033-06-21",
+    "name": "Fête de la Musique",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-23",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-11",
+    "name": "Feestdag van de Vlaamse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-15",
+    "name": "Moederdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-04",
+    "name": "Gordelfestival",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2033-09-08",
+    "name": "Herdenking van de bevrijding van België (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-10",
+    "name": "Open Monumentendagen (Wallonië en Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота сентября"
+    }
+  },
+  {
+    "date": "2033-09-11",
+    "name": "Dag van de Landbouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2033-09-11",
+    "name": "Grootouderdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2033-09-11",
+    "name": "Open Monumentendag (Vlaanderen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2033-09-16",
+    "name": "Week van de Mobiliteit (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-18",
+    "name": "Autoloze Zondag (Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье в рамках недели мобильности 16–22 сентября"
+    }
+  },
+  {
+    "date": "2033-09-18",
+    "name": "Feestdag van het Waalse Gewest",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье сентября (декрет Валлонии 1998)"
+    }
+  },
+  {
+    "date": "2033-09-27",
+    "name": "Feestdag van de Franse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-29",
+    "name": "Sint-Michiel (Paracommando's)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-02",
+    "name": "Weekend van de Klant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье октября"
+    }
+  },
+  {
+    "date": "2033-10-04",
+    "name": "Werelddierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-05",
+    "name": "Dag van de Leerkracht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-08",
+    "name": "Nacht van de Duisternis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота октября"
+    }
+  },
+  {
+    "date": "2033-10-15",
+    "name": "Dag van de Kringwinkel",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я суббота октября"
+    }
+  },
+  {
+    "date": "2033-10-17",
+    "name": "Werelddag van verzet tegen armoede",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-02",
+    "name": "Allerzielen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-15",
+    "name": "Feestdag van de Duitstalige Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-15",
+    "name": "Koningsdag (Feest van de Dynastie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-18",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я пятница ноября"
+    }
+  },
+  {
+    "date": "2033-11-20",
+    "name": "Dag van de Ambachten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье ноября"
+    }
+  },
+  {
+    "date": "2033-12-04",
+    "name": "Sint-Barbara (Artillerie en Genie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-05",
+    "name": "Internationale Dag van de Vrijwilliger",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-08",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-й четверг декабря"
+    }
+  },
+  {
+    "date": "2034-01-09",
+    "name": "Verloren Maandag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник после 1-го воскресенья после 6 января"
+    }
+  },
+  {
+    "date": "2034-01-26",
+    "name": "Gedichtendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний четверг января (старт Poëzieweek)"
+    }
+  },
+  {
+    "date": "2034-01-27",
+    "name": "Internationale Herdenkingsdag voor de Slachtoffers van de Holocaust",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-02",
+    "name": "Maria Lichtmis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-11",
+    "name": "Europese 112-dag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-17",
+    "name": "Herdenking van de overleden leden van de Koninklijke Familie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-19",
+    "name": "Aalst Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2034-02-20",
+    "name": "Aalst Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 48 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2034-02-21",
+    "name": "Vastenavond (Mardi Gras / Carnaval van Binche)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 47 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2034-02-22",
+    "name": "Aswoensdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2034-03-19",
+    "name": "Dag van de Zorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье марта"
+    }
+  },
+  {
+    "date": "2034-03-19",
+    "name": "Vaderdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-22",
+    "name": "Nationale herdenkingsdag voor de slachtoffers van terroristische aanslagen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-01",
+    "name": "1 april (Aprilgrap)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-07",
+    "name": "Nationale Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-08",
+    "name": "Feest van het Brussels Hoofdstedelijk Gewest (Irisfeest)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-08",
+    "name": "V-dag (Einde van de Tweede Wereldoorlog in Europa)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-09",
+    "name": "Dag van Europa",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-10",
+    "name": "Herdenking van de inval van 10 mei 1940",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-12",
+    "name": "Dag van de Verpleegkunde",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-26",
+    "name": "Dag van de Buren",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница мая"
+    }
+  },
+  {
+    "date": "2034-06-04",
+    "name": "Ducasse van Bergen (Doudou)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Троица (+56 дней после католической Пасхи)"
+    }
+  },
+  {
+    "date": "2034-06-21",
+    "name": "Fête de la Musique",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-23",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-11",
+    "name": "Feestdag van de Vlaamse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-15",
+    "name": "Moederdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-03",
+    "name": "Gordelfestival",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2034-09-08",
+    "name": "Herdenking van de bevrijding van België (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-09",
+    "name": "Open Monumentendagen (Wallonië en Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота сентября"
+    }
+  },
+  {
+    "date": "2034-09-10",
+    "name": "Dag van de Landbouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2034-09-10",
+    "name": "Grootouderdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2034-09-10",
+    "name": "Open Monumentendag (Vlaanderen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2034-09-16",
+    "name": "Week van de Mobiliteit (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-17",
+    "name": "Autoloze Zondag (Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье в рамках недели мобильности 16–22 сентября"
+    }
+  },
+  {
+    "date": "2034-09-17",
+    "name": "Feestdag van het Waalse Gewest",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье сентября (декрет Валлонии 1998)"
+    }
+  },
+  {
+    "date": "2034-09-27",
+    "name": "Feestdag van de Franse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-29",
+    "name": "Sint-Michiel (Paracommando's)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-01",
+    "name": "Weekend van de Klant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье октября"
+    }
+  },
+  {
+    "date": "2034-10-04",
+    "name": "Werelddierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-05",
+    "name": "Dag van de Leerkracht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-14",
+    "name": "Nacht van de Duisternis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота октября"
+    }
+  },
+  {
+    "date": "2034-10-17",
+    "name": "Werelddag van verzet tegen armoede",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-21",
+    "name": "Dag van de Kringwinkel",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я суббота октября"
+    }
+  },
+  {
+    "date": "2034-11-02",
+    "name": "Allerzielen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-15",
+    "name": "Feestdag van de Duitstalige Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-15",
+    "name": "Koningsdag (Feest van de Dynastie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-17",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я пятница ноября"
+    }
+  },
+  {
+    "date": "2034-11-19",
+    "name": "Dag van de Ambachten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье ноября"
+    }
+  },
+  {
+    "date": "2034-12-04",
+    "name": "Sint-Barbara (Artillerie en Genie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-05",
+    "name": "Internationale Dag van de Vrijwilliger",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-14",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-й четверг декабря"
+    }
+  },
+  {
+    "date": "2035-01-08",
+    "name": "Verloren Maandag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник после 1-го воскресенья после 6 января"
+    }
+  },
+  {
+    "date": "2035-01-25",
+    "name": "Gedichtendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний четверг января (старт Poëzieweek)"
+    }
+  },
+  {
+    "date": "2035-01-27",
+    "name": "Internationale Herdenkingsdag voor de Slachtoffers van de Holocaust",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-02",
+    "name": "Maria Lichtmis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-04",
+    "name": "Aalst Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2035-02-05",
+    "name": "Aalst Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 48 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2035-02-06",
+    "name": "Vastenavond (Mardi Gras / Carnaval van Binche)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 47 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2035-02-07",
+    "name": "Aswoensdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2035-02-11",
+    "name": "Europese 112-dag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-17",
+    "name": "Herdenking van de overleden leden van de Koninklijke Familie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-18",
+    "name": "Dag van de Zorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье марта"
+    }
+  },
+  {
+    "date": "2035-03-19",
+    "name": "Vaderdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-22",
+    "name": "Nationale herdenkingsdag voor de slachtoffers van terroristische aanslagen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-01",
+    "name": "1 april (Aprilgrap)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-07",
+    "name": "Nationale Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-08",
+    "name": "Feest van het Brussels Hoofdstedelijk Gewest (Irisfeest)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-08",
+    "name": "V-dag (Einde van de Tweede Wereldoorlog in Europa)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-09",
+    "name": "Dag van Europa",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-10",
+    "name": "Herdenking van de inval van 10 mei 1940",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-12",
+    "name": "Dag van de Verpleegkunde",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-20",
+    "name": "Ducasse van Bergen (Doudou)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Троица (+56 дней после католической Пасхи)"
+    }
+  },
+  {
+    "date": "2035-05-25",
+    "name": "Dag van de Buren",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница мая"
+    }
+  },
+  {
+    "date": "2035-06-21",
+    "name": "Fête de la Musique",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-23",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-11",
+    "name": "Feestdag van de Vlaamse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-15",
+    "name": "Moederdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-02",
+    "name": "Gordelfestival",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2035-09-08",
+    "name": "Herdenking van de bevrijding van België (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-08",
+    "name": "Open Monumentendagen (Wallonië en Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота сентября"
+    }
+  },
+  {
+    "date": "2035-09-09",
+    "name": "Dag van de Landbouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2035-09-09",
+    "name": "Grootouderdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2035-09-09",
+    "name": "Open Monumentendag (Vlaanderen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2035-09-16",
+    "name": "Autoloze Zondag (Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье в рамках недели мобильности 16–22 сентября"
+    }
+  },
+  {
+    "date": "2035-09-16",
+    "name": "Feestdag van het Waalse Gewest",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье сентября (декрет Валлонии 1998)"
+    }
+  },
+  {
+    "date": "2035-09-16",
+    "name": "Week van de Mobiliteit (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-27",
+    "name": "Feestdag van de Franse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-29",
+    "name": "Sint-Michiel (Paracommando's)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-04",
+    "name": "Werelddierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-05",
+    "name": "Dag van de Leerkracht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-07",
+    "name": "Weekend van de Klant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье октября"
+    }
+  },
+  {
+    "date": "2035-10-13",
+    "name": "Nacht van de Duisternis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота октября"
+    }
+  },
+  {
+    "date": "2035-10-17",
+    "name": "Werelddag van verzet tegen armoede",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-20",
+    "name": "Dag van de Kringwinkel",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я суббота октября"
+    }
+  },
+  {
+    "date": "2035-11-02",
+    "name": "Allerzielen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-15",
+    "name": "Feestdag van de Duitstalige Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-15",
+    "name": "Koningsdag (Feest van de Dynastie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-16",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я пятница ноября"
+    }
+  },
+  {
+    "date": "2035-11-18",
+    "name": "Dag van de Ambachten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье ноября"
+    }
+  },
+  {
+    "date": "2035-12-04",
+    "name": "Sint-Barbara (Artillerie en Genie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-05",
+    "name": "Internationale Dag van de Vrijwilliger",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-13",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-й четверг декабря"
+    }
+  },
+  {
+    "date": "2036-01-14",
+    "name": "Verloren Maandag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник после 1-го воскресенья после 6 января"
+    }
+  },
+  {
+    "date": "2036-01-27",
+    "name": "Internationale Herdenkingsdag voor de Slachtoffers van de Holocaust",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-01-31",
+    "name": "Gedichtendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний четверг января (старт Poëzieweek)"
+    }
+  },
+  {
+    "date": "2036-02-02",
+    "name": "Maria Lichtmis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-11",
+    "name": "Europese 112-dag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-17",
+    "name": "Herdenking van de overleden leden van de Koninklijke Familie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-24",
+    "name": "Aalst Carnaval (Zondag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 49 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2036-02-25",
+    "name": "Aalst Carnaval (Maandag)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 48 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2036-02-26",
+    "name": "Vastenavond (Mardi Gras / Carnaval van Binche)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 47 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2036-02-27",
+    "name": "Aswoensdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2036-03-16",
+    "name": "Dag van de Zorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье марта"
+    }
+  },
+  {
+    "date": "2036-03-19",
+    "name": "Vaderdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-22",
+    "name": "Nationale herdenkingsdag voor de slachtoffers van terroristische aanslagen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-01",
+    "name": "1 april (Aprilgrap)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-07",
+    "name": "Nationale Veteranendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-04",
+    "name": "Internationale Dag van de Brandweer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-08",
+    "name": "Feest van het Brussels Hoofdstedelijk Gewest (Irisfeest)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-08",
+    "name": "V-dag (Einde van de Tweede Wereldoorlog in Europa)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-09",
+    "name": "Dag van Europa",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-10",
+    "name": "Herdenking van de inval van 10 mei 1940",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-12",
+    "name": "Dag van de Verpleegkunde",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-30",
+    "name": "Dag van de Buren",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последняя пятница мая"
+    }
+  },
+  {
+    "date": "2036-06-08",
+    "name": "Ducasse van Bergen (Doudou)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Троица (+56 дней после католической Пасхи)"
+    }
+  },
+  {
+    "date": "2036-06-21",
+    "name": "Fête de la Musique",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-23",
+    "name": "Dag van de Mantelzorg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-11",
+    "name": "Feestdag van de Vlaamse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-15",
+    "name": "Moederdag (Antwerpen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-07",
+    "name": "Gordelfestival",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2036-09-08",
+    "name": "Herdenking van de bevrijding van België (1944)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-13",
+    "name": "Open Monumentendagen (Wallonië en Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота сентября"
+    }
+  },
+  {
+    "date": "2036-09-14",
+    "name": "Dag van de Landbouw",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2036-09-14",
+    "name": "Grootouderdag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2036-09-14",
+    "name": "Open Monumentendag (Vlaanderen)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-е воскресенье сентября"
+    }
+  },
+  {
+    "date": "2036-09-16",
+    "name": "Week van de Mobiliteit (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-21",
+    "name": "Autoloze Zondag (Brussel)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье в рамках недели мобильности 16–22 сентября"
+    }
+  },
+  {
+    "date": "2036-09-21",
+    "name": "Feestdag van het Waalse Gewest",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье сентября (декрет Валлонии 1998)"
+    }
+  },
+  {
+    "date": "2036-09-27",
+    "name": "Feestdag van de Franse Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-29",
+    "name": "Sint-Michiel (Paracommando's)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-04",
+    "name": "Werelddierendag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-05",
+    "name": "Dag van de Leerkracht",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-05",
+    "name": "Weekend van de Klant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "1-е воскресенье октября"
+    }
+  },
+  {
+    "date": "2036-10-11",
+    "name": "Nacht van de Duisternis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-я суббота октября"
+    }
+  },
+  {
+    "date": "2036-10-17",
+    "name": "Werelddag van verzet tegen armoede",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-18",
+    "name": "Dag van de Kringwinkel",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я суббота октября"
+    }
+  },
+  {
+    "date": "2036-11-02",
+    "name": "Allerzielen",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-15",
+    "name": "Feestdag van de Duitstalige Gemeenschap",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-15",
+    "name": "Koningsdag (Feest van de Dynastie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-16",
+    "name": "Dag van de Ambachten",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-е воскресенье ноября"
+    }
+  },
+  {
+    "date": "2036-11-21",
+    "name": "Dag van de Ondernemer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "3-я пятница ноября"
+    }
+  },
+  {
+    "date": "2036-12-04",
+    "name": "Sint-Barbara (Artillerie en Genie)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-05",
+    "name": "Internationale Dag van de Vrijwilliger",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-11",
+    "name": "Dag van de Vrachtwagenchauffeur",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "2-й четверг декабря"
+    }
+  }
+]
