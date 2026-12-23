@@ -1,1 +1,3731 @@
-[]
+[
+  {
+    "date": "2025-01-15",
+    "name": "يوم الطفل الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-01",
+    "name": "يوم المرأة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-23",
+    "name": "يوم التأسيس (يوم تعويضي)",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-24",
+    "name": "يوم السياحة العربي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-05",
+    "name": "اليوم الوطني للمشي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-08",
+    "name": "اليوم العالمي للمرأة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-13",
+    "name": "يوم التمريض الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-21",
+    "name": "يوم الأم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-23",
+    "name": "اليوم السعودي للمسؤولية الاجتماعية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-27",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2025-03-27",
+    "name": "يوم مبادرة السعودية الخضراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-07",
+    "name": "اليوم العالمي للصحة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-18",
+    "name": "يوم التراث العالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-22",
+    "name": "يوم الأرض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-23",
+    "name": "اليوم العالمي للكتاب وحقوق المؤلف",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-12",
+    "name": "اليوم العالمي للتمريض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-04",
+    "name": "يوم التروية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "8 зуль-хиджа по хиджре — начало хаджа (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2025-06-05",
+    "name": "اليوم العالمي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-09",
+    "name": "ثالث أيام التشريق",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "13 зуль-хиджа по хиджре — последний день ташрика (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2025-06-14",
+    "name": "اليوم العالمي للتبرع بالدم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-04",
+    "name": "يوم تاسوعاء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "9 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2025-07-05",
+    "name": "يوم عاشوراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2025-08-12",
+    "name": "اليوم العالمي للشباب",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-01",
+    "name": "اليوم العالمي للقهوة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-01",
+    "name": "اليوم العالمي للمسنين",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-05",
+    "name": "اليوم العالمي للمعلم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-10",
+    "name": "اليوم العالمي للصحة النفسية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-14",
+    "name": "اليوم العربي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-11",
+    "name": "اليوم السعودي للغذاء العضوي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-14",
+    "name": "اليوم العالمي للسكري",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-20",
+    "name": "اليوم العالمي للطفل",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-03",
+    "name": "اليوم العالمي للأشخاص ذوي الإعاقة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-05",
+    "name": "يوم التطوع السعودي والعالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-09",
+    "name": "اليوم العالمي لمكافحة الفساد",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-10",
+    "name": "اليوم العالمي لحقوق الإنسان",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-18",
+    "name": "اليوم العالمي للغة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-01-15",
+    "name": "يوم الطفل الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-01",
+    "name": "يوم المرأة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-24",
+    "name": "يوم السياحة العربي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-05",
+    "name": "اليوم الوطني للمشي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-08",
+    "name": "اليوم العالمي للمرأة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-13",
+    "name": "يوم التمريض الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-16",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2026-03-21",
+    "name": "يوم الأم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-23",
+    "name": "اليوم السعودي للمسؤولية الاجتماعية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-27",
+    "name": "يوم مبادرة السعودية الخضراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-07",
+    "name": "اليوم العالمي للصحة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-18",
+    "name": "يوم التراث العالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-22",
+    "name": "يوم الأرض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-23",
+    "name": "اليوم العالمي للكتاب وحقوق المؤلف",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-12",
+    "name": "اليوم العالمي للتمريض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-25",
+    "name": "يوم التروية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "8 зуль-хиджа по хиджре — начало хаджа (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2026-05-30",
+    "name": "ثالث أيام التشريق",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "13 зуль-хиджа по хиджре — последний день ташрика (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2026-06-05",
+    "name": "اليوم العالمي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-14",
+    "name": "اليوم العالمي للتبرع بالدم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-24",
+    "name": "يوم تاسوعاء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "9 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2026-06-25",
+    "name": "يوم عاشوراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2026-08-12",
+    "name": "اليوم العالمي للشباب",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-01",
+    "name": "اليوم العالمي للقهوة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-01",
+    "name": "اليوم العالمي للمسنين",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-05",
+    "name": "اليوم العالمي للمعلم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-10",
+    "name": "اليوم العالمي للصحة النفسية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-14",
+    "name": "اليوم العربي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-11",
+    "name": "اليوم السعودي للغذاء العضوي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-14",
+    "name": "اليوم العالمي للسكري",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-20",
+    "name": "اليوم العالمي للطفل",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-03",
+    "name": "اليوم العالمي للأشخاص ذوي الإعاقة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-05",
+    "name": "يوم التطوع السعودي والعالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-09",
+    "name": "اليوم العالمي لمكافحة الفساد",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-10",
+    "name": "اليوم العالمي لحقوق الإنسان",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-18",
+    "name": "اليوم العالمي للغة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-01-15",
+    "name": "يوم الطفل الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-01",
+    "name": "يوم المرأة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-24",
+    "name": "يوم السياحة العربي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-05",
+    "name": "اليوم الوطني للمشي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-06",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2027-03-08",
+    "name": "اليوم العالمي للمرأة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-13",
+    "name": "يوم التمريض الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-21",
+    "name": "يوم الأم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-23",
+    "name": "اليوم السعودي للمسؤولية الاجتماعية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-27",
+    "name": "يوم مبادرة السعودية الخضراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-07",
+    "name": "اليوم العالمي للصحة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-18",
+    "name": "يوم التراث العالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-22",
+    "name": "يوم الأرض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-23",
+    "name": "اليوم العالمي للكتاب وحقوق المؤلف",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-12",
+    "name": "اليوم العالمي للتمريض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-14",
+    "name": "يوم التروية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "8 зуль-хиджа по хиджре — начало хаджа (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2027-05-19",
+    "name": "ثالث أيام التشريق",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "13 зуль-хиджа по хиджре — последний день ташрика (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2027-06-05",
+    "name": "اليوم العالمي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-14",
+    "name": "اليوم العالمي للتبرع بالدم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-14",
+    "name": "يوم تاسوعاء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "9 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2027-06-15",
+    "name": "يوم عاشوراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2027-08-12",
+    "name": "اليوم العالمي للشباب",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-01",
+    "name": "اليوم العالمي للقهوة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-01",
+    "name": "اليوم العالمي للمسنين",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-05",
+    "name": "اليوم العالمي للمعلم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-10",
+    "name": "اليوم العالمي للصحة النفسية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-14",
+    "name": "اليوم العربي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-11",
+    "name": "اليوم السعودي للغذاء العضوي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-14",
+    "name": "اليوم العالمي للسكري",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-20",
+    "name": "اليوم العالمي للطفل",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-03",
+    "name": "اليوم العالمي للأشخاص ذوي الإعاقة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-05",
+    "name": "يوم التطوع السعودي والعالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-09",
+    "name": "اليوم العالمي لمكافحة الفساد",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-10",
+    "name": "اليوم العالمي لحقوق الإنسان",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-18",
+    "name": "اليوم العالمي للغة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-01-15",
+    "name": "يوم الطفل الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-01",
+    "name": "يوم المرأة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-23",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2028-02-24",
+    "name": "يوم السياحة العربي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-05",
+    "name": "اليوم الوطني للمشي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-08",
+    "name": "اليوم العالمي للمرأة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-13",
+    "name": "يوم التمريض الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-21",
+    "name": "يوم الأم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-23",
+    "name": "اليوم السعودي للمسؤولية الاجتماعية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-27",
+    "name": "يوم مبادرة السعودية الخضراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-07",
+    "name": "اليوم العالمي للصحة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-18",
+    "name": "يوم التراث العالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-22",
+    "name": "يوم الأرض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-23",
+    "name": "اليوم العالمي للكتاب وحقوق المؤلف",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-03",
+    "name": "يوم التروية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "8 зуль-хиджа по хиджре — начало хаджа (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2028-05-08",
+    "name": "ثالث أيام التشريق",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "13 зуль-хиджа по хиджре — последний день ташрика (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2028-05-12",
+    "name": "اليوم العالمي للتمريض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-02",
+    "name": "يوم تاسوعاء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "9 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2028-06-03",
+    "name": "يوم عاشوراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2028-06-05",
+    "name": "اليوم العالمي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-14",
+    "name": "اليوم العالمي للتبرع بالدم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-12",
+    "name": "اليوم العالمي للشباب",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-24",
+    "name": "اليوم الوطني السعودي (يوم تعويضي)",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-01",
+    "name": "اليوم العالمي للقهوة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-01",
+    "name": "اليوم العالمي للمسنين",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-05",
+    "name": "اليوم العالمي للمعلم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-10",
+    "name": "اليوم العالمي للصحة النفسية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-14",
+    "name": "اليوم العربي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-11",
+    "name": "اليوم السعودي للغذاء العضوي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-14",
+    "name": "اليوم العالمي للسكري",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-20",
+    "name": "اليوم العالمي للطفل",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-03",
+    "name": "اليوم العالمي للأشخاص ذوي الإعاقة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-05",
+    "name": "يوم التطوع السعودي والعالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-09",
+    "name": "اليوم العالمي لمكافحة الفساد",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-10",
+    "name": "اليوم العالمي لحقوق الإنسان",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-18",
+    "name": "اليوم العالمي للغة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-01-15",
+    "name": "يوم الطفل الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-01",
+    "name": "يوم المرأة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-11",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2029-02-24",
+    "name": "يوم السياحة العربي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-05",
+    "name": "اليوم الوطني للمشي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-08",
+    "name": "اليوم العالمي للمرأة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-13",
+    "name": "يوم التمريض الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-21",
+    "name": "يوم الأم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-23",
+    "name": "اليوم السعودي للمسؤولية الاجتماعية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-27",
+    "name": "يوم مبادرة السعودية الخضراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-07",
+    "name": "اليوم العالمي للصحة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-18",
+    "name": "يوم التراث العالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-22",
+    "name": "يوم الأرض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-22",
+    "name": "يوم التروية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "8 зуль-хиджа по хиджре — начало хаджа (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2029-04-23",
+    "name": "اليوم العالمي للكتاب وحقوق المؤلف",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-27",
+    "name": "ثالث أيام التشريق",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "13 зуль-хиджа по хиджре — последний день ташрика (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2029-05-12",
+    "name": "اليوم العالمي للتمريض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-22",
+    "name": "يوم تاسوعاء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "9 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2029-05-23",
+    "name": "يوم عاشوراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2029-06-05",
+    "name": "اليوم العالمي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-14",
+    "name": "اليوم العالمي للتبرع بالدم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-12",
+    "name": "اليوم العالمي للشباب",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-01",
+    "name": "اليوم العالمي للقهوة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-01",
+    "name": "اليوم العالمي للمسنين",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-05",
+    "name": "اليوم العالمي للمعلم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-10",
+    "name": "اليوم العالمي للصحة النفسية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-14",
+    "name": "اليوم العربي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-11",
+    "name": "اليوم السعودي للغذاء العضوي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-14",
+    "name": "اليوم العالمي للسكري",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-20",
+    "name": "اليوم العالمي للطفل",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-03",
+    "name": "اليوم العالمي للأشخاص ذوي الإعاقة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-05",
+    "name": "يوم التطوع السعودي والعالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-09",
+    "name": "اليوم العالمي لمكافحة الفساد",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-10",
+    "name": "اليوم العالمي لحقوق الإنسان",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-18",
+    "name": "اليوم العالمي للغة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-15",
+    "name": "يوم الطفل الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-31",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2030-02-01",
+    "name": "يوم المرأة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-21",
+    "name": "يوم التأسيس (يوم تعويضي)",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-24",
+    "name": "يوم السياحة العربي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-05",
+    "name": "اليوم الوطني للمشي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-08",
+    "name": "اليوم العالمي للمرأة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-13",
+    "name": "يوم التمريض الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-21",
+    "name": "يوم الأم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-23",
+    "name": "اليوم السعودي للمسؤولية الاجتماعية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-27",
+    "name": "يوم مبادرة السعودية الخضراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-07",
+    "name": "اليوم العالمي للصحة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-11",
+    "name": "يوم التروية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "8 зуль-хиджа по хиджре — начало хаджа (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2030-04-16",
+    "name": "ثالث أيام التشريق",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "13 зуль-хиджа по хиджре — последний день ташрика (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2030-04-18",
+    "name": "يوم التراث العالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-22",
+    "name": "يوم الأرض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-23",
+    "name": "اليوم العالمي للكتاب وحقوق المؤلف",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-11",
+    "name": "يوم تاسوعاء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "9 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2030-05-12",
+    "name": "اليوم العالمي للتمريض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-12",
+    "name": "يوم عاشوراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2030-06-05",
+    "name": "اليوم العالمي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-14",
+    "name": "اليوم العالمي للتبرع بالدم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-12",
+    "name": "اليوم العالمي للشباب",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-01",
+    "name": "اليوم العالمي للقهوة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-01",
+    "name": "اليوم العالمي للمسنين",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-05",
+    "name": "اليوم العالمي للمعلم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-10",
+    "name": "اليوم العالمي للصحة النفسية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-14",
+    "name": "اليوم العربي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-11",
+    "name": "اليوم السعودي للغذاء العضوي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-14",
+    "name": "اليوم العالمي للسكري",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-20",
+    "name": "اليوم العالمي للطفل",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-03",
+    "name": "اليوم العالمي للأشخاص ذوي الإعاقة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-05",
+    "name": "يوم التطوع السعودي والعالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-09",
+    "name": "اليوم العالمي لمكافحة الفساد",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-10",
+    "name": "اليوم العالمي لحقوق الإنسان",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-18",
+    "name": "اليوم العالمي للغة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-15",
+    "name": "يوم الطفل الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-21",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2031-02-01",
+    "name": "يوم المرأة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-23",
+    "name": "يوم التأسيس (يوم تعويضي)",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-24",
+    "name": "يوم السياحة العربي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-05",
+    "name": "اليوم الوطني للمشي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-08",
+    "name": "اليوم العالمي للمرأة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-13",
+    "name": "يوم التمريض الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-21",
+    "name": "يوم الأم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-23",
+    "name": "اليوم السعودي للمسؤولية الاجتماعية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-27",
+    "name": "يوم مبادرة السعودية الخضراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-31",
+    "name": "يوم التروية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "8 зуль-хиджа по хиджре — начало хаджа (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2031-04-05",
+    "name": "ثالث أيام التشريق",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "13 зуль-хиджа по хиджре — последний день ташрика (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2031-04-07",
+    "name": "اليوم العالمي للصحة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-18",
+    "name": "يوم التراث العالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-22",
+    "name": "يوم الأرض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-23",
+    "name": "اليوم العالمي للكتاب وحقوق المؤلف",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-01",
+    "name": "يوم تاسوعاء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "9 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2031-05-02",
+    "name": "يوم عاشوراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2031-05-12",
+    "name": "اليوم العالمي للتمريض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-05",
+    "name": "اليوم العالمي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-14",
+    "name": "اليوم العالمي للتبرع بالدم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-12",
+    "name": "اليوم العالمي للشباب",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-01",
+    "name": "اليوم العالمي للقهوة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-01",
+    "name": "اليوم العالمي للمسنين",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-05",
+    "name": "اليوم العالمي للمعلم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-10",
+    "name": "اليوم العالمي للصحة النفسية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-14",
+    "name": "اليوم العربي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-11",
+    "name": "اليوم السعودي للغذاء العضوي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-14",
+    "name": "اليوم العالمي للسكري",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-20",
+    "name": "اليوم العالمي للطفل",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-03",
+    "name": "اليوم العالمي للأشخاص ذوي الإعاقة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-05",
+    "name": "يوم التطوع السعودي والعالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-09",
+    "name": "اليوم العالمي لمكافحة الفساد",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-10",
+    "name": "اليوم العالمي لحقوق الإنسان",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-18",
+    "name": "اليوم العالمي للغة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-10",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2032-01-15",
+    "name": "يوم الطفل الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-01",
+    "name": "يوم المرأة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-24",
+    "name": "يوم السياحة العربي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-05",
+    "name": "اليوم الوطني للمشي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-08",
+    "name": "اليوم العالمي للمرأة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-13",
+    "name": "يوم التمريض الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-20",
+    "name": "يوم التروية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "8 зуль-хиджа по хиджре — начало хаджа (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2032-03-21",
+    "name": "يوم الأم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-23",
+    "name": "اليوم السعودي للمسؤولية الاجتماعية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-25",
+    "name": "ثالث أيام التشريق",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "13 зуль-хиджа по хиджре — последний день ташрика (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2032-03-27",
+    "name": "يوم مبادرة السعودية الخضراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-07",
+    "name": "اليوم العالمي للصحة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-18",
+    "name": "يوم التراث العالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-19",
+    "name": "يوم تاسوعاء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "9 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2032-04-20",
+    "name": "يوم عاشوراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2032-04-22",
+    "name": "يوم الأرض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-23",
+    "name": "اليوم العالمي للكتاب وحقوق المؤلف",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-12",
+    "name": "اليوم العالمي للتمريض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-05",
+    "name": "اليوم العالمي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-14",
+    "name": "اليوم العالمي للتبرع بالدم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-12",
+    "name": "اليوم العالمي للشباب",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-01",
+    "name": "اليوم العالمي للقهوة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-01",
+    "name": "اليوم العالمي للمسنين",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-05",
+    "name": "اليوم العالمي للمعلم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-10",
+    "name": "اليوم العالمي للصحة النفسية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-14",
+    "name": "اليوم العربي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-11",
+    "name": "اليوم السعودي للغذاء العضوي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-14",
+    "name": "اليوم العالمي للسكري",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-20",
+    "name": "اليوم العالمي للطفل",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-03",
+    "name": "اليوم العالمي للأشخاص ذوي الإعاقة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-05",
+    "name": "يوم التطوع السعودي والعالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-09",
+    "name": "اليوم العالمي لمكافحة الفساد",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-10",
+    "name": "اليوم العالمي لحقوق الإنسان",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-18",
+    "name": "اليوم العالمي للغة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-30",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2033-01-15",
+    "name": "يوم الطفل الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-01",
+    "name": "يوم المرأة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-24",
+    "name": "يوم السياحة العربي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-05",
+    "name": "اليوم الوطني للمشي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-08",
+    "name": "اليوم العالمي للمرأة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-09",
+    "name": "يوم التروية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "8 зуль-хиджа по хиджре — начало хаджа (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2033-03-13",
+    "name": "يوم التمريض الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-14",
+    "name": "ثالث أيام التشريق",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "13 зуль-хиджа по хиджре — последний день ташрика (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2033-03-21",
+    "name": "يوم الأم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-23",
+    "name": "اليوم السعودي للمسؤولية الاجتماعية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-27",
+    "name": "يوم مبادرة السعودية الخضراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-07",
+    "name": "اليوم العالمي للصحة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-09",
+    "name": "يوم تاسوعاء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "9 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2033-04-10",
+    "name": "يوم عاشوراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2033-04-18",
+    "name": "يوم التراث العالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-22",
+    "name": "يوم الأرض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-23",
+    "name": "اليوم العالمي للكتاب وحقوق المؤلف",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-12",
+    "name": "اليوم العالمي للتمريض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-05",
+    "name": "اليوم العالمي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-14",
+    "name": "اليوم العالمي للتبرع بالدم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-12",
+    "name": "اليوم العالمي للشباب",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-22",
+    "name": "اليوم الوطني السعودي (يوم تعويضي)",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-01",
+    "name": "اليوم العالمي للقهوة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-01",
+    "name": "اليوم العالمي للمسنين",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-05",
+    "name": "اليوم العالمي للمعلم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-10",
+    "name": "اليوم العالمي للصحة النفسية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-14",
+    "name": "اليوم العربي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-11",
+    "name": "اليوم السعودي للغذاء العضوي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-14",
+    "name": "اليوم العالمي للسكري",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-20",
+    "name": "اليوم العالمي للطفل",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-03",
+    "name": "اليوم العالمي للأشخاص ذوي الإعاقة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-05",
+    "name": "يوم التطوع السعودي والعالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-09",
+    "name": "اليوم العالمي لمكافحة الفساد",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-10",
+    "name": "اليوم العالمي لحقوق الإنسان",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-18",
+    "name": "اليوم العالمي للغة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-19",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2034-01-15",
+    "name": "يوم الطفل الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-01",
+    "name": "يوم المرأة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-24",
+    "name": "يوم السياحة العربي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-27",
+    "name": "يوم التروية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "8 зуль-хиджа по хиджре — начало хаджа (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2034-03-04",
+    "name": "ثالث أيام التشريق",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "13 зуль-хиджа по хиджре — последний день ташрика (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2034-03-05",
+    "name": "اليوم الوطني للمشي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-08",
+    "name": "اليوم العالمي للمرأة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-13",
+    "name": "يوم التمريض الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-21",
+    "name": "يوم الأم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-23",
+    "name": "اليوم السعودي للمسؤولية الاجتماعية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-27",
+    "name": "يوم مبادرة السعودية الخضراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-29",
+    "name": "يوم تاسوعاء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "9 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2034-03-30",
+    "name": "يوم عاشوراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2034-04-07",
+    "name": "اليوم العالمي للصحة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-18",
+    "name": "يوم التراث العالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-22",
+    "name": "يوم الأرض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-23",
+    "name": "اليوم العالمي للكتاب وحقوق المؤلف",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-12",
+    "name": "اليوم العالمي للتمريض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-05",
+    "name": "اليوم العالمي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-14",
+    "name": "اليوم العالمي للتبرع بالدم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-12",
+    "name": "اليوم العالمي للشباب",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-24",
+    "name": "اليوم الوطني السعودي (يوم تعويضي)",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-01",
+    "name": "اليوم العالمي للقهوة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-01",
+    "name": "اليوم العالمي للمسنين",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-05",
+    "name": "اليوم العالمي للمعلم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-10",
+    "name": "اليوم العالمي للصحة النفسية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-14",
+    "name": "اليوم العربي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-11",
+    "name": "اليوم السعودي للغذاء العضوي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-14",
+    "name": "اليوم العالمي للسكري",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-20",
+    "name": "اليوم العالمي للطفل",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-03",
+    "name": "اليوم العالمي للأشخاص ذوي الإعاقة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-05",
+    "name": "يوم التطوع السعودي والعالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-08",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2034-12-09",
+    "name": "اليوم العالمي لمكافحة الفساد",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-10",
+    "name": "اليوم العالمي لحقوق الإنسان",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-18",
+    "name": "اليوم العالمي للغة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-01-15",
+    "name": "يوم الطفل الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-01",
+    "name": "يوم المرأة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-16",
+    "name": "يوم التروية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "8 зуль-хиджа по хиджре — начало хаджа (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2035-02-21",
+    "name": "ثالث أيام التشريق",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "13 зуль-хиджа по хиджре — последний день ташрика (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2035-02-24",
+    "name": "يوم السياحة العربي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-05",
+    "name": "اليوم الوطني للمشي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-08",
+    "name": "اليوم العالمي للمرأة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-13",
+    "name": "يوم التمريض الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-19",
+    "name": "يوم تاسوعاء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "9 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2035-03-20",
+    "name": "يوم عاشوراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2035-03-21",
+    "name": "يوم الأم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-23",
+    "name": "اليوم السعودي للمسؤولية الاجتماعية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-27",
+    "name": "يوم مبادرة السعودية الخضراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-07",
+    "name": "اليوم العالمي للصحة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-18",
+    "name": "يوم التراث العالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-22",
+    "name": "يوم الأرض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-23",
+    "name": "اليوم العالمي للكتاب وحقوق المؤلف",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-12",
+    "name": "اليوم العالمي للتمريض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-05",
+    "name": "اليوم العالمي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-14",
+    "name": "اليوم العالمي للتبرع بالدم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-12",
+    "name": "اليوم العالمي للشباب",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-01",
+    "name": "اليوم العالمي للقهوة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-01",
+    "name": "اليوم العالمي للمسنين",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-05",
+    "name": "اليوم العالمي للمعلم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-10",
+    "name": "اليوم العالمي للصحة النفسية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-14",
+    "name": "اليوم العربي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-11",
+    "name": "اليوم السعودي للغذاء العضوي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-14",
+    "name": "اليوم العالمي للسكري",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-20",
+    "name": "اليوم العالمي للطفل",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-27",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2035-12-03",
+    "name": "اليوم العالمي للأشخاص ذوي الإعاقة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-05",
+    "name": "يوم التطوع السعودي والعالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-09",
+    "name": "اليوم العالمي لمكافحة الفساد",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-10",
+    "name": "اليوم العالمي لحقوق الإنسان",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-18",
+    "name": "اليوم العالمي للغة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-01-15",
+    "name": "يوم الطفل الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-01",
+    "name": "يوم المرأة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-05",
+    "name": "يوم التروية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "8 зуль-хиджа по хиджре — начало хаджа (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2036-02-10",
+    "name": "ثالث أيام التشريق",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "13 зуль-хиджа по хиджре — последний день ташрика (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2036-02-21",
+    "name": "يوم التأسيس (يوم تعويضي)",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-24",
+    "name": "يوم السياحة العربي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-05",
+    "name": "اليوم الوطني للمشي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-07",
+    "name": "يوم تاسوعاء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "9 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2036-03-08",
+    "name": "اليوم العالمي للمرأة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-08",
+    "name": "يوم عاشوراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "10 мухаррама по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2036-03-13",
+    "name": "يوم التمريض الخليجي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-21",
+    "name": "يوم الأم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-23",
+    "name": "اليوم السعودي للمسؤولية الاجتماعية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-27",
+    "name": "يوم مبادرة السعودية الخضراء",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-07",
+    "name": "اليوم العالمي للصحة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-18",
+    "name": "يوم التراث العالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-22",
+    "name": "يوم الأرض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-23",
+    "name": "اليوم العالمي للكتاب وحقوق المؤلف",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-12",
+    "name": "اليوم العالمي للتمريض",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-05",
+    "name": "اليوم العالمي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-14",
+    "name": "اليوم العالمي للتبرع بالدم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-12",
+    "name": "اليوم العالمي للشباب",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-01",
+    "name": "اليوم العالمي للقهوة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-01",
+    "name": "اليوم العالمي للمسنين",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-05",
+    "name": "اليوم العالمي للمعلم",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-10",
+    "name": "اليوم العالمي للصحة النفسية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-14",
+    "name": "اليوم العربي للبيئة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-11",
+    "name": "اليوم السعودي للغذاء العضوي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-14",
+    "name": "اليوم العالمي للسكري",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-15",
+    "name": "ليلة القدر",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "27 рамадана по хиджре (Умм аль-Кура, ориентировочно)"
+    }
+  },
+  {
+    "date": "2036-11-20",
+    "name": "اليوم العالمي للطفل",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-03",
+    "name": "اليوم العالمي للأشخاص ذوي الإعاقة",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-05",
+    "name": "يوم التطوع السعودي والعالمي",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-09",
+    "name": "اليوم العالمي لمكافحة الفساد",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-10",
+    "name": "اليوم العالمي لحقوق الإنسان",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-18",
+    "name": "اليوم العالمي للغة العربية",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  }
+]
