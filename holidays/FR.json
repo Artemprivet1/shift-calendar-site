@@ -8,6 +8,14 @@
     "isReligious": false
   },
   {
+    "date": "2025-01-26",
+    "name": "Journée internationale de la douane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-01-27",
     "name": "Journée internationale dédiée à la mémoire des victimes de l'Holocauste",
     "isPublic": false,
@@ -62,6 +70,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2025-02-16",
+    "name": "Journée nationale d'hommage aux héros de la Gendarmerie nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-28",
+    "name": "Journée internationale des maladies rares",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля)"
+    }
   },
   {
     "date": "2025-03-02",
@@ -270,6 +299,14 @@
     "isReligious": false
   },
   {
+    "date": "2025-04-30",
+    "name": "Commémoration du combat de Camerone",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-05-03",
     "name": "Journée mondiale de la liberté de la presse",
     "isPublic": false,
@@ -371,6 +408,14 @@
     "isReligious": false
   },
   {
+    "date": "2025-05-29",
+    "name": "Journée internationale des Casques bleus",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-05-30",
     "name": "Fête des voisins",
     "isPublic": false,
@@ -403,6 +448,30 @@
     "isReligious": false
   },
   {
+    "date": "2025-06-06",
+    "name": "Anniversaire du Débarquement de Normandie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-06",
+    "name": "Journées nationales de l'agriculture",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница июня"
+    }
+  },
+  {
     "date": "2025-06-08",
     "name": "Journée mondiale de l'océan",
     "isPublic": false,
@@ -413,6 +482,14 @@
   {
     "date": "2025-06-08",
     "name": "Journée nationale d'hommage aux morts pour la France en Indochine",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-10",
+    "name": "Commémoration du massacre d'Oradour-sur-Glane",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -475,6 +552,14 @@
     "isReligious": false
   },
   {
+    "date": "2025-07-09",
+    "name": "Journée de la police nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-07-20",
     "name": "Journée nationale à la mémoire des victimes des crimes racistes et antisémites et des Justes de France",
     "isPublic": false,
@@ -490,6 +575,14 @@
   {
     "date": "2025-08-12",
     "name": "Journée internationale de la jeunesse",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-25",
+    "name": "Libération de Paris",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -522,6 +615,14 @@
   {
     "date": "2025-09-14",
     "name": "Fête du sport",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-16",
+    "name": "Journée du transport public",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -664,6 +765,22 @@
     "isReligious": false
   },
   {
+    "date": "2025-10-11",
+    "name": "Journée nationale du commerce de proximité",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота октября"
+    }
+  },
+  {
     "date": "2025-10-13",
     "name": "Journée nationale de la résilience",
     "isPublic": false,
@@ -698,6 +815,14 @@
   {
     "date": "2025-10-17",
     "name": "Journée mondiale du refus de la misère",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-24",
+    "name": "Journée des Nations unies",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -752,6 +877,14 @@
     }
   },
   {
+    "date": "2025-11-19",
+    "name": "Journée nationale des assistantes maternelles",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-11-20",
     "name": "Beaujolais nouveau",
     "isPublic": false,
@@ -770,6 +903,14 @@
   {
     "date": "2025-11-20",
     "name": "Journée internationale des droits de l'enfant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-23",
+    "name": "Libération de Strasbourg",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -864,6 +1005,14 @@
     "isReligious": false
   },
   {
+    "date": "2026-01-26",
+    "name": "Journée internationale de la douane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-01-27",
     "name": "Journée internationale dédiée à la mémoire des victimes de l'Holocauste",
     "isPublic": false,
@@ -920,6 +1069,14 @@
     "isReligious": false
   },
   {
+    "date": "2026-02-16",
+    "name": "Journée nationale d'hommage aux héros de la Gendarmerie nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-02-17",
     "name": "Mardi gras",
     "isPublic": false,
@@ -947,6 +1104,19 @@
       "isOrthodox": false,
       "offsetDays": -46,
       "description": "46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2026-02-28",
+    "name": "Journée internationale des maladies rares",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля)"
     }
   },
   {
@@ -1126,6 +1296,14 @@
     "isReligious": false
   },
   {
+    "date": "2026-04-30",
+    "name": "Commémoration du combat de Camerone",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-05-03",
     "name": "Journée mondiale de la liberté de la presse",
     "isPublic": false,
@@ -1243,6 +1421,14 @@
     }
   },
   {
+    "date": "2026-05-29",
+    "name": "Journée internationale des Casques bleus",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-05-31",
     "name": "Journée mondiale sans tabac",
     "isPublic": false,
@@ -1259,6 +1445,30 @@
     "isReligious": false
   },
   {
+    "date": "2026-06-05",
+    "name": "Journées nationales de l'agriculture",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница июня"
+    }
+  },
+  {
+    "date": "2026-06-06",
+    "name": "Anniversaire du Débarquement de Normandie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-06-08",
     "name": "Journée mondiale de l'océan",
     "isPublic": false,
@@ -1269,6 +1479,14 @@
   {
     "date": "2026-06-08",
     "name": "Journée nationale d'hommage aux morts pour la France en Indochine",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-10",
+    "name": "Commémoration du massacre d'Oradour-sur-Glane",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1331,6 +1549,14 @@
     "isReligious": false
   },
   {
+    "date": "2026-07-09",
+    "name": "Journée de la police nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-07-19",
     "name": "Journée nationale à la mémoire des victimes des crimes racistes et antisémites et des Justes de France",
     "isPublic": false,
@@ -1346,6 +1572,14 @@
   {
     "date": "2026-08-12",
     "name": "Journée internationale de la jeunesse",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-25",
+    "name": "Libération de Paris",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1378,6 +1612,14 @@
   {
     "date": "2026-09-14",
     "name": "Fête du sport",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-16",
+    "name": "Journée du transport public",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1520,6 +1762,22 @@
     "isReligious": false
   },
   {
+    "date": "2026-10-10",
+    "name": "Journée nationale du commerce de proximité",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота октября"
+    }
+  },
+  {
     "date": "2026-10-13",
     "name": "Journée nationale de la résilience",
     "isPublic": false,
@@ -1554,6 +1812,14 @@
   {
     "date": "2026-10-17",
     "name": "Journée mondiale du refus de la misère",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-24",
+    "name": "Journée des Nations unies",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1624,8 +1890,24 @@
     }
   },
   {
+    "date": "2026-11-19",
+    "name": "Journée nationale des assistantes maternelles",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-11-20",
     "name": "Journée internationale des droits de l'enfant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-23",
+    "name": "Libération de Strasbourg",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1720,6 +2002,14 @@
     "isReligious": false
   },
   {
+    "date": "2027-01-26",
+    "name": "Journée internationale de la douane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-01-27",
     "name": "Journée internationale dédiée à la mémoire des victimes de l'Holocauste",
     "isPublic": false,
@@ -1804,6 +2094,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2027-02-16",
+    "name": "Journée nationale d'hommage aux héros de la Gendarmerie nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-28",
+    "name": "Journée internationale des maladies rares",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля)"
+    }
   },
   {
     "date": "2027-03-07",
@@ -1982,6 +2293,14 @@
     "isReligious": false
   },
   {
+    "date": "2027-04-30",
+    "name": "Commémoration du combat de Camerone",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-05-03",
     "name": "Journée mondiale de la liberté de la presse",
     "isPublic": false,
@@ -2099,6 +2418,14 @@
     }
   },
   {
+    "date": "2027-05-29",
+    "name": "Journée internationale des Casques bleus",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-05-31",
     "name": "Journée mondiale sans tabac",
     "isPublic": false,
@@ -2107,8 +2434,32 @@
     "isReligious": false
   },
   {
+    "date": "2027-06-04",
+    "name": "Journées nationales de l'agriculture",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница июня"
+    }
+  },
+  {
     "date": "2027-06-05",
     "name": "Journée mondiale de l'environnement",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-06",
+    "name": "Anniversaire du Débarquement de Normandie",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2125,6 +2476,14 @@
   {
     "date": "2027-06-08",
     "name": "Journée nationale d'hommage aux morts pour la France en Indochine",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-10",
+    "name": "Commémoration du massacre d'Oradour-sur-Glane",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2187,6 +2546,14 @@
     "isReligious": false
   },
   {
+    "date": "2027-07-09",
+    "name": "Journée de la police nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-07-18",
     "name": "Journée nationale à la mémoire des victimes des crimes racistes et antisémites et des Justes de France",
     "isPublic": false,
@@ -2202,6 +2569,14 @@
   {
     "date": "2027-08-12",
     "name": "Journée internationale de la jeunesse",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-25",
+    "name": "Libération de Paris",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2254,6 +2629,14 @@
       "occurrence": 3,
       "description": "Третья среда сентября"
     }
+  },
+  {
+    "date": "2027-09-16",
+    "name": "Journée du transport public",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2027-09-18",
@@ -2368,6 +2751,22 @@
     "isReligious": false
   },
   {
+    "date": "2027-10-09",
+    "name": "Journée nationale du commerce de proximité",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота октября"
+    }
+  },
+  {
     "date": "2027-10-10",
     "name": "Journée mondiale de la santé mentale",
     "isPublic": false,
@@ -2410,6 +2809,14 @@
   {
     "date": "2027-10-17",
     "name": "Journée mondiale du refus de la misère",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-24",
+    "name": "Journée des Nations unies",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2464,6 +2871,14 @@
     }
   },
   {
+    "date": "2027-11-19",
+    "name": "Journée nationale des assistantes maternelles",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-11-20",
     "name": "Journée internationale des droits de l'enfant",
     "isPublic": false,
@@ -2486,6 +2901,14 @@
       "occurrence": 3,
       "description": "Третье воскресенье ноября"
     }
+  },
+  {
+    "date": "2027-11-23",
+    "name": "Libération de Strasbourg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2027-11-25",
@@ -2576,6 +2999,14 @@
     "isReligious": false
   },
   {
+    "date": "2028-01-26",
+    "name": "Journée internationale de la douane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-01-27",
     "name": "Journée internationale dédiée à la mémoire des victimes de l'Holocauste",
     "isPublic": false,
@@ -2630,6 +3061,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2028-02-16",
+    "name": "Journée nationale d'hommage aux héros de la Gendarmerie nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-29",
+    "name": "Journée internationale des maladies rares",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля)"
+    }
   },
   {
     "date": "2028-02-29",
@@ -2823,6 +3275,14 @@
   },
   {
     "date": "2028-04-30",
+    "name": "Commémoration du combat de Camerone",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-30",
     "name": "Journée nationale du souvenir des victimes et des héros de la Déportation",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -2955,6 +3415,14 @@
     "isReligious": false
   },
   {
+    "date": "2028-05-29",
+    "name": "Journée internationale des Casques bleus",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-05-31",
     "name": "Journée mondiale sans tabac",
     "isPublic": false,
@@ -2963,8 +3431,32 @@
     "isReligious": false
   },
   {
+    "date": "2028-06-02",
+    "name": "Journées nationales de l'agriculture",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница июня"
+    }
+  },
+  {
     "date": "2028-06-05",
     "name": "Journée mondiale de l'environnement",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-06",
+    "name": "Anniversaire du Débarquement de Normandie",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2981,6 +3473,14 @@
   {
     "date": "2028-06-08",
     "name": "Journée nationale d'hommage aux morts pour la France en Indochine",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-10",
+    "name": "Commémoration du massacre d'Oradour-sur-Glane",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3043,6 +3543,14 @@
     "isReligious": false
   },
   {
+    "date": "2028-07-09",
+    "name": "Journée de la police nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-07-16",
     "name": "Journée nationale à la mémoire des victimes des crimes racistes et antisémites et des Justes de France",
     "isPublic": false,
@@ -3058,6 +3566,14 @@
   {
     "date": "2028-08-12",
     "name": "Journée internationale de la jeunesse",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-25",
+    "name": "Libération de Paris",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3090,6 +3606,14 @@
   {
     "date": "2028-09-14",
     "name": "Fête du sport",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-16",
+    "name": "Journée du transport public",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3256,6 +3780,22 @@
     "isReligious": false
   },
   {
+    "date": "2028-10-14",
+    "name": "Journée nationale du commerce de proximité",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота октября"
+    }
+  },
+  {
     "date": "2028-10-16",
     "name": "Journée mondiale de l'alimentation",
     "isPublic": false,
@@ -3266,6 +3806,14 @@
   {
     "date": "2028-10-17",
     "name": "Journée mondiale du refus de la misère",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-24",
+    "name": "Journée des Nations unies",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3336,8 +3884,24 @@
     }
   },
   {
+    "date": "2028-11-19",
+    "name": "Journée nationale des assistantes maternelles",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-11-20",
     "name": "Journée internationale des droits de l'enfant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-23",
+    "name": "Libération de Strasbourg",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3432,6 +3996,14 @@
     "isReligious": false
   },
   {
+    "date": "2029-01-26",
+    "name": "Journée internationale de la douane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-01-27",
     "name": "Journée internationale dédiée à la mémoire des victimes de l'Holocauste",
     "isPublic": false,
@@ -3516,6 +4088,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2029-02-16",
+    "name": "Journée nationale d'hommage aux héros de la Gendarmerie nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-28",
+    "name": "Journée internationale des maladies rares",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля)"
+    }
   },
   {
     "date": "2029-03-04",
@@ -3694,6 +4287,14 @@
     }
   },
   {
+    "date": "2029-04-30",
+    "name": "Commémoration du combat de Camerone",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-05-03",
     "name": "Journée mondiale de la liberté de la presse",
     "isPublic": false,
@@ -3811,6 +4412,14 @@
     "isReligious": false
   },
   {
+    "date": "2029-05-29",
+    "name": "Journée internationale des Casques bleus",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-05-31",
     "name": "Journée mondiale sans tabac",
     "isPublic": false,
@@ -3819,8 +4428,32 @@
     "isReligious": false
   },
   {
+    "date": "2029-06-01",
+    "name": "Journées nationales de l'agriculture",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница июня"
+    }
+  },
+  {
     "date": "2029-06-05",
     "name": "Journée mondiale de l'environnement",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-06",
+    "name": "Anniversaire du Débarquement de Normandie",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3857,6 +4490,14 @@
       "occurrence": 2,
       "description": "Вторая суббота июня"
     }
+  },
+  {
+    "date": "2029-06-10",
+    "name": "Commémoration du massacre d'Oradour-sur-Glane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2029-06-14",
@@ -3899,6 +4540,14 @@
     "isReligious": false
   },
   {
+    "date": "2029-07-09",
+    "name": "Journée de la police nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-07-22",
     "name": "Journée nationale à la mémoire des victimes des crimes racistes et antisémites et des Justes de France",
     "isPublic": false,
@@ -3914,6 +4563,14 @@
   {
     "date": "2029-08-12",
     "name": "Journée internationale de la jeunesse",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-25",
+    "name": "Libération de Paris",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3966,6 +4623,14 @@
       "occurrence": 3,
       "description": "Третья суббота сентября"
     }
+  },
+  {
+    "date": "2029-09-16",
+    "name": "Journée du transport public",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2029-09-19",
@@ -4104,6 +4769,22 @@
     "isReligious": false
   },
   {
+    "date": "2029-10-13",
+    "name": "Journée nationale du commerce de proximité",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота октября"
+    }
+  },
+  {
     "date": "2029-10-14",
     "name": "Journée nationale de la qualité de l'air",
     "isPublic": false,
@@ -4122,6 +4803,14 @@
   {
     "date": "2029-10-17",
     "name": "Journée mondiale du refus de la misère",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-24",
+    "name": "Journée des Nations unies",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4192,8 +4881,24 @@
     }
   },
   {
+    "date": "2029-11-19",
+    "name": "Journée nationale des assistantes maternelles",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-11-20",
     "name": "Journée internationale des droits de l'enfant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-23",
+    "name": "Libération de Strasbourg",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4288,6 +4993,14 @@
     "isReligious": false
   },
   {
+    "date": "2030-01-26",
+    "name": "Journée internationale de la douane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-01-27",
     "name": "Journée internationale dédiée à la mémoire des victimes de l'Holocauste",
     "isPublic": false,
@@ -4342,6 +5055,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2030-02-16",
+    "name": "Journée nationale d'hommage aux héros de la Gendarmerie nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-28",
+    "name": "Journée internationale des maladies rares",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля)"
+    }
   },
   {
     "date": "2030-03-03",
@@ -4550,6 +5284,14 @@
     }
   },
   {
+    "date": "2030-04-30",
+    "name": "Commémoration du combat de Camerone",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-05-03",
     "name": "Journée mondiale de la liberté de la presse",
     "isPublic": false,
@@ -4651,6 +5393,14 @@
     "isReligious": false
   },
   {
+    "date": "2030-05-29",
+    "name": "Journée internationale des Casques bleus",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-05-31",
     "name": "Fête des voisins",
     "isPublic": false,
@@ -4683,6 +5433,30 @@
     "isReligious": false
   },
   {
+    "date": "2030-06-06",
+    "name": "Anniversaire du Débarquement de Normandie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-07",
+    "name": "Journées nationales de l'agriculture",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница июня"
+    }
+  },
+  {
     "date": "2030-06-08",
     "name": "Journée mondiale de l'océan",
     "isPublic": false,
@@ -4713,6 +5487,14 @@
       "occurrence": 2,
       "description": "Вторая суббота июня"
     }
+  },
+  {
+    "date": "2030-06-10",
+    "name": "Commémoration du massacre d'Oradour-sur-Glane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2030-06-14",
@@ -4755,6 +5537,14 @@
     "isReligious": false
   },
   {
+    "date": "2030-07-09",
+    "name": "Journée de la police nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-07-21",
     "name": "Journée nationale à la mémoire des victimes des crimes racistes et antisémites et des Justes de France",
     "isPublic": false,
@@ -4770,6 +5560,14 @@
   {
     "date": "2030-08-12",
     "name": "Journée internationale de la jeunesse",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-25",
+    "name": "Libération de Paris",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4806,6 +5604,14 @@
       "occurrence": 2,
       "description": "Вторая суббота сентября"
     }
+  },
+  {
+    "date": "2030-09-16",
+    "name": "Journée du transport public",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2030-09-18",
@@ -4944,6 +5750,22 @@
     "isReligious": false
   },
   {
+    "date": "2030-10-12",
+    "name": "Journée nationale du commerce de proximité",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота октября"
+    }
+  },
+  {
     "date": "2030-10-13",
     "name": "Journée nationale de la résilience",
     "isPublic": false,
@@ -4978,6 +5800,14 @@
   {
     "date": "2030-10-17",
     "name": "Journée mondiale du refus de la misère",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-24",
+    "name": "Journée des Nations unies",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5032,6 +5862,14 @@
     }
   },
   {
+    "date": "2030-11-19",
+    "name": "Journée nationale des assistantes maternelles",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-11-20",
     "name": "Journée internationale des droits de l'enfant",
     "isPublic": false,
@@ -5054,6 +5892,14 @@
       "occurrence": 3,
       "description": "Третий четверг ноября"
     }
+  },
+  {
+    "date": "2030-11-23",
+    "name": "Libération de Strasbourg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2030-11-25",
@@ -5144,6 +5990,14 @@
     "isReligious": false
   },
   {
+    "date": "2031-01-26",
+    "name": "Journée internationale de la douane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-01-27",
     "name": "Journée internationale dédiée à la mémoire des victimes de l'Holocauste",
     "isPublic": false,
@@ -5200,6 +6054,14 @@
     "isReligious": false
   },
   {
+    "date": "2031-02-16",
+    "name": "Journée nationale d'hommage aux héros de la Gendarmerie nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-02-25",
     "name": "Mardi gras",
     "isPublic": false,
@@ -5227,6 +6089,19 @@
       "isOrthodox": false,
       "offsetDays": -46,
       "description": "46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2031-02-28",
+    "name": "Journée internationale des maladies rares",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля)"
     }
   },
   {
@@ -5406,6 +6281,14 @@
     "isReligious": false
   },
   {
+    "date": "2031-04-30",
+    "name": "Commémoration du combat de Camerone",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-05-03",
     "name": "Journée mondiale de la liberté de la presse",
     "isPublic": false,
@@ -5507,6 +6390,14 @@
     "isReligious": false
   },
   {
+    "date": "2031-05-29",
+    "name": "Journée internationale des Casques bleus",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-05-30",
     "name": "Fête des voisins",
     "isPublic": false,
@@ -5539,6 +6430,30 @@
     "isReligious": false
   },
   {
+    "date": "2031-06-06",
+    "name": "Anniversaire du Débarquement de Normandie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-06",
+    "name": "Journées nationales de l'agriculture",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница июня"
+    }
+  },
+  {
     "date": "2031-06-08",
     "name": "Journée mondiale de l'océan",
     "isPublic": false,
@@ -5549,6 +6464,14 @@
   {
     "date": "2031-06-08",
     "name": "Journée nationale d'hommage aux morts pour la France en Indochine",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-10",
+    "name": "Commémoration du massacre d'Oradour-sur-Glane",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5611,6 +6534,14 @@
     "isReligious": false
   },
   {
+    "date": "2031-07-09",
+    "name": "Journée de la police nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-07-20",
     "name": "Journée nationale à la mémoire des victimes des crimes racistes et antisémites et des Justes de France",
     "isPublic": false,
@@ -5626,6 +6557,14 @@
   {
     "date": "2031-08-12",
     "name": "Journée internationale de la jeunesse",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-25",
+    "name": "Libération de Paris",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5658,6 +6597,14 @@
   {
     "date": "2031-09-14",
     "name": "Fête du sport",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-16",
+    "name": "Journée du transport public",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5800,6 +6747,22 @@
     "isReligious": false
   },
   {
+    "date": "2031-10-11",
+    "name": "Journée nationale du commerce de proximité",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота октября"
+    }
+  },
+  {
     "date": "2031-10-13",
     "name": "Journée nationale de la résilience",
     "isPublic": false,
@@ -5834,6 +6797,14 @@
   {
     "date": "2031-10-17",
     "name": "Journée mondiale du refus de la misère",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-24",
+    "name": "Journée des Nations unies",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5888,6 +6859,14 @@
     }
   },
   {
+    "date": "2031-11-19",
+    "name": "Journée nationale des assistantes maternelles",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-11-20",
     "name": "Beaujolais nouveau",
     "isPublic": false,
@@ -5906,6 +6885,14 @@
   {
     "date": "2031-11-20",
     "name": "Journée internationale des droits de l'enfant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-23",
+    "name": "Libération de Strasbourg",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6000,6 +6987,14 @@
     "isReligious": false
   },
   {
+    "date": "2032-01-26",
+    "name": "Journée internationale de la douane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-01-27",
     "name": "Journée internationale dédiée à la mémoire des victimes de l'Holocauste",
     "isPublic": false,
@@ -6084,6 +7079,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2032-02-16",
+    "name": "Journée nationale d'hommage aux héros de la Gendarmerie nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-29",
+    "name": "Journée internationale des maladies rares",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля)"
+    }
   },
   {
     "date": "2032-03-07",
@@ -6262,6 +7278,14 @@
     "isReligious": false
   },
   {
+    "date": "2032-04-30",
+    "name": "Commémoration du combat de Camerone",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-05-03",
     "name": "Journée mondiale de la liberté de la presse",
     "isPublic": false,
@@ -6379,6 +7403,14 @@
     }
   },
   {
+    "date": "2032-05-29",
+    "name": "Journée internationale des Casques bleus",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-05-31",
     "name": "Journée mondiale sans tabac",
     "isPublic": false,
@@ -6387,8 +7419,32 @@
     "isReligious": false
   },
   {
+    "date": "2032-06-04",
+    "name": "Journées nationales de l'agriculture",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница июня"
+    }
+  },
+  {
     "date": "2032-06-05",
     "name": "Journée mondiale de l'environnement",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-06",
+    "name": "Anniversaire du Débarquement de Normandie",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6405,6 +7461,14 @@
   {
     "date": "2032-06-08",
     "name": "Journée nationale d'hommage aux morts pour la France en Indochine",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-10",
+    "name": "Commémoration du massacre d'Oradour-sur-Glane",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6467,6 +7531,14 @@
     "isReligious": false
   },
   {
+    "date": "2032-07-09",
+    "name": "Journée de la police nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-07-18",
     "name": "Journée nationale à la mémoire des victimes des crimes racistes et antisémites et des Justes de France",
     "isPublic": false,
@@ -6482,6 +7554,14 @@
   {
     "date": "2032-08-12",
     "name": "Journée internationale de la jeunesse",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-25",
+    "name": "Libération de Paris",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6534,6 +7614,14 @@
       "occurrence": 3,
       "description": "Третья среда сентября"
     }
+  },
+  {
+    "date": "2032-09-16",
+    "name": "Journée du transport public",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2032-09-18",
@@ -6648,6 +7736,22 @@
     "isReligious": false
   },
   {
+    "date": "2032-10-09",
+    "name": "Journée nationale du commerce de proximité",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота октября"
+    }
+  },
+  {
     "date": "2032-10-10",
     "name": "Journée mondiale de la santé mentale",
     "isPublic": false,
@@ -6690,6 +7794,14 @@
   {
     "date": "2032-10-17",
     "name": "Journée mondiale du refus de la misère",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-24",
+    "name": "Journée des Nations unies",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6744,6 +7856,14 @@
     }
   },
   {
+    "date": "2032-11-19",
+    "name": "Journée nationale des assistantes maternelles",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-11-20",
     "name": "Journée internationale des droits de l'enfant",
     "isPublic": false,
@@ -6766,6 +7886,14 @@
       "occurrence": 3,
       "description": "Третье воскресенье ноября"
     }
+  },
+  {
+    "date": "2032-11-23",
+    "name": "Libération de Strasbourg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2032-11-25",
@@ -6856,6 +7984,14 @@
     "isReligious": false
   },
   {
+    "date": "2033-01-26",
+    "name": "Journée internationale de la douane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-01-27",
     "name": "Journée internationale dédiée à la mémoire des victimes de l'Holocauste",
     "isPublic": false,
@@ -6910,6 +8046,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2033-02-16",
+    "name": "Journée nationale d'hommage aux héros de la Gendarmerie nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-28",
+    "name": "Journée internationale des maladies rares",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля)"
+    }
   },
   {
     "date": "2033-03-01",
@@ -7118,6 +8275,14 @@
     "isReligious": false
   },
   {
+    "date": "2033-04-30",
+    "name": "Commémoration du combat de Camerone",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-05-03",
     "name": "Journée mondiale de la liberté de la presse",
     "isPublic": false,
@@ -7235,6 +8400,14 @@
     "isReligious": false
   },
   {
+    "date": "2033-05-29",
+    "name": "Journée internationale des Casques bleus",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-05-31",
     "name": "Journée mondiale sans tabac",
     "isPublic": false,
@@ -7243,8 +8416,32 @@
     "isReligious": false
   },
   {
+    "date": "2033-06-03",
+    "name": "Journées nationales de l'agriculture",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница июня"
+    }
+  },
+  {
     "date": "2033-06-05",
     "name": "Journée mondiale de l'environnement",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-06",
+    "name": "Anniversaire du Débarquement de Normandie",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7261,6 +8458,14 @@
   {
     "date": "2033-06-08",
     "name": "Journée nationale d'hommage aux morts pour la France en Indochine",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-10",
+    "name": "Commémoration du massacre d'Oradour-sur-Glane",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7323,6 +8528,14 @@
     "isReligious": false
   },
   {
+    "date": "2033-07-09",
+    "name": "Journée de la police nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-07-17",
     "name": "Journée nationale à la mémoire des victimes des crimes racistes et antisémites et des Justes de France",
     "isPublic": false,
@@ -7338,6 +8551,14 @@
   {
     "date": "2033-08-12",
     "name": "Journée internationale de la jeunesse",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-25",
+    "name": "Libération de Paris",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7370,6 +8591,14 @@
   {
     "date": "2033-09-14",
     "name": "Fête du sport",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-16",
+    "name": "Journée du transport public",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7496,6 +8725,22 @@
     "isReligious": false
   },
   {
+    "date": "2033-10-08",
+    "name": "Journée nationale du commerce de proximité",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота октября"
+    }
+  },
+  {
     "date": "2033-10-09",
     "name": "Journée mondiale de la poste",
     "isPublic": false,
@@ -7552,6 +8797,14 @@
     "isReligious": false
   },
   {
+    "date": "2033-10-24",
+    "name": "Journée des Nations unies",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-10-31",
     "name": "Halloween",
     "isPublic": false,
@@ -7600,6 +8853,14 @@
     }
   },
   {
+    "date": "2033-11-19",
+    "name": "Journée nationale des assistantes maternelles",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-11-20",
     "name": "Journée internationale des droits de l'enfant",
     "isPublic": false,
@@ -7622,6 +8883,14 @@
       "occurrence": 3,
       "description": "Третье воскресенье ноября"
     }
+  },
+  {
+    "date": "2033-11-23",
+    "name": "Libération de Strasbourg",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2033-11-25",
@@ -7712,6 +8981,14 @@
     "isReligious": false
   },
   {
+    "date": "2034-01-26",
+    "name": "Journée internationale de la douane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-01-27",
     "name": "Journée internationale dédiée à la mémoire des victimes de l'Holocauste",
     "isPublic": false,
@@ -7768,6 +9045,14 @@
     "isReligious": false
   },
   {
+    "date": "2034-02-16",
+    "name": "Journée nationale d'hommage aux héros de la Gendarmerie nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-02-21",
     "name": "Mardi gras",
     "isPublic": false,
@@ -7795,6 +9080,19 @@
       "isOrthodox": false,
       "offsetDays": -46,
       "description": "46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2034-02-28",
+    "name": "Journée internationale des maladies rares",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля)"
     }
   },
   {
@@ -7959,6 +9257,14 @@
   },
   {
     "date": "2034-04-30",
+    "name": "Commémoration du combat de Camerone",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-30",
     "name": "Journée nationale du souvenir des victimes et des héros de la Déportation",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -8091,6 +9397,14 @@
     "isReligious": false
   },
   {
+    "date": "2034-05-29",
+    "name": "Journée internationale des Casques bleus",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-05-31",
     "name": "Journée mondiale sans tabac",
     "isPublic": false,
@@ -8099,8 +9413,32 @@
     "isReligious": false
   },
   {
+    "date": "2034-06-02",
+    "name": "Journées nationales de l'agriculture",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница июня"
+    }
+  },
+  {
     "date": "2034-06-05",
     "name": "Journée mondiale de l'environnement",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-06",
+    "name": "Anniversaire du Débarquement de Normandie",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8117,6 +9455,14 @@
   {
     "date": "2034-06-08",
     "name": "Journée nationale d'hommage aux morts pour la France en Indochine",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-10",
+    "name": "Commémoration du massacre d'Oradour-sur-Glane",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8179,6 +9525,14 @@
     "isReligious": false
   },
   {
+    "date": "2034-07-09",
+    "name": "Journée de la police nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-07-16",
     "name": "Journée nationale à la mémoire des victimes des crimes racistes et antisémites et des Justes de France",
     "isPublic": false,
@@ -8194,6 +9548,14 @@
   {
     "date": "2034-08-12",
     "name": "Journée internationale de la jeunesse",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-25",
+    "name": "Libération de Paris",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8226,6 +9588,14 @@
   {
     "date": "2034-09-14",
     "name": "Fête du sport",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-16",
+    "name": "Journée du transport public",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8392,6 +9762,22 @@
     "isReligious": false
   },
   {
+    "date": "2034-10-14",
+    "name": "Journée nationale du commerce de proximité",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота октября"
+    }
+  },
+  {
     "date": "2034-10-16",
     "name": "Journée mondiale de l'alimentation",
     "isPublic": false,
@@ -8402,6 +9788,14 @@
   {
     "date": "2034-10-17",
     "name": "Journée mondiale du refus de la misère",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-24",
+    "name": "Journée des Nations unies",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8472,8 +9866,24 @@
     }
   },
   {
+    "date": "2034-11-19",
+    "name": "Journée nationale des assistantes maternelles",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-11-20",
     "name": "Journée internationale des droits de l'enfant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-23",
+    "name": "Libération de Strasbourg",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8568,6 +9978,14 @@
     "isReligious": false
   },
   {
+    "date": "2035-01-26",
+    "name": "Journée internationale de la douane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-01-27",
     "name": "Journée internationale dédiée à la mémoire des victimes de l'Holocauste",
     "isPublic": false,
@@ -8652,6 +10070,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2035-02-16",
+    "name": "Journée nationale d'hommage aux héros de la Gendarmerie nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-28",
+    "name": "Journée internationale des maladies rares",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля)"
+    }
   },
   {
     "date": "2035-03-04",
@@ -8830,6 +10269,14 @@
     }
   },
   {
+    "date": "2035-04-30",
+    "name": "Commémoration du combat de Camerone",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-05-03",
     "name": "Journée mondiale de la liberté de la presse",
     "isPublic": false,
@@ -8947,6 +10394,14 @@
     "isReligious": false
   },
   {
+    "date": "2035-05-29",
+    "name": "Journée internationale des Casques bleus",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-05-31",
     "name": "Journée mondiale sans tabac",
     "isPublic": false,
@@ -8955,8 +10410,32 @@
     "isReligious": false
   },
   {
+    "date": "2035-06-01",
+    "name": "Journées nationales de l'agriculture",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница июня"
+    }
+  },
+  {
     "date": "2035-06-05",
     "name": "Journée mondiale de l'environnement",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-06",
+    "name": "Anniversaire du Débarquement de Normandie",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8993,6 +10472,14 @@
       "occurrence": 2,
       "description": "Вторая суббота июня"
     }
+  },
+  {
+    "date": "2035-06-10",
+    "name": "Commémoration du massacre d'Oradour-sur-Glane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2035-06-14",
@@ -9035,6 +10522,14 @@
     "isReligious": false
   },
   {
+    "date": "2035-07-09",
+    "name": "Journée de la police nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-07-22",
     "name": "Journée nationale à la mémoire des victimes des crimes racistes et antisémites et des Justes de France",
     "isPublic": false,
@@ -9050,6 +10545,14 @@
   {
     "date": "2035-08-12",
     "name": "Journée internationale de la jeunesse",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-25",
+    "name": "Libération de Paris",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9102,6 +10605,14 @@
       "occurrence": 3,
       "description": "Третья суббота сентября"
     }
+  },
+  {
+    "date": "2035-09-16",
+    "name": "Journée du transport public",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2035-09-19",
@@ -9240,6 +10751,22 @@
     "isReligious": false
   },
   {
+    "date": "2035-10-13",
+    "name": "Journée nationale du commerce de proximité",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота октября"
+    }
+  },
+  {
     "date": "2035-10-14",
     "name": "Journée nationale de la qualité de l'air",
     "isPublic": false,
@@ -9258,6 +10785,14 @@
   {
     "date": "2035-10-17",
     "name": "Journée mondiale du refus de la misère",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-24",
+    "name": "Journée des Nations unies",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9328,8 +10863,24 @@
     }
   },
   {
+    "date": "2035-11-19",
+    "name": "Journée nationale des assistantes maternelles",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-11-20",
     "name": "Journée internationale des droits de l'enfant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-23",
+    "name": "Libération de Strasbourg",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9424,6 +10975,14 @@
     "isReligious": false
   },
   {
+    "date": "2036-01-26",
+    "name": "Journée internationale de la douane",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-01-27",
     "name": "Journée internationale dédiée à la mémoire des victimes de l'Holocauste",
     "isPublic": false,
@@ -9480,6 +11039,14 @@
     "isReligious": false
   },
   {
+    "date": "2036-02-16",
+    "name": "Journée nationale d'hommage aux héros de la Gendarmerie nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-02-26",
     "name": "Mardi gras",
     "isPublic": false,
@@ -9507,6 +11074,19 @@
       "isOrthodox": false,
       "offsetDays": -46,
       "description": "46 дней до католической Пасхи"
+    }
+  },
+  {
+    "date": "2036-02-29",
+    "name": "Journée internationale des maladies rares",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля)"
     }
   },
   {
@@ -9686,6 +11266,14 @@
     "isReligious": false
   },
   {
+    "date": "2036-04-30",
+    "name": "Commémoration du combat de Camerone",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-05-03",
     "name": "Journée mondiale de la liberté de la presse",
     "isPublic": false,
@@ -9787,6 +11375,14 @@
     "isReligious": false
   },
   {
+    "date": "2036-05-29",
+    "name": "Journée internationale des Casques bleus",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-05-30",
     "name": "Fête des voisins",
     "isPublic": false,
@@ -9819,6 +11415,30 @@
     "isReligious": false
   },
   {
+    "date": "2036-06-06",
+    "name": "Anniversaire du Débarquement de Normandie",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-06",
+    "name": "Journées nationales de l'agriculture",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 4,
+      "occurrence": 1,
+      "description": "Первая пятница июня"
+    }
+  },
+  {
     "date": "2036-06-08",
     "name": "Journée mondiale de l'océan",
     "isPublic": false,
@@ -9829,6 +11449,14 @@
   {
     "date": "2036-06-08",
     "name": "Journée nationale d'hommage aux morts pour la France en Indochine",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-10",
+    "name": "Commémoration du massacre d'Oradour-sur-Glane",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9891,6 +11519,14 @@
     "isReligious": false
   },
   {
+    "date": "2036-07-09",
+    "name": "Journée de la police nationale",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-07-20",
     "name": "Journée nationale à la mémoire des victimes des crimes racistes et antisémites et des Justes de France",
     "isPublic": false,
@@ -9906,6 +11542,14 @@
   {
     "date": "2036-08-12",
     "name": "Journée internationale de la jeunesse",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-25",
+    "name": "Libération de Paris",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9938,6 +11582,14 @@
   {
     "date": "2036-09-14",
     "name": "Fête du sport",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-16",
+    "name": "Journée du transport public",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -10080,6 +11732,22 @@
     "isReligious": false
   },
   {
+    "date": "2036-10-11",
+    "name": "Journée nationale du commerce de proximité",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота октября"
+    }
+  },
+  {
     "date": "2036-10-13",
     "name": "Journée nationale de la résilience",
     "isPublic": false,
@@ -10114,6 +11782,14 @@
   {
     "date": "2036-10-17",
     "name": "Journée mondiale du refus de la misère",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-24",
+    "name": "Journée des Nations unies",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -10168,6 +11844,14 @@
     }
   },
   {
+    "date": "2036-11-19",
+    "name": "Journée nationale des assistantes maternelles",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-11-20",
     "name": "Beaujolais nouveau",
     "isPublic": false,
@@ -10186,6 +11870,14 @@
   {
     "date": "2036-11-20",
     "name": "Journée internationale des droits de l'enfant",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-23",
+    "name": "Libération de Strasbourg",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
