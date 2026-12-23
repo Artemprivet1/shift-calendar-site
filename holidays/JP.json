@@ -469,7 +469,7 @@
   },
   {
     "date": "2025-07-19",
-    "name": "土用の丑の日",
+    "name": "土用の丑の日（一の丑）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -495,6 +495,19 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2025-07-31",
+    "name": "土用の丑の日（二の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
   },
   {
     "date": "2025-08-03",
@@ -3253,6 +3266,19 @@
   },
   {
     "date": "2028-07-01",
+    "name": "半夏生",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "100° солнечной долготы (ориентир завершения посадки риса)"
+    }
+  },
+  {
+    "date": "2028-07-01",
     "name": "国民安全の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -3306,6 +3332,19 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2028-07-27",
+    "name": "土用の丑の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
   },
   {
     "date": "2028-07-31",
@@ -4171,6 +4210,19 @@
   },
   {
     "date": "2029-07-01",
+    "name": "半夏生",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "100° солнечной долготы (ориентир завершения посадки риса)"
+    }
+  },
+  {
+    "date": "2029-07-01",
     "name": "国民安全の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -4226,6 +4278,19 @@
     "isReligious": false
   },
   {
+    "date": "2029-07-22",
+    "name": "土用の丑の日（一の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
+  },
+  {
     "date": "2029-07-31",
     "name": "土地家屋調査士の日",
     "isPublic": false,
@@ -4240,6 +4305,19 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2029-08-03",
+    "name": "土用の丑の日（二の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
   },
   {
     "date": "2029-08-04",
@@ -5112,6 +5190,19 @@
     "isReligious": false
   },
   {
+    "date": "2030-07-02",
+    "name": "半夏生",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "100° солнечной долготы (ориентир завершения посадки риса)"
+    }
+  },
+  {
     "date": "2030-07-06",
     "name": "公認会計士の日",
     "isPublic": false,
@@ -5142,6 +5233,19 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2030-07-29",
+    "name": "土用の丑の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
   },
   {
     "date": "2030-07-31",
@@ -6030,6 +6134,19 @@
     "isReligious": false
   },
   {
+    "date": "2031-07-02",
+    "name": "半夏生",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "100° солнечной долготы (ориентир завершения посадки риса)"
+    }
+  },
+  {
     "date": "2031-07-06",
     "name": "公認会計士の日",
     "isPublic": false,
@@ -6062,6 +6179,19 @@
     "isReligious": false
   },
   {
+    "date": "2031-07-24",
+    "name": "土用の丑の日（一の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
+  },
+  {
     "date": "2031-07-31",
     "name": "土地家屋調査士の日",
     "isPublic": false,
@@ -6092,6 +6222,19 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2031-08-05",
+    "name": "土用の丑の日（二の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
   },
   {
     "date": "2031-08-06",
@@ -6925,6 +7068,19 @@
   },
   {
     "date": "2032-07-01",
+    "name": "半夏生",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "100° солнечной долготы (ориентир завершения посадки риса)"
+    }
+  },
+  {
+    "date": "2032-07-01",
     "name": "国民安全の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -6978,6 +7134,19 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2032-07-30",
+    "name": "土用の丑の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
   },
   {
     "date": "2032-07-31",
@@ -7843,6 +8012,19 @@
   },
   {
     "date": "2033-07-01",
+    "name": "半夏生",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "100° солнечной долготы (ориентир завершения посадки риса)"
+    }
+  },
+  {
+    "date": "2033-07-01",
     "name": "国民安全の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -7898,6 +8080,19 @@
     "isReligious": false
   },
   {
+    "date": "2033-07-25",
+    "name": "土用の丑の日（一の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
+  },
+  {
     "date": "2033-07-31",
     "name": "土地家屋調査士の日",
     "isPublic": false,
@@ -7928,6 +8123,19 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2033-08-06",
+    "name": "土用の丑の日（二の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
   },
   {
     "date": "2033-08-06",
@@ -8784,6 +8992,19 @@
     "isReligious": false
   },
   {
+    "date": "2034-07-02",
+    "name": "半夏生",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "100° солнечной долготы (ориентир завершения посадки риса)"
+    }
+  },
+  {
     "date": "2034-07-06",
     "name": "公認会計士の日",
     "isPublic": false,
@@ -8816,12 +9037,38 @@
     "isReligious": false
   },
   {
+    "date": "2034-07-20",
+    "name": "土用の丑の日（一の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
+  },
+  {
     "date": "2034-07-31",
     "name": "土地家屋調査士の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2034-08-01",
+    "name": "土用の丑の日（二の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
   },
   {
     "date": "2034-08-03",
@@ -9702,6 +9949,19 @@
     "isReligious": false
   },
   {
+    "date": "2035-07-02",
+    "name": "半夏生",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "100° солнечной долготы (ориентир завершения посадки риса)"
+    }
+  },
+  {
     "date": "2035-07-06",
     "name": "公認会計士の日",
     "isPublic": false,
@@ -9732,6 +9992,19 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2035-07-27",
+    "name": "土用の丑の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
   },
   {
     "date": "2035-07-31",
@@ -10597,6 +10870,19 @@
   },
   {
     "date": "2036-07-01",
+    "name": "半夏生",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "100° солнечной долготы (ориентир завершения посадки риса)"
+    }
+  },
+  {
+    "date": "2036-07-01",
     "name": "国民安全の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -10652,12 +10938,38 @@
     "isReligious": false
   },
   {
+    "date": "2036-07-21",
+    "name": "土用の丑の日（一の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
+  },
+  {
     "date": "2036-07-31",
     "name": "土地家屋調査士の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2036-08-02",
+    "name": "土用の丑の日（二の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
   },
   {
     "date": "2036-08-03",
