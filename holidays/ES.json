@@ -1,7 +1,15 @@
 [
   {
-    "date": "2025-01-26",
-    "name": "Día Internacional de la Aduana",
+    "date": "2025-01-13",
+    "name": "Aniversario de la Policía Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-01-25",
+    "name": "Día del Biólogo",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -32,32 +40,16 @@
     "isReligious": false
   },
   {
-    "date": "2025-02-11",
-    "name": "Día Internacional de la Mujer y la Niña en la Ciencia",
+    "date": "2025-02-09",
+    "name": "Día del Dentista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-02-11",
-    "name": "Día de Internet Segura (Safer Internet Day)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2025-02-13",
-    "name": "Día Mundial de la Radio",
+    "date": "2025-02-24",
+    "name": "Día de la Psicología",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -80,8 +72,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-03-01",
-    "name": "Día Mundial de la Protección Civil",
+    "date": "2025-03-04",
+    "name": "Día Mundial de la Ingeniería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -112,28 +104,20 @@
     "isReligious": false
   },
   {
-    "date": "2025-03-21",
-    "name": "Día Internacional de los Bosques",
+    "date": "2025-03-18",
+    "name": "Día Mundial del Trabajo Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-03-21",
-    "name": "Día Mundial de la Poesía",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-03-22",
-    "name": "Día Mundial del Agua",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2025-03-23",
@@ -152,32 +136,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-04-06",
-    "name": "Día Internacional del Deporte para el Desarrollo y la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-04-07",
-    "name": "Día Mundial de la Salud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-04-08",
     "name": "Día Internacional del Pueblo Gitano",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-04-22",
-    "name": "Día Internacional de la Madre Tierra",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -208,6 +168,22 @@
     "isReligious": false
   },
   {
+    "date": "2025-04-26",
+    "name": "Día Mundial del Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота апреля"
+    }
+  },
+  {
     "date": "2025-04-28",
     "name": "Día Mundial de la Seguridad y la Salud en el Trabajo",
     "isPublic": false,
@@ -224,16 +200,16 @@
     "isReligious": false
   },
   {
-    "date": "2025-05-03",
-    "name": "Día Mundial de la Libertad de Prensa",
+    "date": "2025-05-04",
+    "name": "Día Internacional de los Bomberos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-05-04",
-    "name": "Día Internacional de los Bomberos",
+    "date": "2025-05-05",
+    "name": "Día Internacional de la Matrona",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -266,14 +242,6 @@
   {
     "date": "2025-05-13",
     "name": "Día de la Fundación de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-05-15",
-    "name": "Día Internacional de las Familias",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -341,14 +309,6 @@
     }
   },
   {
-    "date": "2025-06-05",
-    "name": "Día Mundial del Medio Ambiente",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-06-09",
     "name": "Día Internacional de los Archivos",
     "isPublic": false,
@@ -410,14 +370,6 @@
     "isReligious": false
   },
   {
-    "date": "2025-06-23",
-    "name": "Día de las Naciones Unidas para el Servicio Público",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-06-27",
     "name": "Día de Homenaje a las Víctimas del Terrorismo",
     "isPublic": false,
@@ -428,6 +380,14 @@
   {
     "date": "2025-06-28",
     "name": "Día Nacional del Orgullo LGTBI+",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-10",
+    "name": "Día del Transportista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -466,16 +426,16 @@
     "isReligious": false
   },
   {
-    "date": "2025-08-12",
-    "name": "Día Internacional de la Juventud",
+    "date": "2025-09-02",
+    "name": "Día de Ceuta",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-09-02",
-    "name": "Día de Ceuta",
+    "date": "2025-09-08",
+    "name": "Día Mundial de la Fisioterapia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -506,32 +466,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-09-13",
-    "name": "Día Mundial de los Primeros Auxilios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2025-09-17",
     "name": "Día de Melilla",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-09-21",
-    "name": "Día Internacional de la Paz",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -554,16 +490,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-09-27",
-    "name": "Día Mundial del Turismo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-10-01",
-    "name": "Día Internacional de las Personas de Edad",
+    "date": "2025-09-29",
+    "name": "Día de la Policía Local",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -584,22 +512,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2025-10-06",
-    "name": "Día Mundial de la Arquitectura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 10,
-      "weekday": 0,
-      "occurrence": 1,
-      "description": "Первый понедельник октября"
-    }
   },
   {
     "date": "2025-10-06",
@@ -627,23 +539,7 @@
   },
   {
     "date": "2025-10-09",
-    "name": "Día Mundial del Correo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-10-09",
     "name": "Día de la Comunitat Valenciana",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-10-10",
-    "name": "Día Mundial de la Salud Mental",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -667,20 +563,28 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября переносится на неделю)"
+      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября +7 дней)"
     }
   },
   {
-    "date": "2025-10-15",
-    "name": "Día Internacional de las Mujeres Rurales",
+    "date": "2025-10-14",
+    "name": "Día de la Hostelería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": 2,
+      "description": "Второй вторник октября"
+    }
   },
   {
     "date": "2025-10-16",
-    "name": "Día Mundial de la Alimentación",
+    "name": "Día Mundial del Pan",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -695,8 +599,16 @@
     "isReligious": false
   },
   {
-    "date": "2025-10-24",
-    "name": "Día de las Naciones Unidas",
+    "date": "2025-10-25",
+    "name": "Día del Comercio Local (Comunitat Valenciana)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-28",
+    "name": "Día del Ferrocarril",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -727,8 +639,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-11-16",
-    "name": "Día Internacional del Patrimonio Mundial",
+    "date": "2025-11-15",
+    "name": "Día de la Química",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -736,19 +648,11 @@
   },
   {
     "date": "2025-11-16",
-    "name": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tráfico",
+    "name": "Día del Flamenco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
+    "isReligious": false
   },
   {
     "date": "2025-11-17",
@@ -759,24 +663,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-11-19",
-    "name": "Día Internacional del Hombre",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-11-20",
     "name": "Día Universal del Niño",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-11-21",
-    "name": "Día Mundial de la Televisión",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -799,22 +687,6 @@
     "isReligious": false
   },
   {
-    "date": "2025-12-01",
-    "name": "Día Mundial de la Lucha contra el Sida",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-12-03",
-    "name": "Día Internacional de las Personas con Discapacidad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-12-03",
     "name": "Día de Navarra",
     "isPublic": false,
@@ -823,16 +695,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-12-05",
-    "name": "Día Internacional de los Voluntarios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-12-10",
-    "name": "Día de los Derechos Humanos",
+    "date": "2025-12-04",
+    "name": "Día de la Minería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -847,8 +711,16 @@
     "isReligious": false
   },
   {
-    "date": "2026-01-26",
-    "name": "Día Internacional de la Aduana",
+    "date": "2026-01-13",
+    "name": "Aniversario de la Policía Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-01-25",
+    "name": "Día del Biólogo",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -879,32 +751,16 @@
     "isReligious": false
   },
   {
-    "date": "2026-02-10",
-    "name": "Día de Internet Segura (Safer Internet Day)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2026-02-11",
-    "name": "Día Internacional de la Mujer y la Niña en la Ciencia",
+    "date": "2026-02-09",
+    "name": "Día del Dentista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2026-02-13",
-    "name": "Día Mundial de la Radio",
+    "date": "2026-02-24",
+    "name": "Día de la Psicología",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -927,8 +783,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-03-01",
-    "name": "Día Mundial de la Protección Civil",
+    "date": "2026-03-04",
+    "name": "Día Mundial de la Ingeniería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -959,28 +815,20 @@
     "isReligious": false
   },
   {
-    "date": "2026-03-21",
-    "name": "Día Internacional de los Bosques",
+    "date": "2026-03-17",
+    "name": "Día Mundial del Trabajo Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-03-21",
-    "name": "Día Mundial de la Poesía",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-03-22",
-    "name": "Día Mundial del Agua",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2026-03-23",
@@ -999,32 +847,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-04-06",
-    "name": "Día Internacional del Deporte para el Desarrollo y la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-04-07",
-    "name": "Día Mundial de la Salud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-04-08",
     "name": "Día Internacional del Pueblo Gitano",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-04-22",
-    "name": "Día Internacional de la Madre Tierra",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1055,6 +879,22 @@
     "isReligious": false
   },
   {
+    "date": "2026-04-25",
+    "name": "Día Mundial del Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота апреля"
+    }
+  },
+  {
     "date": "2026-04-28",
     "name": "Día Mundial de la Seguridad y la Salud en el Trabajo",
     "isPublic": false,
@@ -1071,16 +911,16 @@
     "isReligious": false
   },
   {
-    "date": "2026-05-03",
-    "name": "Día Mundial de la Libertad de Prensa",
+    "date": "2026-05-04",
+    "name": "Día Internacional de los Bomberos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2026-05-04",
-    "name": "Día Internacional de los Bomberos",
+    "date": "2026-05-05",
+    "name": "Día Internacional de la Matrona",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1113,14 +953,6 @@
   {
     "date": "2026-05-13",
     "name": "Día de la Fundación de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-05-15",
-    "name": "Día Internacional de las Familias",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1188,14 +1020,6 @@
     }
   },
   {
-    "date": "2026-06-05",
-    "name": "Día Mundial del Medio Ambiente",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-06-09",
     "name": "Día Internacional de los Archivos",
     "isPublic": false,
@@ -1257,14 +1081,6 @@
     "isReligious": false
   },
   {
-    "date": "2026-06-23",
-    "name": "Día de las Naciones Unidas para el Servicio Público",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-06-27",
     "name": "Día de Homenaje a las Víctimas del Terrorismo",
     "isPublic": false,
@@ -1275,6 +1091,14 @@
   {
     "date": "2026-06-28",
     "name": "Día Nacional del Orgullo LGTBI+",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-10",
+    "name": "Día del Transportista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1313,16 +1137,16 @@
     "isReligious": false
   },
   {
-    "date": "2026-08-12",
-    "name": "Día Internacional de la Juventud",
+    "date": "2026-09-02",
+    "name": "Día de Ceuta",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2026-09-02",
-    "name": "Día de Ceuta",
+    "date": "2026-09-08",
+    "name": "Día Mundial de la Fisioterapia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1353,32 +1177,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-09-12",
-    "name": "Día Mundial de los Primeros Auxilios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2026-09-17",
     "name": "Día de Melilla",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-09-21",
-    "name": "Día Internacional de la Paz",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1401,16 +1201,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-09-27",
-    "name": "Día Mundial del Turismo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-10-01",
-    "name": "Día Internacional de las Personas de Edad",
+    "date": "2026-09-29",
+    "name": "Día de la Policía Local",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1423,22 +1215,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2026-10-05",
-    "name": "Día Mundial de la Arquitectura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 10,
-      "weekday": 0,
-      "occurrence": 1,
-      "description": "Первый понедельник октября"
-    }
   },
   {
     "date": "2026-10-05",
@@ -1474,23 +1250,7 @@
   },
   {
     "date": "2026-10-09",
-    "name": "Día Mundial del Correo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-10-09",
     "name": "Día de la Comunitat Valenciana",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-10-10",
-    "name": "Día Mundial de la Salud Mental",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1505,16 +1265,24 @@
     "isReligious": false
   },
   {
-    "date": "2026-10-15",
-    "name": "Día Internacional de las Mujeres Rurales",
+    "date": "2026-10-13",
+    "name": "Día de la Hostelería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": 2,
+      "description": "Второй вторник октября"
+    }
   },
   {
     "date": "2026-10-16",
-    "name": "Día Mundial de la Alimentación",
+    "name": "Día Mundial del Pan",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1530,7 +1298,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября переносится на неделю)"
+      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября +7 дней)"
     }
   },
   {
@@ -1542,8 +1310,16 @@
     "isReligious": false
   },
   {
-    "date": "2026-10-24",
-    "name": "Día de las Naciones Unidas",
+    "date": "2026-10-25",
+    "name": "Día del Comercio Local (Comunitat Valenciana)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-28",
+    "name": "Día del Ferrocarril",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1575,23 +1351,15 @@
   },
   {
     "date": "2026-11-15",
-    "name": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tráfico",
+    "name": "Día de la Química",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
+    "isReligious": false
   },
   {
     "date": "2026-11-16",
-    "name": "Día Internacional del Patrimonio Mundial",
+    "name": "Día del Flamenco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1606,24 +1374,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-11-19",
-    "name": "Día Internacional del Hombre",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-11-20",
     "name": "Día Universal del Niño",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-11-21",
-    "name": "Día Mundial de la Televisión",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1646,22 +1398,6 @@
     "isReligious": false
   },
   {
-    "date": "2026-12-01",
-    "name": "Día Mundial de la Lucha contra el Sida",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-12-03",
-    "name": "Día Internacional de las Personas con Discapacidad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-12-03",
     "name": "Día de Navarra",
     "isPublic": false,
@@ -1670,16 +1406,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-12-05",
-    "name": "Día Internacional de los Voluntarios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-12-10",
-    "name": "Día de los Derechos Humanos",
+    "date": "2026-12-04",
+    "name": "Día de la Minería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1694,8 +1422,16 @@
     "isReligious": false
   },
   {
-    "date": "2027-01-26",
-    "name": "Día Internacional de la Aduana",
+    "date": "2027-01-13",
+    "name": "Aniversario de la Policía Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-01-25",
+    "name": "Día del Biólogo",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1727,31 +1463,15 @@
   },
   {
     "date": "2027-02-09",
-    "name": "Día de Internet Segura (Safer Internet Day)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2027-02-11",
-    "name": "Día Internacional de la Mujer y la Niña en la Ciencia",
+    "name": "Día del Dentista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2027-02-13",
-    "name": "Día Mundial de la Radio",
+    "date": "2027-02-24",
+    "name": "Día de la Psicología",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1774,8 +1494,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-03-01",
-    "name": "Día Mundial de la Protección Civil",
+    "date": "2027-03-04",
+    "name": "Día Mundial de la Ingeniería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1806,28 +1526,20 @@
     "isReligious": false
   },
   {
-    "date": "2027-03-21",
-    "name": "Día Internacional de los Bosques",
+    "date": "2027-03-16",
+    "name": "Día Mundial del Trabajo Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-03-21",
-    "name": "Día Mundial de la Poesía",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-03-22",
-    "name": "Día Mundial del Agua",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2027-03-23",
@@ -1846,32 +1558,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-04-06",
-    "name": "Día Internacional del Deporte para el Desarrollo y la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-04-07",
-    "name": "Día Mundial de la Salud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-04-08",
     "name": "Día Internacional del Pueblo Gitano",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-04-22",
-    "name": "Día Internacional de la Madre Tierra",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1902,6 +1590,22 @@
     "isReligious": false
   },
   {
+    "date": "2027-04-24",
+    "name": "Día Mundial del Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота апреля"
+    }
+  },
+  {
     "date": "2027-04-28",
     "name": "Día Mundial de la Seguridad y la Salud en el Trabajo",
     "isPublic": false,
@@ -1918,16 +1622,16 @@
     "isReligious": false
   },
   {
-    "date": "2027-05-03",
-    "name": "Día Mundial de la Libertad de Prensa",
+    "date": "2027-05-04",
+    "name": "Día Internacional de los Bomberos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2027-05-04",
-    "name": "Día Internacional de los Bomberos",
+    "date": "2027-05-05",
+    "name": "Día Internacional de la Matrona",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1960,14 +1664,6 @@
   {
     "date": "2027-05-13",
     "name": "Día de la Fundación de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-05-15",
-    "name": "Día Internacional de las Familias",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2035,14 +1731,6 @@
     }
   },
   {
-    "date": "2027-06-05",
-    "name": "Día Mundial del Medio Ambiente",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-06-09",
     "name": "Día Internacional de los Archivos",
     "isPublic": false,
@@ -2104,14 +1792,6 @@
     "isReligious": false
   },
   {
-    "date": "2027-06-23",
-    "name": "Día de las Naciones Unidas para el Servicio Público",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-06-27",
     "name": "Día de Homenaje a las Víctimas del Terrorismo",
     "isPublic": false,
@@ -2122,6 +1802,14 @@
   {
     "date": "2027-06-28",
     "name": "Día Nacional del Orgullo LGTBI+",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-10",
+    "name": "Día del Transportista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2160,16 +1848,16 @@
     "isReligious": false
   },
   {
-    "date": "2027-08-12",
-    "name": "Día Internacional de la Juventud",
+    "date": "2027-09-02",
+    "name": "Día de Ceuta",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2027-09-02",
-    "name": "Día de Ceuta",
+    "date": "2027-09-08",
+    "name": "Día Mundial de la Fisioterapia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2200,32 +1888,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-09-11",
-    "name": "Día Mundial de los Primeros Auxilios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2027-09-17",
     "name": "Día de Melilla",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-09-21",
-    "name": "Día Internacional de la Paz",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2248,16 +1912,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-09-27",
-    "name": "Día Mundial del Turismo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-10-01",
-    "name": "Día Internacional de las Personas de Edad",
+    "date": "2027-09-29",
+    "name": "Día de la Policía Local",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2270,22 +1926,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2027-10-04",
-    "name": "Día Mundial de la Arquitectura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 10,
-      "weekday": 0,
-      "occurrence": 1,
-      "description": "Первый понедельник октября"
-    }
   },
   {
     "date": "2027-10-04",
@@ -2321,23 +1961,7 @@
   },
   {
     "date": "2027-10-09",
-    "name": "Día Mundial del Correo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-10-09",
     "name": "Día de la Comunitat Valenciana",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-10-10",
-    "name": "Día Mundial de la Salud Mental",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2352,16 +1976,24 @@
     "isReligious": false
   },
   {
-    "date": "2027-10-15",
-    "name": "Día Internacional de las Mujeres Rurales",
+    "date": "2027-10-12",
+    "name": "Día de la Hostelería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": 2,
+      "description": "Второй вторник октября"
+    }
   },
   {
     "date": "2027-10-16",
-    "name": "Día Mundial de la Alimentación",
+    "name": "Día Mundial del Pan",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2377,7 +2009,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября переносится на неделю)"
+      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября +7 дней)"
     }
   },
   {
@@ -2389,8 +2021,16 @@
     "isReligious": false
   },
   {
-    "date": "2027-10-24",
-    "name": "Día de las Naciones Unidas",
+    "date": "2027-10-25",
+    "name": "Día del Comercio Local (Comunitat Valenciana)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-28",
+    "name": "Día del Ferrocarril",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2421,8 +2061,16 @@
     "isReligious": false
   },
   {
+    "date": "2027-11-15",
+    "name": "Día de la Química",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-11-16",
-    "name": "Día Internacional del Patrimonio Mundial",
+    "name": "Día del Flamenco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2437,44 +2085,12 @@
     "isReligious": false
   },
   {
-    "date": "2027-11-19",
-    "name": "Día Internacional del Hombre",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-11-20",
     "name": "Día Universal del Niño",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2027-11-21",
-    "name": "Día Mundial de la Televisión",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-11-21",
-    "name": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tráfico",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
   },
   {
     "date": "2027-11-25",
@@ -2493,22 +2109,6 @@
     "isReligious": false
   },
   {
-    "date": "2027-12-01",
-    "name": "Día Mundial de la Lucha contra el Sida",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-12-03",
-    "name": "Día Internacional de las Personas con Discapacidad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-12-03",
     "name": "Día de Navarra",
     "isPublic": false,
@@ -2517,16 +2117,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-12-05",
-    "name": "Día Internacional de los Voluntarios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-12-10",
-    "name": "Día de los Derechos Humanos",
+    "date": "2027-12-04",
+    "name": "Día de la Minería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2541,8 +2133,16 @@
     "isReligious": false
   },
   {
-    "date": "2028-01-26",
-    "name": "Día Internacional de la Aduana",
+    "date": "2028-01-13",
+    "name": "Aniversario de la Policía Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-01-25",
+    "name": "Día del Biólogo",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2573,32 +2173,16 @@
     "isReligious": false
   },
   {
-    "date": "2028-02-08",
-    "name": "Día de Internet Segura (Safer Internet Day)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2028-02-11",
-    "name": "Día Internacional de la Mujer y la Niña en la Ciencia",
+    "date": "2028-02-09",
+    "name": "Día del Dentista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2028-02-13",
-    "name": "Día Mundial de la Radio",
+    "date": "2028-02-24",
+    "name": "Día de la Psicología",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2621,8 +2205,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-03-01",
-    "name": "Día Mundial de la Protección Civil",
+    "date": "2028-03-04",
+    "name": "Día Mundial de la Ingeniería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2654,27 +2238,19 @@
   },
   {
     "date": "2028-03-21",
-    "name": "Día Internacional de los Bosques",
+    "name": "Día Mundial del Trabajo Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-03-21",
-    "name": "Día Mundial de la Poesía",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-03-22",
-    "name": "Día Mundial del Agua",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2028-03-23",
@@ -2693,32 +2269,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-04-06",
-    "name": "Día Internacional del Deporte para el Desarrollo y la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-04-07",
-    "name": "Día Mundial de la Salud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-04-08",
     "name": "Día Internacional del Pueblo Gitano",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-04-22",
-    "name": "Día Internacional de la Madre Tierra",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2757,6 +2309,22 @@
     "isReligious": false
   },
   {
+    "date": "2028-04-29",
+    "name": "Día Mundial del Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота апреля"
+    }
+  },
+  {
     "date": "2028-05-02",
     "name": "Día de la Comunidad de Madrid",
     "isPublic": false,
@@ -2765,16 +2333,16 @@
     "isReligious": false
   },
   {
-    "date": "2028-05-03",
-    "name": "Día Mundial de la Libertad de Prensa",
+    "date": "2028-05-04",
+    "name": "Día Internacional de los Bomberos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2028-05-04",
-    "name": "Día Internacional de los Bomberos",
+    "date": "2028-05-05",
+    "name": "Día Internacional de la Matrona",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2807,14 +2375,6 @@
   {
     "date": "2028-05-13",
     "name": "Día de la Fundación de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-05-15",
-    "name": "Día Internacional de las Familias",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2860,14 +2420,6 @@
   {
     "date": "2028-05-31",
     "name": "Día de Castilla-La Mancha",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-06-05",
-    "name": "Día Mundial del Medio Ambiente",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2938,14 +2490,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-06-23",
-    "name": "Día de las Naciones Unidas para el Servicio Público",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-06-24",
     "name": "Día E (Día del Español)",
     "isPublic": false,
@@ -2969,6 +2513,14 @@
   {
     "date": "2028-06-28",
     "name": "Día Nacional del Orgullo LGTBI+",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-10",
+    "name": "Día del Transportista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3007,16 +2559,16 @@
     "isReligious": false
   },
   {
-    "date": "2028-08-12",
-    "name": "Día Internacional de la Juventud",
+    "date": "2028-09-02",
+    "name": "Día de Ceuta",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2028-09-02",
-    "name": "Día de Ceuta",
+    "date": "2028-09-08",
+    "name": "Día Mundial de la Fisioterapia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3039,22 +2591,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-09-09",
-    "name": "Día Mundial de los Primeros Auxilios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2028-09-11",
     "name": "Diada Nacional de Catalunya",
     "isPublic": false,
@@ -3065,14 +2601,6 @@
   {
     "date": "2028-09-17",
     "name": "Día de Melilla",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-09-21",
-    "name": "Día Internacional de la Paz",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3095,36 +2623,12 @@
     "isReligious": false
   },
   {
-    "date": "2028-09-27",
-    "name": "Día Mundial del Turismo",
+    "date": "2028-09-29",
+    "name": "Día de la Policía Local",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2028-10-01",
-    "name": "Día Internacional de las Personas de Edad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-10-02",
-    "name": "Día Mundial de la Arquitectura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 10,
-      "weekday": 0,
-      "occurrence": 1,
-      "description": "Первый понедельник октября"
-    }
   },
   {
     "date": "2028-10-02",
@@ -3168,14 +2672,6 @@
   },
   {
     "date": "2028-10-09",
-    "name": "Día Mundial del Correo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-10-09",
     "name": "Día de la Comunitat Valenciana",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -3184,11 +2680,19 @@
   },
   {
     "date": "2028-10-10",
-    "name": "Día Mundial de la Salud Mental",
+    "name": "Día de la Hostelería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": 2,
+      "description": "Второй вторник октября"
+    }
   },
   {
     "date": "2028-10-12",
@@ -3199,16 +2703,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-10-15",
-    "name": "Día Internacional de las Mujeres Rurales",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-10-16",
-    "name": "Día Mundial de la Alimentación",
+    "name": "Día Mundial del Pan",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3224,7 +2720,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября переносится на неделю)"
+      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября +7 дней)"
     }
   },
   {
@@ -3236,8 +2732,16 @@
     "isReligious": false
   },
   {
-    "date": "2028-10-24",
-    "name": "Día de las Naciones Unidas",
+    "date": "2028-10-25",
+    "name": "Día del Comercio Local (Comunitat Valenciana)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-28",
+    "name": "Día del Ferrocarril",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3268,8 +2772,16 @@
     "isReligious": false
   },
   {
+    "date": "2028-11-15",
+    "name": "Día de la Química",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-11-16",
-    "name": "Día Internacional del Patrimonio Mundial",
+    "name": "Día del Flamenco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3284,40 +2796,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-11-19",
-    "name": "Día Internacional del Hombre",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-11-19",
-    "name": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tráfico",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
     "date": "2028-11-20",
     "name": "Día Universal del Niño",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-11-21",
-    "name": "Día Mundial de la Televisión",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3340,22 +2820,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-12-01",
-    "name": "Día Mundial de la Lucha contra el Sida",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-12-03",
-    "name": "Día Internacional de las Personas con Discapacidad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-12-03",
     "name": "Día de Navarra",
     "isPublic": false,
@@ -3364,16 +2828,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-12-05",
-    "name": "Día Internacional de los Voluntarios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-12-10",
-    "name": "Día de los Derechos Humanos",
+    "date": "2028-12-04",
+    "name": "Día de la Minería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3388,8 +2844,16 @@
     "isReligious": false
   },
   {
-    "date": "2029-01-26",
-    "name": "Día Internacional de la Aduana",
+    "date": "2029-01-13",
+    "name": "Aniversario de la Policía Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-01-25",
+    "name": "Día del Biólogo",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3420,36 +2884,20 @@
     "isReligious": false
   },
   {
-    "date": "2029-02-11",
-    "name": "Día Internacional de la Mujer y la Niña en la Ciencia",
+    "date": "2029-02-09",
+    "name": "Día del Dentista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2029-02-13",
-    "name": "Día Mundial de la Radio",
+    "date": "2029-02-24",
+    "name": "Día de la Psicología",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-02-13",
-    "name": "Día de Internet Segura (Safer Internet Day)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
   },
   {
     "date": "2029-02-28",
@@ -3468,8 +2916,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-03-01",
-    "name": "Día Mundial de la Protección Civil",
+    "date": "2029-03-04",
+    "name": "Día Mundial de la Ingeniería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3500,28 +2948,20 @@
     "isReligious": false
   },
   {
-    "date": "2029-03-21",
-    "name": "Día Internacional de los Bosques",
+    "date": "2029-03-20",
+    "name": "Día Mundial del Trabajo Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-03-21",
-    "name": "Día Mundial de la Poesía",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-03-22",
-    "name": "Día Mundial del Agua",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2029-03-23",
@@ -3540,32 +2980,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-04-06",
-    "name": "Día Internacional del Deporte para el Desarrollo y la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-04-07",
-    "name": "Día Mundial de la Salud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-04-08",
     "name": "Día Internacional del Pueblo Gitano",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-04-22",
-    "name": "Día Internacional de la Madre Tierra",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3604,6 +3020,22 @@
     "isReligious": false
   },
   {
+    "date": "2029-04-28",
+    "name": "Día Mundial del Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота апреля"
+    }
+  },
+  {
     "date": "2029-05-02",
     "name": "Día de la Comunidad de Madrid",
     "isPublic": false,
@@ -3612,16 +3044,16 @@
     "isReligious": false
   },
   {
-    "date": "2029-05-03",
-    "name": "Día Mundial de la Libertad de Prensa",
+    "date": "2029-05-04",
+    "name": "Día Internacional de los Bomberos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2029-05-04",
-    "name": "Día Internacional de los Bomberos",
+    "date": "2029-05-05",
+    "name": "Día Internacional de la Matrona",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3654,14 +3086,6 @@
   {
     "date": "2029-05-13",
     "name": "Día de la Fundación de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-05-15",
-    "name": "Día Internacional de las Familias",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3711,14 +3135,6 @@
       "type": "complex",
       "description": "Суббота, ближайшая к 30 мая"
     }
-  },
-  {
-    "date": "2029-06-05",
-    "name": "Día Mundial del Medio Ambiente",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2029-06-06",
@@ -3798,14 +3214,6 @@
     }
   },
   {
-    "date": "2029-06-23",
-    "name": "Día de las Naciones Unidas para el Servicio Público",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-06-27",
     "name": "Día de Homenaje a las Víctimas del Terrorismo",
     "isPublic": false,
@@ -3816,6 +3224,14 @@
   {
     "date": "2029-06-28",
     "name": "Día Nacional del Orgullo LGTBI+",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-10",
+    "name": "Día del Transportista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3854,14 +3270,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-08-12",
-    "name": "Día Internacional de la Juventud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-09-02",
     "name": "Día de Ceuta",
     "isPublic": false,
@@ -3871,19 +3279,11 @@
   },
   {
     "date": "2029-09-08",
-    "name": "Día Mundial de los Primeros Auxilios",
+    "name": "Día Mundial de la Fisioterapia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
   },
   {
     "date": "2029-09-08",
@@ -3918,14 +3318,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-09-21",
-    "name": "Día Internacional de la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-09-25",
     "name": "Día Mundial del Farmacéutico",
     "isPublic": false,
@@ -3942,36 +3334,12 @@
     "isReligious": false
   },
   {
-    "date": "2029-09-27",
-    "name": "Día Mundial del Turismo",
+    "date": "2029-09-29",
+    "name": "Día de la Policía Local",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-10-01",
-    "name": "Día Internacional de las Personas de Edad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-01",
-    "name": "Día Mundial de la Arquitectura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 10,
-      "weekday": 0,
-      "occurrence": 1,
-      "description": "Первый понедельник октября"
-    }
   },
   {
     "date": "2029-10-01",
@@ -4015,14 +3383,6 @@
   },
   {
     "date": "2029-10-09",
-    "name": "Día Mundial del Correo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-09",
     "name": "Día de la Comunitat Valenciana",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -4030,24 +3390,24 @@
     "isReligious": false
   },
   {
-    "date": "2029-10-10",
-    "name": "Día Mundial de la Salud Mental",
+    "date": "2029-10-09",
+    "name": "Día de la Hostelería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": 2,
+      "description": "Второй вторник октября"
+    }
   },
   {
     "date": "2029-10-12",
     "name": "Día de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-15",
-    "name": "Día Internacional de las Mujeres Rurales",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4063,12 +3423,12 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября переносится на неделю)"
+      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября +7 дней)"
     }
   },
   {
     "date": "2029-10-16",
-    "name": "Día Mundial de la Alimentación",
+    "name": "Día Mundial del Pan",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4083,8 +3443,16 @@
     "isReligious": false
   },
   {
-    "date": "2029-10-24",
-    "name": "Día de las Naciones Unidas",
+    "date": "2029-10-25",
+    "name": "Día del Comercio Local (Comunitat Valenciana)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-28",
+    "name": "Día del Ferrocarril",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4115,8 +3483,16 @@
     "isReligious": false
   },
   {
+    "date": "2029-11-15",
+    "name": "Día de la Química",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-11-16",
-    "name": "Día Internacional del Patrimonio Mundial",
+    "name": "Día del Flamenco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4131,40 +3507,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-11-18",
-    "name": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tráfico",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2029-11-19",
-    "name": "Día Internacional del Hombre",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-11-20",
     "name": "Día Universal del Niño",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-11-21",
-    "name": "Día Mundial de la Televisión",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4187,22 +3531,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-12-01",
-    "name": "Día Mundial de la Lucha contra el Sida",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-12-03",
-    "name": "Día Internacional de las Personas con Discapacidad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-12-03",
     "name": "Día de Navarra",
     "isPublic": false,
@@ -4211,16 +3539,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-12-05",
-    "name": "Día Internacional de los Voluntarios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-12-10",
-    "name": "Día de los Derechos Humanos",
+    "date": "2029-12-04",
+    "name": "Día de la Minería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4235,8 +3555,16 @@
     "isReligious": false
   },
   {
-    "date": "2030-01-26",
-    "name": "Día Internacional de la Aduana",
+    "date": "2030-01-13",
+    "name": "Aniversario de la Policía Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-25",
+    "name": "Día del Biólogo",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4267,32 +3595,16 @@
     "isReligious": false
   },
   {
-    "date": "2030-02-11",
-    "name": "Día Internacional de la Mujer y la Niña en la Ciencia",
+    "date": "2030-02-09",
+    "name": "Día del Dentista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-02-12",
-    "name": "Día de Internet Segura (Safer Internet Day)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2030-02-13",
-    "name": "Día Mundial de la Radio",
+    "date": "2030-02-24",
+    "name": "Día de la Psicología",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4315,8 +3627,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-03-01",
-    "name": "Día Mundial de la Protección Civil",
+    "date": "2030-03-04",
+    "name": "Día Mundial de la Ingeniería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4347,28 +3659,20 @@
     "isReligious": false
   },
   {
-    "date": "2030-03-21",
-    "name": "Día Internacional de los Bosques",
+    "date": "2030-03-19",
+    "name": "Día Mundial del Trabajo Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-03-21",
-    "name": "Día Mundial de la Poesía",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-03-22",
-    "name": "Día Mundial del Agua",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2030-03-23",
@@ -4387,32 +3691,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-04-06",
-    "name": "Día Internacional del Deporte para el Desarrollo y la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-04-07",
-    "name": "Día Mundial de la Salud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-04-08",
     "name": "Día Internacional del Pueblo Gitano",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-04-22",
-    "name": "Día Internacional de la Madre Tierra",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4443,6 +3723,22 @@
     "isReligious": false
   },
   {
+    "date": "2030-04-27",
+    "name": "Día Mundial del Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота апреля"
+    }
+  },
+  {
     "date": "2030-04-28",
     "name": "Día Mundial de la Seguridad y la Salud en el Trabajo",
     "isPublic": false,
@@ -4459,16 +3755,16 @@
     "isReligious": false
   },
   {
-    "date": "2030-05-03",
-    "name": "Día Mundial de la Libertad de Prensa",
+    "date": "2030-05-04",
+    "name": "Día Internacional de los Bomberos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-05-04",
-    "name": "Día Internacional de los Bomberos",
+    "date": "2030-05-05",
+    "name": "Día Internacional de la Matrona",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4501,14 +3797,6 @@
   {
     "date": "2030-05-13",
     "name": "Día de la Fundación de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-05-15",
-    "name": "Día Internacional de las Familias",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4558,14 +3846,6 @@
       "type": "complex",
       "description": "Суббота, ближайшая к 30 мая"
     }
-  },
-  {
-    "date": "2030-06-05",
-    "name": "Día Mundial del Medio Ambiente",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2030-06-05",
@@ -4645,14 +3925,6 @@
     }
   },
   {
-    "date": "2030-06-23",
-    "name": "Día de las Naciones Unidas para el Servicio Público",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-06-27",
     "name": "Día de Homenaje a las Víctimas del Terrorismo",
     "isPublic": false,
@@ -4663,6 +3935,14 @@
   {
     "date": "2030-06-28",
     "name": "Día Nacional del Orgullo LGTBI+",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-10",
+    "name": "Día del Transportista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4701,16 +3981,16 @@
     "isReligious": false
   },
   {
-    "date": "2030-08-12",
-    "name": "Día Internacional de la Juventud",
+    "date": "2030-09-02",
+    "name": "Día de Ceuta",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-09-02",
-    "name": "Día de Ceuta",
+    "date": "2030-09-08",
+    "name": "Día Mundial de la Fisioterapia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4741,32 +4021,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-09-14",
-    "name": "Día Mundial de los Primeros Auxilios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2030-09-17",
     "name": "Día de Melilla",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-09-21",
-    "name": "Día Internacional de la Paz",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4789,16 +4045,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-09-27",
-    "name": "Día Mundial del Turismo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-10-01",
-    "name": "Día Internacional de las Personas de Edad",
+    "date": "2030-09-29",
+    "name": "Día de la Policía Local",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4830,22 +4078,6 @@
   },
   {
     "date": "2030-10-07",
-    "name": "Día Mundial de la Arquitectura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 10,
-      "weekday": 0,
-      "occurrence": 1,
-      "description": "Первый понедельник октября"
-    }
-  },
-  {
-    "date": "2030-10-07",
     "name": "Día de la Educación Financiera",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -4861,24 +4093,24 @@
     }
   },
   {
-    "date": "2030-10-09",
-    "name": "Día Mundial del Correo",
+    "date": "2030-10-08",
+    "name": "Día de la Hostelería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": 2,
+      "description": "Второй вторник октября"
+    }
   },
   {
     "date": "2030-10-09",
     "name": "Día de la Comunitat Valenciana",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-10-10",
-    "name": "Día Mundial de la Salud Mental",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4902,20 +4134,12 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября переносится на неделю)"
+      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября +7 дней)"
     }
   },
   {
-    "date": "2030-10-15",
-    "name": "Día Internacional de las Mujeres Rurales",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-10-16",
-    "name": "Día Mundial de la Alimentación",
+    "name": "Día Mundial del Pan",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4930,8 +4154,16 @@
     "isReligious": false
   },
   {
-    "date": "2030-10-24",
-    "name": "Día de las Naciones Unidas",
+    "date": "2030-10-25",
+    "name": "Día del Comercio Local (Comunitat Valenciana)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-28",
+    "name": "Día del Ferrocarril",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4962,8 +4194,16 @@
     "isReligious": false
   },
   {
+    "date": "2030-11-15",
+    "name": "Día de la Química",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-11-16",
-    "name": "Día Internacional del Patrimonio Mundial",
+    "name": "Día del Flamenco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4978,40 +4218,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-11-17",
-    "name": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tráfico",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2030-11-19",
-    "name": "Día Internacional del Hombre",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-11-20",
     "name": "Día Universal del Niño",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-11-21",
-    "name": "Día Mundial de la Televisión",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5034,22 +4242,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-12-01",
-    "name": "Día Mundial de la Lucha contra el Sida",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-12-03",
-    "name": "Día Internacional de las Personas con Discapacidad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-12-03",
     "name": "Día de Navarra",
     "isPublic": false,
@@ -5058,16 +4250,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-12-05",
-    "name": "Día Internacional de los Voluntarios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-12-10",
-    "name": "Día de los Derechos Humanos",
+    "date": "2030-12-04",
+    "name": "Día de la Minería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5082,8 +4266,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-01-26",
-    "name": "Día Internacional de la Aduana",
+    "date": "2031-01-13",
+    "name": "Aniversario de la Policía Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-25",
+    "name": "Día del Biólogo",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5114,32 +4306,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-02-11",
-    "name": "Día Internacional de la Mujer y la Niña en la Ciencia",
+    "date": "2031-02-09",
+    "name": "Día del Dentista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2031-02-11",
-    "name": "Día de Internet Segura (Safer Internet Day)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2031-02-13",
-    "name": "Día Mundial de la Radio",
+    "date": "2031-02-24",
+    "name": "Día de la Psicología",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5162,8 +4338,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-03-01",
-    "name": "Día Mundial de la Protección Civil",
+    "date": "2031-03-04",
+    "name": "Día Mundial de la Ingeniería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5194,28 +4370,20 @@
     "isReligious": false
   },
   {
-    "date": "2031-03-21",
-    "name": "Día Internacional de los Bosques",
+    "date": "2031-03-18",
+    "name": "Día Mundial del Trabajo Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-03-21",
-    "name": "Día Mundial de la Poesía",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-03-22",
-    "name": "Día Mundial del Agua",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2031-03-23",
@@ -5234,32 +4402,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-04-06",
-    "name": "Día Internacional del Deporte para el Desarrollo y la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-04-07",
-    "name": "Día Mundial de la Salud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-04-08",
     "name": "Día Internacional del Pueblo Gitano",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-04-22",
-    "name": "Día Internacional de la Madre Tierra",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5290,6 +4434,22 @@
     "isReligious": false
   },
   {
+    "date": "2031-04-26",
+    "name": "Día Mundial del Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота апреля"
+    }
+  },
+  {
     "date": "2031-04-28",
     "name": "Día Mundial de la Seguridad y la Salud en el Trabajo",
     "isPublic": false,
@@ -5306,16 +4466,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-05-03",
-    "name": "Día Mundial de la Libertad de Prensa",
+    "date": "2031-05-04",
+    "name": "Día Internacional de los Bomberos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2031-05-04",
-    "name": "Día Internacional de los Bomberos",
+    "date": "2031-05-05",
+    "name": "Día Internacional de la Matrona",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5348,14 +4508,6 @@
   {
     "date": "2031-05-13",
     "name": "Día de la Fundación de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-05-15",
-    "name": "Día Internacional de las Familias",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5423,14 +4575,6 @@
     }
   },
   {
-    "date": "2031-06-05",
-    "name": "Día Mundial del Medio Ambiente",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-06-09",
     "name": "Día Internacional de los Archivos",
     "isPublic": false,
@@ -5492,14 +4636,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-06-23",
-    "name": "Día de las Naciones Unidas para el Servicio Público",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-06-27",
     "name": "Día de Homenaje a las Víctimas del Terrorismo",
     "isPublic": false,
@@ -5510,6 +4646,14 @@
   {
     "date": "2031-06-28",
     "name": "Día Nacional del Orgullo LGTBI+",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-10",
+    "name": "Día del Transportista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5548,16 +4692,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-08-12",
-    "name": "Día Internacional de la Juventud",
+    "date": "2031-09-02",
+    "name": "Día de Ceuta",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2031-09-02",
-    "name": "Día de Ceuta",
+    "date": "2031-09-08",
+    "name": "Día Mundial de la Fisioterapia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5588,32 +4732,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-09-13",
-    "name": "Día Mundial de los Primeros Auxilios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2031-09-17",
     "name": "Día de Melilla",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-09-21",
-    "name": "Día Internacional de la Paz",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5636,16 +4756,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-09-27",
-    "name": "Día Mundial del Turismo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-01",
-    "name": "Día Internacional de las Personas de Edad",
+    "date": "2031-09-29",
+    "name": "Día de la Policía Local",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5666,22 +4778,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2031-10-06",
-    "name": "Día Mundial de la Arquitectura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 10,
-      "weekday": 0,
-      "occurrence": 1,
-      "description": "Первый понедельник октября"
-    }
   },
   {
     "date": "2031-10-06",
@@ -5709,23 +4805,7 @@
   },
   {
     "date": "2031-10-09",
-    "name": "Día Mundial del Correo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-09",
     "name": "Día de la Comunitat Valenciana",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-10",
-    "name": "Día Mundial de la Salud Mental",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5749,20 +4829,28 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября переносится на неделю)"
+      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября +7 дней)"
     }
   },
   {
-    "date": "2031-10-15",
-    "name": "Día Internacional de las Mujeres Rurales",
+    "date": "2031-10-14",
+    "name": "Día de la Hostelería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": 2,
+      "description": "Второй вторник октября"
+    }
   },
   {
     "date": "2031-10-16",
-    "name": "Día Mundial de la Alimentación",
+    "name": "Día Mundial del Pan",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5777,8 +4865,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-10-24",
-    "name": "Día de las Naciones Unidas",
+    "date": "2031-10-25",
+    "name": "Día del Comercio Local (Comunitat Valenciana)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-28",
+    "name": "Día del Ferrocarril",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5809,8 +4905,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-11-16",
-    "name": "Día Internacional del Patrimonio Mundial",
+    "date": "2031-11-15",
+    "name": "Día de la Química",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5818,19 +4914,11 @@
   },
   {
     "date": "2031-11-16",
-    "name": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tráfico",
+    "name": "Día del Flamenco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
+    "isReligious": false
   },
   {
     "date": "2031-11-17",
@@ -5841,24 +4929,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-11-19",
-    "name": "Día Internacional del Hombre",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-11-20",
     "name": "Día Universal del Niño",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-11-21",
-    "name": "Día Mundial de la Televisión",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5881,22 +4953,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-12-01",
-    "name": "Día Mundial de la Lucha contra el Sida",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-12-03",
-    "name": "Día Internacional de las Personas con Discapacidad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-12-03",
     "name": "Día de Navarra",
     "isPublic": false,
@@ -5905,16 +4961,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-12-05",
-    "name": "Día Internacional de los Voluntarios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-12-10",
-    "name": "Día de los Derechos Humanos",
+    "date": "2031-12-04",
+    "name": "Día de la Minería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5929,8 +4977,16 @@
     "isReligious": false
   },
   {
-    "date": "2032-01-26",
-    "name": "Día Internacional de la Aduana",
+    "date": "2032-01-13",
+    "name": "Aniversario de la Policía Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-25",
+    "name": "Día del Biólogo",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5961,32 +5017,16 @@
     "isReligious": false
   },
   {
-    "date": "2032-02-10",
-    "name": "Día de Internet Segura (Safer Internet Day)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2032-02-11",
-    "name": "Día Internacional de la Mujer y la Niña en la Ciencia",
+    "date": "2032-02-09",
+    "name": "Día del Dentista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2032-02-13",
-    "name": "Día Mundial de la Radio",
+    "date": "2032-02-24",
+    "name": "Día de la Psicología",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6009,8 +5049,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-03-01",
-    "name": "Día Mundial de la Protección Civil",
+    "date": "2032-03-04",
+    "name": "Día Mundial de la Ingeniería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6041,28 +5081,20 @@
     "isReligious": false
   },
   {
-    "date": "2032-03-21",
-    "name": "Día Internacional de los Bosques",
+    "date": "2032-03-16",
+    "name": "Día Mundial del Trabajo Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-03-21",
-    "name": "Día Mundial de la Poesía",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-03-22",
-    "name": "Día Mundial del Agua",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2032-03-23",
@@ -6081,32 +5113,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-04-06",
-    "name": "Día Internacional del Deporte para el Desarrollo y la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-04-07",
-    "name": "Día Mundial de la Salud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-04-08",
     "name": "Día Internacional del Pueblo Gitano",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-04-22",
-    "name": "Día Internacional de la Madre Tierra",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6137,6 +5145,22 @@
     "isReligious": false
   },
   {
+    "date": "2032-04-24",
+    "name": "Día Mundial del Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота апреля"
+    }
+  },
+  {
     "date": "2032-04-28",
     "name": "Día Mundial de la Seguridad y la Salud en el Trabajo",
     "isPublic": false,
@@ -6153,16 +5177,16 @@
     "isReligious": false
   },
   {
-    "date": "2032-05-03",
-    "name": "Día Mundial de la Libertad de Prensa",
+    "date": "2032-05-04",
+    "name": "Día Internacional de los Bomberos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2032-05-04",
-    "name": "Día Internacional de los Bomberos",
+    "date": "2032-05-05",
+    "name": "Día Internacional de la Matrona",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6195,14 +5219,6 @@
   {
     "date": "2032-05-13",
     "name": "Día de la Fundación de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-15",
-    "name": "Día Internacional de las Familias",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6270,14 +5286,6 @@
     }
   },
   {
-    "date": "2032-06-05",
-    "name": "Día Mundial del Medio Ambiente",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-06-09",
     "name": "Día Internacional de los Archivos",
     "isPublic": false,
@@ -6339,14 +5347,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-06-23",
-    "name": "Día de las Naciones Unidas para el Servicio Público",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-06-27",
     "name": "Día de Homenaje a las Víctimas del Terrorismo",
     "isPublic": false,
@@ -6357,6 +5357,14 @@
   {
     "date": "2032-06-28",
     "name": "Día Nacional del Orgullo LGTBI+",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-10",
+    "name": "Día del Transportista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6395,16 +5403,16 @@
     "isReligious": false
   },
   {
-    "date": "2032-08-12",
-    "name": "Día Internacional de la Juventud",
+    "date": "2032-09-02",
+    "name": "Día de Ceuta",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2032-09-02",
-    "name": "Día de Ceuta",
+    "date": "2032-09-08",
+    "name": "Día Mundial de la Fisioterapia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6435,32 +5443,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-09-11",
-    "name": "Día Mundial de los Primeros Auxilios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2032-09-17",
     "name": "Día de Melilla",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-09-21",
-    "name": "Día Internacional de la Paz",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6483,16 +5467,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-09-27",
-    "name": "Día Mundial del Turismo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-01",
-    "name": "Día Internacional de las Personas de Edad",
+    "date": "2032-09-29",
+    "name": "Día de la Policía Local",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6505,22 +5481,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2032-10-04",
-    "name": "Día Mundial de la Arquitectura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 10,
-      "weekday": 0,
-      "occurrence": 1,
-      "description": "Первый понедельник октября"
-    }
   },
   {
     "date": "2032-10-04",
@@ -6556,23 +5516,7 @@
   },
   {
     "date": "2032-10-09",
-    "name": "Día Mundial del Correo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-09",
     "name": "Día de la Comunitat Valenciana",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-10",
-    "name": "Día Mundial de la Salud Mental",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6587,16 +5531,24 @@
     "isReligious": false
   },
   {
-    "date": "2032-10-15",
-    "name": "Día Internacional de las Mujeres Rurales",
+    "date": "2032-10-12",
+    "name": "Día de la Hostelería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": 2,
+      "description": "Второй вторник октября"
+    }
   },
   {
     "date": "2032-10-16",
-    "name": "Día Mundial de la Alimentación",
+    "name": "Día Mundial del Pan",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6612,7 +5564,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября переносится на неделю)"
+      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября +7 дней)"
     }
   },
   {
@@ -6624,8 +5576,16 @@
     "isReligious": false
   },
   {
-    "date": "2032-10-24",
-    "name": "Día de las Naciones Unidas",
+    "date": "2032-10-25",
+    "name": "Día del Comercio Local (Comunitat Valenciana)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-28",
+    "name": "Día del Ferrocarril",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6656,8 +5616,16 @@
     "isReligious": false
   },
   {
+    "date": "2032-11-15",
+    "name": "Día de la Química",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-11-16",
-    "name": "Día Internacional del Patrimonio Mundial",
+    "name": "Día del Flamenco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6672,44 +5640,12 @@
     "isReligious": false
   },
   {
-    "date": "2032-11-19",
-    "name": "Día Internacional del Hombre",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-11-20",
     "name": "Día Universal del Niño",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2032-11-21",
-    "name": "Día Mundial de la Televisión",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-11-21",
-    "name": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tráfico",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
   },
   {
     "date": "2032-11-25",
@@ -6728,22 +5664,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-12-01",
-    "name": "Día Mundial de la Lucha contra el Sida",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-12-03",
-    "name": "Día Internacional de las Personas con Discapacidad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-12-03",
     "name": "Día de Navarra",
     "isPublic": false,
@@ -6752,16 +5672,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-12-05",
-    "name": "Día Internacional de los Voluntarios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-12-10",
-    "name": "Día de los Derechos Humanos",
+    "date": "2032-12-04",
+    "name": "Día de la Minería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6776,8 +5688,16 @@
     "isReligious": false
   },
   {
-    "date": "2033-01-26",
-    "name": "Día Internacional de la Aduana",
+    "date": "2033-01-13",
+    "name": "Aniversario de la Policía Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-01-25",
+    "name": "Día del Biólogo",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6808,32 +5728,16 @@
     "isReligious": false
   },
   {
-    "date": "2033-02-08",
-    "name": "Día de Internet Segura (Safer Internet Day)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2033-02-11",
-    "name": "Día Internacional de la Mujer y la Niña en la Ciencia",
+    "date": "2033-02-09",
+    "name": "Día del Dentista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2033-02-13",
-    "name": "Día Mundial de la Radio",
+    "date": "2033-02-24",
+    "name": "Día de la Psicología",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6856,8 +5760,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-03-01",
-    "name": "Día Mundial de la Protección Civil",
+    "date": "2033-03-04",
+    "name": "Día Mundial de la Ingeniería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6888,28 +5792,20 @@
     "isReligious": false
   },
   {
-    "date": "2033-03-21",
-    "name": "Día Internacional de los Bosques",
+    "date": "2033-03-15",
+    "name": "Día Mundial del Trabajo Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-03-21",
-    "name": "Día Mundial de la Poesía",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-03-22",
-    "name": "Día Mundial del Agua",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2033-03-23",
@@ -6928,32 +5824,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-04-06",
-    "name": "Día Internacional del Deporte para el Desarrollo y la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-04-07",
-    "name": "Día Mundial de la Salud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-04-08",
     "name": "Día Internacional del Pueblo Gitano",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-04-22",
-    "name": "Día Internacional de la Madre Tierra",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6992,6 +5864,22 @@
     "isReligious": false
   },
   {
+    "date": "2033-04-30",
+    "name": "Día Mundial del Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота апреля"
+    }
+  },
+  {
     "date": "2033-05-02",
     "name": "Día de la Comunidad de Madrid",
     "isPublic": false,
@@ -7000,16 +5888,16 @@
     "isReligious": false
   },
   {
-    "date": "2033-05-03",
-    "name": "Día Mundial de la Libertad de Prensa",
+    "date": "2033-05-04",
+    "name": "Día Internacional de los Bomberos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2033-05-04",
-    "name": "Día Internacional de los Bomberos",
+    "date": "2033-05-05",
+    "name": "Día Internacional de la Matrona",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7042,14 +5930,6 @@
   {
     "date": "2033-05-13",
     "name": "Día de la Fundación de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-05-15",
-    "name": "Día Internacional de las Familias",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7117,14 +5997,6 @@
     }
   },
   {
-    "date": "2033-06-05",
-    "name": "Día Mundial del Medio Ambiente",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-06-09",
     "name": "Día Internacional de los Archivos",
     "isPublic": false,
@@ -7186,14 +6058,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-06-23",
-    "name": "Día de las Naciones Unidas para el Servicio Público",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-06-27",
     "name": "Día de Homenaje a las Víctimas del Terrorismo",
     "isPublic": false,
@@ -7204,6 +6068,14 @@
   {
     "date": "2033-06-28",
     "name": "Día Nacional del Orgullo LGTBI+",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-10",
+    "name": "Día del Transportista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7242,16 +6114,16 @@
     "isReligious": false
   },
   {
-    "date": "2033-08-12",
-    "name": "Día Internacional de la Juventud",
+    "date": "2033-09-02",
+    "name": "Día de Ceuta",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2033-09-02",
-    "name": "Día de Ceuta",
+    "date": "2033-09-08",
+    "name": "Día Mundial de la Fisioterapia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7274,22 +6146,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-09-10",
-    "name": "Día Mundial de los Primeros Auxilios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2033-09-11",
     "name": "Diada Nacional de Catalunya",
     "isPublic": false,
@@ -7300,14 +6156,6 @@
   {
     "date": "2033-09-17",
     "name": "Día de Melilla",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-09-21",
-    "name": "Día Internacional de la Paz",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7330,16 +6178,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-09-27",
-    "name": "Día Mundial del Turismo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-01",
-    "name": "Día Internacional de las Personas de Edad",
+    "date": "2033-09-29",
+    "name": "Día de la Policía Local",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7352,22 +6192,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2033-10-03",
-    "name": "Día Mundial de la Arquitectura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 10,
-      "weekday": 0,
-      "occurrence": 1,
-      "description": "Первый понедельник октября"
-    }
   },
   {
     "date": "2033-10-03",
@@ -7403,14 +6227,6 @@
   },
   {
     "date": "2033-10-09",
-    "name": "Día Mundial del Correo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-09",
     "name": "Día de la Comunitat Valenciana",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -7418,12 +6234,20 @@
     "isReligious": false
   },
   {
-    "date": "2033-10-10",
-    "name": "Día Mundial de la Salud Mental",
+    "date": "2033-10-11",
+    "name": "Día de la Hostelería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": 2,
+      "description": "Второй вторник октября"
+    }
   },
   {
     "date": "2033-10-12",
@@ -7434,16 +6258,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-10-15",
-    "name": "Día Internacional de las Mujeres Rurales",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-10-16",
-    "name": "Día Mundial de la Alimentación",
+    "name": "Día Mundial del Pan",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7459,7 +6275,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября переносится на неделю)"
+      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября +7 дней)"
     }
   },
   {
@@ -7471,8 +6287,16 @@
     "isReligious": false
   },
   {
-    "date": "2033-10-24",
-    "name": "Día de las Naciones Unidas",
+    "date": "2033-10-25",
+    "name": "Día del Comercio Local (Comunitat Valenciana)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-28",
+    "name": "Día del Ferrocarril",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7503,8 +6327,16 @@
     "isReligious": false
   },
   {
+    "date": "2033-11-15",
+    "name": "Día de la Química",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-11-16",
-    "name": "Día Internacional del Patrimonio Mundial",
+    "name": "Día del Flamenco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7519,40 +6351,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-11-19",
-    "name": "Día Internacional del Hombre",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-11-20",
-    "name": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tráfico",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
     "date": "2033-11-20",
     "name": "Día Universal del Niño",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-11-21",
-    "name": "Día Mundial de la Televisión",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7575,22 +6375,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-12-01",
-    "name": "Día Mundial de la Lucha contra el Sida",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-03",
-    "name": "Día Internacional de las Personas con Discapacidad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-12-03",
     "name": "Día de Navarra",
     "isPublic": false,
@@ -7599,16 +6383,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-12-05",
-    "name": "Día Internacional de los Voluntarios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-10",
-    "name": "Día de los Derechos Humanos",
+    "date": "2033-12-04",
+    "name": "Día de la Minería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7623,8 +6399,16 @@
     "isReligious": false
   },
   {
-    "date": "2034-01-26",
-    "name": "Día Internacional de la Aduana",
+    "date": "2034-01-13",
+    "name": "Aniversario de la Policía Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-01-25",
+    "name": "Día del Biólogo",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7655,36 +6439,20 @@
     "isReligious": false
   },
   {
-    "date": "2034-02-11",
-    "name": "Día Internacional de la Mujer y la Niña en la Ciencia",
+    "date": "2034-02-09",
+    "name": "Día del Dentista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2034-02-13",
-    "name": "Día Mundial de la Radio",
+    "date": "2034-02-24",
+    "name": "Día de la Psicología",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2034-02-14",
-    "name": "Día de Internet Segura (Safer Internet Day)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
   },
   {
     "date": "2034-02-28",
@@ -7703,8 +6471,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-03-01",
-    "name": "Día Mundial de la Protección Civil",
+    "date": "2034-03-04",
+    "name": "Día Mundial de la Ingeniería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7736,27 +6504,19 @@
   },
   {
     "date": "2034-03-21",
-    "name": "Día Internacional de los Bosques",
+    "name": "Día Mundial del Trabajo Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-03-21",
-    "name": "Día Mundial de la Poesía",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-03-22",
-    "name": "Día Mundial del Agua",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2034-03-23",
@@ -7775,32 +6535,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-04-06",
-    "name": "Día Internacional del Deporte para el Desarrollo y la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-04-07",
-    "name": "Día Mundial de la Salud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-04-08",
     "name": "Día Internacional del Pueblo Gitano",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-04-22",
-    "name": "Día Internacional de la Madre Tierra",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7839,6 +6575,22 @@
     "isReligious": false
   },
   {
+    "date": "2034-04-29",
+    "name": "Día Mundial del Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота апреля"
+    }
+  },
+  {
     "date": "2034-05-02",
     "name": "Día de la Comunidad de Madrid",
     "isPublic": false,
@@ -7847,16 +6599,16 @@
     "isReligious": false
   },
   {
-    "date": "2034-05-03",
-    "name": "Día Mundial de la Libertad de Prensa",
+    "date": "2034-05-04",
+    "name": "Día Internacional de los Bomberos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2034-05-04",
-    "name": "Día Internacional de los Bomberos",
+    "date": "2034-05-05",
+    "name": "Día Internacional de la Matrona",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7889,14 +6641,6 @@
   {
     "date": "2034-05-13",
     "name": "Día de la Fundación de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-05-15",
-    "name": "Día Internacional de las Familias",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7942,14 +6686,6 @@
   {
     "date": "2034-05-31",
     "name": "Día de Castilla-La Mancha",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-06-05",
-    "name": "Día Mundial del Medio Ambiente",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8020,14 +6756,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-06-23",
-    "name": "Día de las Naciones Unidas para el Servicio Público",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-06-24",
     "name": "Día E (Día del Español)",
     "isPublic": false,
@@ -8051,6 +6779,14 @@
   {
     "date": "2034-06-28",
     "name": "Día Nacional del Orgullo LGTBI+",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-10",
+    "name": "Día del Transportista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8089,16 +6825,16 @@
     "isReligious": false
   },
   {
-    "date": "2034-08-12",
-    "name": "Día Internacional de la Juventud",
+    "date": "2034-09-02",
+    "name": "Día de Ceuta",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2034-09-02",
-    "name": "Día de Ceuta",
+    "date": "2034-09-08",
+    "name": "Día Mundial de la Fisioterapia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8121,22 +6857,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-09-09",
-    "name": "Día Mundial de los Primeros Auxilios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2034-09-11",
     "name": "Diada Nacional de Catalunya",
     "isPublic": false,
@@ -8147,14 +6867,6 @@
   {
     "date": "2034-09-17",
     "name": "Día de Melilla",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-09-21",
-    "name": "Día Internacional de la Paz",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8177,36 +6889,12 @@
     "isReligious": false
   },
   {
-    "date": "2034-09-27",
-    "name": "Día Mundial del Turismo",
+    "date": "2034-09-29",
+    "name": "Día de la Policía Local",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2034-10-01",
-    "name": "Día Internacional de las Personas de Edad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-10-02",
-    "name": "Día Mundial de la Arquitectura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 10,
-      "weekday": 0,
-      "occurrence": 1,
-      "description": "Первый понедельник октября"
-    }
   },
   {
     "date": "2034-10-02",
@@ -8250,14 +6938,6 @@
   },
   {
     "date": "2034-10-09",
-    "name": "Día Mundial del Correo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-10-09",
     "name": "Día de la Comunitat Valenciana",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -8266,11 +6946,19 @@
   },
   {
     "date": "2034-10-10",
-    "name": "Día Mundial de la Salud Mental",
+    "name": "Día de la Hostelería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": 2,
+      "description": "Второй вторник октября"
+    }
   },
   {
     "date": "2034-10-12",
@@ -8281,16 +6969,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-10-15",
-    "name": "Día Internacional de las Mujeres Rurales",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-10-16",
-    "name": "Día Mundial de la Alimentación",
+    "name": "Día Mundial del Pan",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8306,7 +6986,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября переносится на неделю)"
+      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября +7 дней)"
     }
   },
   {
@@ -8318,8 +6998,16 @@
     "isReligious": false
   },
   {
-    "date": "2034-10-24",
-    "name": "Día de las Naciones Unidas",
+    "date": "2034-10-25",
+    "name": "Día del Comercio Local (Comunitat Valenciana)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-28",
+    "name": "Día del Ferrocarril",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8350,8 +7038,16 @@
     "isReligious": false
   },
   {
+    "date": "2034-11-15",
+    "name": "Día de la Química",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-11-16",
-    "name": "Día Internacional del Patrimonio Mundial",
+    "name": "Día del Flamenco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8366,40 +7062,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-11-19",
-    "name": "Día Internacional del Hombre",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-11-19",
-    "name": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tráfico",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
     "date": "2034-11-20",
     "name": "Día Universal del Niño",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-11-21",
-    "name": "Día Mundial de la Televisión",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8422,22 +7086,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-12-01",
-    "name": "Día Mundial de la Lucha contra el Sida",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-12-03",
-    "name": "Día Internacional de las Personas con Discapacidad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-12-03",
     "name": "Día de Navarra",
     "isPublic": false,
@@ -8446,16 +7094,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-12-05",
-    "name": "Día Internacional de los Voluntarios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-12-10",
-    "name": "Día de los Derechos Humanos",
+    "date": "2034-12-04",
+    "name": "Día de la Minería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8470,8 +7110,16 @@
     "isReligious": false
   },
   {
-    "date": "2035-01-26",
-    "name": "Día Internacional de la Aduana",
+    "date": "2035-01-13",
+    "name": "Aniversario de la Policía Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-01-25",
+    "name": "Día del Biólogo",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8502,36 +7150,20 @@
     "isReligious": false
   },
   {
-    "date": "2035-02-11",
-    "name": "Día Internacional de la Mujer y la Niña en la Ciencia",
+    "date": "2035-02-09",
+    "name": "Día del Dentista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2035-02-13",
-    "name": "Día Mundial de la Radio",
+    "date": "2035-02-24",
+    "name": "Día de la Psicología",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2035-02-13",
-    "name": "Día de Internet Segura (Safer Internet Day)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
   },
   {
     "date": "2035-02-28",
@@ -8550,8 +7182,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-03-01",
-    "name": "Día Mundial de la Protección Civil",
+    "date": "2035-03-04",
+    "name": "Día Mundial de la Ingeniería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8582,28 +7214,20 @@
     "isReligious": false
   },
   {
-    "date": "2035-03-21",
-    "name": "Día Internacional de los Bosques",
+    "date": "2035-03-20",
+    "name": "Día Mundial del Trabajo Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-03-21",
-    "name": "Día Mundial de la Poesía",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-03-22",
-    "name": "Día Mundial del Agua",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2035-03-23",
@@ -8622,32 +7246,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-04-06",
-    "name": "Día Internacional del Deporte para el Desarrollo y la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-04-07",
-    "name": "Día Mundial de la Salud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-04-08",
     "name": "Día Internacional del Pueblo Gitano",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-04-22",
-    "name": "Día Internacional de la Madre Tierra",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8686,6 +7286,22 @@
     "isReligious": false
   },
   {
+    "date": "2035-04-28",
+    "name": "Día Mundial del Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота апреля"
+    }
+  },
+  {
     "date": "2035-05-02",
     "name": "Día de la Comunidad de Madrid",
     "isPublic": false,
@@ -8694,16 +7310,16 @@
     "isReligious": false
   },
   {
-    "date": "2035-05-03",
-    "name": "Día Mundial de la Libertad de Prensa",
+    "date": "2035-05-04",
+    "name": "Día Internacional de los Bomberos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2035-05-04",
-    "name": "Día Internacional de los Bomberos",
+    "date": "2035-05-05",
+    "name": "Día Internacional de la Matrona",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8736,14 +7352,6 @@
   {
     "date": "2035-05-13",
     "name": "Día de la Fundación de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-05-15",
-    "name": "Día Internacional de las Familias",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8793,14 +7401,6 @@
       "type": "complex",
       "description": "Суббота, ближайшая к 30 мая"
     }
-  },
-  {
-    "date": "2035-06-05",
-    "name": "Día Mundial del Medio Ambiente",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2035-06-06",
@@ -8880,14 +7480,6 @@
     }
   },
   {
-    "date": "2035-06-23",
-    "name": "Día de las Naciones Unidas para el Servicio Público",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-06-27",
     "name": "Día de Homenaje a las Víctimas del Terrorismo",
     "isPublic": false,
@@ -8898,6 +7490,14 @@
   {
     "date": "2035-06-28",
     "name": "Día Nacional del Orgullo LGTBI+",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-10",
+    "name": "Día del Transportista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8936,14 +7536,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-08-12",
-    "name": "Día Internacional de la Juventud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-09-02",
     "name": "Día de Ceuta",
     "isPublic": false,
@@ -8953,19 +7545,11 @@
   },
   {
     "date": "2035-09-08",
-    "name": "Día Mundial de los Primeros Auxilios",
+    "name": "Día Mundial de la Fisioterapia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
   },
   {
     "date": "2035-09-08",
@@ -9000,14 +7584,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-09-21",
-    "name": "Día Internacional de la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-09-25",
     "name": "Día Mundial del Farmacéutico",
     "isPublic": false,
@@ -9024,36 +7600,12 @@
     "isReligious": false
   },
   {
-    "date": "2035-09-27",
-    "name": "Día Mundial del Turismo",
+    "date": "2035-09-29",
+    "name": "Día de la Policía Local",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2035-10-01",
-    "name": "Día Internacional de las Personas de Edad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-01",
-    "name": "Día Mundial de la Arquitectura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 10,
-      "weekday": 0,
-      "occurrence": 1,
-      "description": "Первый понедельник октября"
-    }
   },
   {
     "date": "2035-10-01",
@@ -9097,14 +7649,6 @@
   },
   {
     "date": "2035-10-09",
-    "name": "Día Mundial del Correo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-09",
     "name": "Día de la Comunitat Valenciana",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -9112,24 +7656,24 @@
     "isReligious": false
   },
   {
-    "date": "2035-10-10",
-    "name": "Día Mundial de la Salud Mental",
+    "date": "2035-10-09",
+    "name": "Día de la Hostelería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": 2,
+      "description": "Второй вторник октября"
+    }
   },
   {
     "date": "2035-10-12",
     "name": "Día de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-15",
-    "name": "Día Internacional de las Mujeres Rurales",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9145,12 +7689,12 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября переносится на неделю)"
+      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября +7 дней)"
     }
   },
   {
     "date": "2035-10-16",
-    "name": "Día Mundial de la Alimentación",
+    "name": "Día Mundial del Pan",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9165,8 +7709,16 @@
     "isReligious": false
   },
   {
-    "date": "2035-10-24",
-    "name": "Día de las Naciones Unidas",
+    "date": "2035-10-25",
+    "name": "Día del Comercio Local (Comunitat Valenciana)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-28",
+    "name": "Día del Ferrocarril",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9197,8 +7749,16 @@
     "isReligious": false
   },
   {
+    "date": "2035-11-15",
+    "name": "Día de la Química",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-11-16",
-    "name": "Día Internacional del Patrimonio Mundial",
+    "name": "Día del Flamenco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9213,40 +7773,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-11-18",
-    "name": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tráfico",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2035-11-19",
-    "name": "Día Internacional del Hombre",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-11-20",
     "name": "Día Universal del Niño",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-11-21",
-    "name": "Día Mundial de la Televisión",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9269,22 +7797,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-12-01",
-    "name": "Día Mundial de la Lucha contra el Sida",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-12-03",
-    "name": "Día Internacional de las Personas con Discapacidad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-12-03",
     "name": "Día de Navarra",
     "isPublic": false,
@@ -9293,16 +7805,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-12-05",
-    "name": "Día Internacional de los Voluntarios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-12-10",
-    "name": "Día de los Derechos Humanos",
+    "date": "2035-12-04",
+    "name": "Día de la Minería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9317,8 +7821,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-01-26",
-    "name": "Día Internacional de la Aduana",
+    "date": "2036-01-13",
+    "name": "Aniversario de la Policía Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-01-25",
+    "name": "Día del Biólogo",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9349,32 +7861,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-02-11",
-    "name": "Día Internacional de la Mujer y la Niña en la Ciencia",
+    "date": "2036-02-09",
+    "name": "Día del Dentista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2036-02-12",
-    "name": "Día de Internet Segura (Safer Internet Day)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2036-02-13",
-    "name": "Día Mundial de la Radio",
+    "date": "2036-02-24",
+    "name": "Día de la Psicología",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9397,8 +7893,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-03-01",
-    "name": "Día Mundial de la Protección Civil",
+    "date": "2036-03-04",
+    "name": "Día Mundial de la Ingeniería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9429,28 +7925,20 @@
     "isReligious": false
   },
   {
-    "date": "2036-03-21",
-    "name": "Día Internacional de los Bosques",
+    "date": "2036-03-18",
+    "name": "Día Mundial del Trabajo Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-03-21",
-    "name": "Día Mundial de la Poesía",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-03-22",
-    "name": "Día Mundial del Agua",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2036-03-23",
@@ -9469,32 +7957,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-04-06",
-    "name": "Día Internacional del Deporte para el Desarrollo y la Paz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-04-07",
-    "name": "Día Mundial de la Salud",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-04-08",
     "name": "Día Internacional del Pueblo Gitano",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-04-22",
-    "name": "Día Internacional de la Madre Tierra",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9525,6 +7989,22 @@
     "isReligious": false
   },
   {
+    "date": "2036-04-26",
+    "name": "Día Mundial del Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 5,
+      "occurrence": -1,
+      "description": "Последняя суббота апреля"
+    }
+  },
+  {
     "date": "2036-04-28",
     "name": "Día Mundial de la Seguridad y la Salud en el Trabajo",
     "isPublic": false,
@@ -9541,16 +8021,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-05-03",
-    "name": "Día Mundial de la Libertad de Prensa",
+    "date": "2036-05-04",
+    "name": "Día Internacional de los Bomberos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2036-05-04",
-    "name": "Día Internacional de los Bomberos",
+    "date": "2036-05-05",
+    "name": "Día Internacional de la Matrona",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9583,14 +8063,6 @@
   {
     "date": "2036-05-13",
     "name": "Día de la Fundación de la Guardia Civil",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-05-15",
-    "name": "Día Internacional de las Familias",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9658,14 +8130,6 @@
     }
   },
   {
-    "date": "2036-06-05",
-    "name": "Día Mundial del Medio Ambiente",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-06-09",
     "name": "Día Internacional de los Archivos",
     "isPublic": false,
@@ -9727,14 +8191,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-06-23",
-    "name": "Día de las Naciones Unidas para el Servicio Público",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-06-27",
     "name": "Día de Homenaje a las Víctimas del Terrorismo",
     "isPublic": false,
@@ -9745,6 +8201,14 @@
   {
     "date": "2036-06-28",
     "name": "Día Nacional del Orgullo LGTBI+",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-10",
+    "name": "Día del Transportista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9783,16 +8247,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-08-12",
-    "name": "Día Internacional de la Juventud",
+    "date": "2036-09-02",
+    "name": "Día de Ceuta",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2036-09-02",
-    "name": "Día de Ceuta",
+    "date": "2036-09-08",
+    "name": "Día Mundial de la Fisioterapia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9823,32 +8287,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-09-13",
-    "name": "Día Mundial de los Primeros Auxilios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2036-09-17",
     "name": "Día de Melilla",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-09-21",
-    "name": "Día Internacional de la Paz",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9871,16 +8311,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-09-27",
-    "name": "Día Mundial del Turismo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-01",
-    "name": "Día Internacional de las Personas de Edad",
+    "date": "2036-09-29",
+    "name": "Día de la Policía Local",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9901,22 +8333,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2036-10-06",
-    "name": "Día Mundial de la Arquitectura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 10,
-      "weekday": 0,
-      "occurrence": 1,
-      "description": "Первый понедельник октября"
-    }
   },
   {
     "date": "2036-10-06",
@@ -9944,23 +8360,7 @@
   },
   {
     "date": "2036-10-09",
-    "name": "Día Mundial del Correo",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-09",
     "name": "Día de la Comunitat Valenciana",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-10",
-    "name": "Día Mundial de la Salud Mental",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9984,20 +8384,28 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября переносится на неделю)"
+      "description": "Понедельник, ближайший к 15 октября (при совпадении с 12 октября +7 дней)"
     }
   },
   {
-    "date": "2036-10-15",
-    "name": "Día Internacional de las Mujeres Rurales",
+    "date": "2036-10-14",
+    "name": "Día de la Hostelería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": 2,
+      "description": "Второй вторник октября"
+    }
   },
   {
     "date": "2036-10-16",
-    "name": "Día Mundial de la Alimentación",
+    "name": "Día Mundial del Pan",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -10012,8 +8420,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-10-24",
-    "name": "Día de las Naciones Unidas",
+    "date": "2036-10-25",
+    "name": "Día del Comercio Local (Comunitat Valenciana)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-28",
+    "name": "Día del Ferrocarril",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -10044,8 +8460,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-11-16",
-    "name": "Día Internacional del Patrimonio Mundial",
+    "date": "2036-11-15",
+    "name": "Día de la Química",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -10053,19 +8469,11 @@
   },
   {
     "date": "2036-11-16",
-    "name": "Día Mundial en Recuerdo de las Víctimas de Accidentes de Tráfico",
+    "name": "Día del Flamenco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
+    "isReligious": false
   },
   {
     "date": "2036-11-17",
@@ -10076,24 +8484,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-11-19",
-    "name": "Día Internacional del Hombre",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-11-20",
     "name": "Día Universal del Niño",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-11-21",
-    "name": "Día Mundial de la Televisión",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -10116,22 +8508,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-12-01",
-    "name": "Día Mundial de la Lucha contra el Sida",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-12-03",
-    "name": "Día Internacional de las Personas con Discapacidad",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-12-03",
     "name": "Día de Navarra",
     "isPublic": false,
@@ -10140,16 +8516,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-12-05",
-    "name": "Día Internacional de los Voluntarios",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-12-10",
-    "name": "Día de los Derechos Humanos",
+    "date": "2036-12-04",
+    "name": "Día de la Minería",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
