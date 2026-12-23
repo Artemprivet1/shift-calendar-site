@@ -16,8 +16,29 @@
     "isReligious": false
   },
   {
+    "date": "2025-01-13",
+    "name": "Plough Monday",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Первый понедельник после 6 января"
+    }
+  },
+  {
     "date": "2025-01-25",
     "name": "Burns Night",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-01-26",
+    "name": "International Customs Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -241,6 +262,14 @@
   },
   {
     "date": "2025-05-29",
+    "name": "International Day of UN Peacekeepers",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-29",
     "name": "Oak Apple Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -258,6 +287,14 @@
   {
     "date": "2025-06-06",
     "name": "D-Day Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-14",
+    "name": "Falklands Liberation Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -296,6 +333,22 @@
     }
   },
   {
+    "date": "2025-06-19",
+    "name": "Clean Air Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг июня"
+    }
+  },
+  {
     "date": "2025-06-21",
     "name": "Birthday of HRH The Prince of Wales",
     "isPublic": false,
@@ -306,6 +359,14 @@
   {
     "date": "2025-06-22",
     "name": "Windrush Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-24",
+    "name": "Midsummer Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -339,6 +400,14 @@
       "occurrence": -1,
       "description": "Последняя суббота июня"
     }
+  },
+  {
+    "date": "2025-07-01",
+    "name": "Battle of the Somme Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2025-07-05",
@@ -429,6 +498,22 @@
     "isReligious": false
   },
   {
+    "date": "2025-09-12",
+    "name": "Heritage Open Days",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница сентября (старт фестиваля)"
+    }
+  },
+  {
     "date": "2025-09-13",
     "name": "World First Aid Day",
     "isPublic": false,
@@ -459,6 +544,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2025-09-25",
+    "name": "World Maritime Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": -1,
+      "description": "Последний четверг сентября"
+    }
   },
   {
     "date": "2025-09-25",
@@ -653,8 +754,29 @@
     "isReligious": false
   },
   {
+    "date": "2026-01-12",
+    "name": "Plough Monday",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Первый понедельник после 6 января"
+    }
+  },
+  {
     "date": "2026-01-25",
     "name": "Burns Night",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-01-26",
+    "name": "International Customs Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -878,6 +1000,14 @@
   },
   {
     "date": "2026-05-29",
+    "name": "International Day of UN Peacekeepers",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-29",
     "name": "Oak Apple Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -895,6 +1025,14 @@
   {
     "date": "2026-06-06",
     "name": "D-Day Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-14",
+    "name": "Falklands Liberation Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -933,6 +1071,22 @@
     "isReligious": false
   },
   {
+    "date": "2026-06-18",
+    "name": "Clean Air Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг июня"
+    }
+  },
+  {
     "date": "2026-06-21",
     "name": "Birthday of HRH The Prince of Wales",
     "isPublic": false,
@@ -943,6 +1097,14 @@
   {
     "date": "2026-06-22",
     "name": "Windrush Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-24",
+    "name": "Midsummer Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -976,6 +1138,14 @@
       "occurrence": -1,
       "description": "Последняя суббота июня"
     }
+  },
+  {
+    "date": "2026-07-01",
+    "name": "Battle of the Somme Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2026-07-05",
@@ -1066,6 +1236,22 @@
     "isReligious": false
   },
   {
+    "date": "2026-09-11",
+    "name": "Heritage Open Days",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница сентября (старт фестиваля)"
+    }
+  },
+  {
     "date": "2026-09-12",
     "name": "World First Aid Day",
     "isPublic": false,
@@ -1096,6 +1282,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2026-09-24",
+    "name": "World Maritime Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": -1,
+      "description": "Последний четверг сентября"
+    }
   },
   {
     "date": "2026-09-25",
@@ -1290,8 +1492,29 @@
     "isReligious": false
   },
   {
+    "date": "2027-01-11",
+    "name": "Plough Monday",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Первый понедельник после 6 января"
+    }
+  },
+  {
     "date": "2027-01-25",
     "name": "Burns Night",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-01-26",
+    "name": "International Customs Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1515,6 +1738,14 @@
   },
   {
     "date": "2027-05-29",
+    "name": "International Day of UN Peacekeepers",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-29",
     "name": "Oak Apple Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -1532,6 +1763,14 @@
   {
     "date": "2027-06-06",
     "name": "D-Day Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-14",
+    "name": "Falklands Liberation Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1559,6 +1798,22 @@
       "weekday": 2,
       "occurrence": 3,
       "description": "Третья среда июня"
+    }
+  },
+  {
+    "date": "2027-06-17",
+    "name": "Clean Air Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг июня"
     }
   },
   {
@@ -1599,6 +1854,14 @@
     }
   },
   {
+    "date": "2027-06-24",
+    "name": "Midsummer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-06-26",
     "name": "Armed Forces Day",
     "isPublic": false,
@@ -1613,6 +1876,14 @@
       "occurrence": -1,
       "description": "Последняя суббота июня"
     }
+  },
+  {
+    "date": "2027-07-01",
+    "name": "Battle of the Somme Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2027-07-05",
@@ -1703,6 +1974,22 @@
     "isReligious": false
   },
   {
+    "date": "2027-09-10",
+    "name": "Heritage Open Days",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница сентября (старт фестиваля)"
+    }
+  },
+  {
     "date": "2027-09-11",
     "name": "World First Aid Day",
     "isPublic": false,
@@ -1756,6 +2043,22 @@
       "weekday": 6,
       "occurrence": -1,
       "description": "Последнее воскресенье сентября"
+    }
+  },
+  {
+    "date": "2027-09-30",
+    "name": "World Maritime Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": -1,
+      "description": "Последний четверг сентября"
     }
   },
   {
@@ -1935,8 +2238,29 @@
     "isReligious": false
   },
   {
+    "date": "2028-01-10",
+    "name": "Plough Monday",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Первый понедельник после 6 января"
+    }
+  },
+  {
     "date": "2028-01-25",
     "name": "Burns Night",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-01-26",
+    "name": "International Customs Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2160,6 +2484,14 @@
   },
   {
     "date": "2028-05-29",
+    "name": "International Day of UN Peacekeepers",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-29",
     "name": "Oak Apple Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -2184,11 +2516,35 @@
   },
   {
     "date": "2028-06-14",
+    "name": "Falklands Liberation Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-14",
     "name": "World Blood Donor Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2028-06-15",
+    "name": "Clean Air Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг июня"
+    }
   },
   {
     "date": "2028-06-18",
@@ -2258,6 +2614,22 @@
       "occurrence": -1,
       "description": "Последняя суббота июня"
     }
+  },
+  {
+    "date": "2028-06-24",
+    "name": "Midsummer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-01",
+    "name": "Battle of the Somme Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2028-07-05",
@@ -2340,6 +2712,22 @@
     "isReligious": false
   },
   {
+    "date": "2028-09-08",
+    "name": "Heritage Open Days",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница сентября (старт фестиваля)"
+    }
+  },
+  {
     "date": "2028-09-09",
     "name": "Emergency Services Day (999 Day)",
     "isPublic": false,
@@ -2402,6 +2790,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2028-09-28",
+    "name": "World Maritime Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": -1,
+      "description": "Последний четверг сентября"
+    }
   },
   {
     "date": "2028-10-05",
@@ -2572,8 +2976,29 @@
     "isReligious": false
   },
   {
+    "date": "2029-01-08",
+    "name": "Plough Monday",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Первый понедельник после 6 января"
+    }
+  },
+  {
     "date": "2029-01-25",
     "name": "Burns Night",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-01-26",
+    "name": "International Customs Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2797,6 +3222,14 @@
   },
   {
     "date": "2029-05-29",
+    "name": "International Day of UN Peacekeepers",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-29",
     "name": "Oak Apple Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -2814,6 +3247,14 @@
   {
     "date": "2029-06-06",
     "name": "D-Day Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-14",
+    "name": "Falklands Liberation Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2860,8 +3301,32 @@
     "isReligious": false
   },
   {
+    "date": "2029-06-21",
+    "name": "Clean Air Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг июня"
+    }
+  },
+  {
     "date": "2029-06-22",
     "name": "Windrush Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-24",
+    "name": "Midsummer Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2895,6 +3360,14 @@
       "occurrence": -1,
       "description": "Последняя суббота июня"
     }
+  },
+  {
+    "date": "2029-07-01",
+    "name": "Battle of the Somme Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2029-07-05",
@@ -3001,6 +3474,22 @@
     "isReligious": false
   },
   {
+    "date": "2029-09-14",
+    "name": "Heritage Open Days",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница сентября (старт фестиваля)"
+    }
+  },
+  {
     "date": "2029-09-15",
     "name": "Battle of Britain Day",
     "isPublic": false,
@@ -3023,6 +3512,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2029-09-27",
+    "name": "World Maritime Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": -1,
+      "description": "Последний четверг сентября"
+    }
   },
   {
     "date": "2029-09-30",
@@ -3209,8 +3714,29 @@
     "isReligious": false
   },
   {
+    "date": "2030-01-07",
+    "name": "Plough Monday",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Первый понедельник после 6 января"
+    }
+  },
+  {
     "date": "2030-01-25",
     "name": "Burns Night",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-26",
+    "name": "International Customs Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3434,6 +3960,14 @@
   },
   {
     "date": "2030-05-29",
+    "name": "International Day of UN Peacekeepers",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-29",
     "name": "Oak Apple Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -3451,6 +3985,14 @@
   {
     "date": "2030-06-06",
     "name": "D-Day Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-14",
+    "name": "Falklands Liberation Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3489,6 +4031,22 @@
     }
   },
   {
+    "date": "2030-06-20",
+    "name": "Clean Air Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг июня"
+    }
+  },
+  {
     "date": "2030-06-21",
     "name": "Birthday of HRH The Prince of Wales",
     "isPublic": false,
@@ -3499,6 +4057,14 @@
   {
     "date": "2030-06-22",
     "name": "Windrush Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-24",
+    "name": "Midsummer Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3532,6 +4098,14 @@
       "occurrence": -1,
       "description": "Последняя суббота июня"
     }
+  },
+  {
+    "date": "2030-07-01",
+    "name": "Battle of the Somme Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2030-07-05",
@@ -3622,6 +4196,22 @@
     "isReligious": false
   },
   {
+    "date": "2030-09-13",
+    "name": "Heritage Open Days",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница сентября (старт фестиваля)"
+    }
+  },
+  {
     "date": "2030-09-14",
     "name": "World First Aid Day",
     "isPublic": false,
@@ -3660,6 +4250,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2030-09-26",
+    "name": "World Maritime Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": -1,
+      "description": "Последний четверг сентября"
+    }
   },
   {
     "date": "2030-09-29",
@@ -3846,8 +4452,29 @@
     "isReligious": false
   },
   {
+    "date": "2031-01-13",
+    "name": "Plough Monday",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Первый понедельник после 6 января"
+    }
+  },
+  {
     "date": "2031-01-25",
     "name": "Burns Night",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-26",
+    "name": "International Customs Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4071,6 +4698,14 @@
   },
   {
     "date": "2031-05-29",
+    "name": "International Day of UN Peacekeepers",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-29",
     "name": "Oak Apple Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -4088,6 +4723,14 @@
   {
     "date": "2031-06-06",
     "name": "D-Day Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-14",
+    "name": "Falklands Liberation Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4126,6 +4769,22 @@
     }
   },
   {
+    "date": "2031-06-19",
+    "name": "Clean Air Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг июня"
+    }
+  },
+  {
     "date": "2031-06-21",
     "name": "Birthday of HRH The Prince of Wales",
     "isPublic": false,
@@ -4136,6 +4795,14 @@
   {
     "date": "2031-06-22",
     "name": "Windrush Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-24",
+    "name": "Midsummer Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4169,6 +4836,14 @@
       "occurrence": -1,
       "description": "Последняя суббота июня"
     }
+  },
+  {
+    "date": "2031-07-01",
+    "name": "Battle of the Somme Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2031-07-05",
@@ -4259,6 +4934,22 @@
     "isReligious": false
   },
   {
+    "date": "2031-09-12",
+    "name": "Heritage Open Days",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница сентября (старт фестиваля)"
+    }
+  },
+  {
     "date": "2031-09-13",
     "name": "World First Aid Day",
     "isPublic": false,
@@ -4289,6 +4980,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2031-09-25",
+    "name": "World Maritime Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": -1,
+      "description": "Последний четверг сентября"
+    }
   },
   {
     "date": "2031-09-25",
@@ -4483,8 +5190,29 @@
     "isReligious": false
   },
   {
+    "date": "2032-01-12",
+    "name": "Plough Monday",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Первый понедельник после 6 января"
+    }
+  },
+  {
     "date": "2032-01-25",
     "name": "Burns Night",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-26",
+    "name": "International Customs Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4708,6 +5436,14 @@
   },
   {
     "date": "2032-05-29",
+    "name": "International Day of UN Peacekeepers",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-29",
     "name": "Oak Apple Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -4725,6 +5461,14 @@
   {
     "date": "2032-06-06",
     "name": "D-Day Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-14",
+    "name": "Falklands Liberation Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4752,6 +5496,22 @@
       "weekday": 2,
       "occurrence": 3,
       "description": "Третья среда июня"
+    }
+  },
+  {
+    "date": "2032-06-17",
+    "name": "Clean Air Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг июня"
     }
   },
   {
@@ -4792,6 +5552,14 @@
     }
   },
   {
+    "date": "2032-06-24",
+    "name": "Midsummer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-06-26",
     "name": "Armed Forces Day",
     "isPublic": false,
@@ -4806,6 +5574,14 @@
       "occurrence": -1,
       "description": "Последняя суббота июня"
     }
+  },
+  {
+    "date": "2032-07-01",
+    "name": "Battle of the Somme Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2032-07-05",
@@ -4896,6 +5672,22 @@
     "isReligious": false
   },
   {
+    "date": "2032-09-10",
+    "name": "Heritage Open Days",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница сентября (старт фестиваля)"
+    }
+  },
+  {
     "date": "2032-09-11",
     "name": "World First Aid Day",
     "isPublic": false,
@@ -4949,6 +5741,22 @@
       "weekday": 6,
       "occurrence": -1,
       "description": "Последнее воскресенье сентября"
+    }
+  },
+  {
+    "date": "2032-09-30",
+    "name": "World Maritime Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": -1,
+      "description": "Последний четверг сентября"
     }
   },
   {
@@ -5144,8 +5952,29 @@
     "isReligious": false
   },
   {
+    "date": "2033-01-10",
+    "name": "Plough Monday",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Первый понедельник после 6 января"
+    }
+  },
+  {
     "date": "2033-01-25",
     "name": "Burns Night",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-01-26",
+    "name": "International Customs Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5369,6 +6198,14 @@
   },
   {
     "date": "2033-05-29",
+    "name": "International Day of UN Peacekeepers",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-29",
     "name": "Oak Apple Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -5386,6 +6223,14 @@
   {
     "date": "2033-06-06",
     "name": "D-Day Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-14",
+    "name": "Falklands Liberation Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5413,6 +6258,22 @@
       "weekday": 2,
       "occurrence": 3,
       "description": "Третья среда июня"
+    }
+  },
+  {
+    "date": "2033-06-16",
+    "name": "Clean Air Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг июня"
     }
   },
   {
@@ -5453,6 +6314,14 @@
     "isReligious": false
   },
   {
+    "date": "2033-06-24",
+    "name": "Midsummer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-06-25",
     "name": "Armed Forces Day",
     "isPublic": false,
@@ -5467,6 +6336,14 @@
       "occurrence": -1,
       "description": "Последняя суббота июня"
     }
+  },
+  {
+    "date": "2033-07-01",
+    "name": "Battle of the Somme Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2033-07-05",
@@ -5557,6 +6434,22 @@
     "isReligious": false
   },
   {
+    "date": "2033-09-09",
+    "name": "Heritage Open Days",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница сентября (старт фестиваля)"
+    }
+  },
+  {
     "date": "2033-09-10",
     "name": "World First Aid Day",
     "isPublic": false,
@@ -5611,6 +6504,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2033-09-29",
+    "name": "World Maritime Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": -1,
+      "description": "Последний четверг сентября"
+    }
   },
   {
     "date": "2033-10-05",
@@ -5797,8 +6706,29 @@
     "isReligious": false
   },
   {
+    "date": "2034-01-09",
+    "name": "Plough Monday",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Первый понедельник после 6 января"
+    }
+  },
+  {
     "date": "2034-01-25",
     "name": "Burns Night",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-01-26",
+    "name": "International Customs Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6022,6 +6952,14 @@
   },
   {
     "date": "2034-05-29",
+    "name": "International Day of UN Peacekeepers",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-29",
     "name": "Oak Apple Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -6046,11 +6984,35 @@
   },
   {
     "date": "2034-06-14",
+    "name": "Falklands Liberation Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-14",
     "name": "World Blood Donor Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2034-06-15",
+    "name": "Clean Air Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг июня"
+    }
   },
   {
     "date": "2034-06-18",
@@ -6120,6 +7082,22 @@
       "occurrence": -1,
       "description": "Последняя суббота июня"
     }
+  },
+  {
+    "date": "2034-06-24",
+    "name": "Midsummer Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-01",
+    "name": "Battle of the Somme Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2034-07-05",
@@ -6202,6 +7180,22 @@
     "isReligious": false
   },
   {
+    "date": "2034-09-08",
+    "name": "Heritage Open Days",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница сентября (старт фестиваля)"
+    }
+  },
+  {
     "date": "2034-09-09",
     "name": "Emergency Services Day (999 Day)",
     "isPublic": false,
@@ -6264,6 +7258,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2034-09-28",
+    "name": "World Maritime Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": -1,
+      "description": "Последний четверг сентября"
+    }
   },
   {
     "date": "2034-10-05",
@@ -6434,8 +7444,29 @@
     "isReligious": false
   },
   {
+    "date": "2035-01-08",
+    "name": "Plough Monday",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Первый понедельник после 6 января"
+    }
+  },
+  {
     "date": "2035-01-25",
     "name": "Burns Night",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-01-26",
+    "name": "International Customs Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6659,6 +7690,14 @@
   },
   {
     "date": "2035-05-29",
+    "name": "International Day of UN Peacekeepers",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-29",
     "name": "Oak Apple Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -6676,6 +7715,14 @@
   {
     "date": "2035-06-06",
     "name": "D-Day Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-14",
+    "name": "Falklands Liberation Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6722,8 +7769,32 @@
     "isReligious": false
   },
   {
+    "date": "2035-06-21",
+    "name": "Clean Air Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг июня"
+    }
+  },
+  {
     "date": "2035-06-22",
     "name": "Windrush Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-24",
+    "name": "Midsummer Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6757,6 +7828,14 @@
       "occurrence": -1,
       "description": "Последняя суббота июня"
     }
+  },
+  {
+    "date": "2035-07-01",
+    "name": "Battle of the Somme Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2035-07-05",
@@ -6863,6 +7942,22 @@
     "isReligious": false
   },
   {
+    "date": "2035-09-14",
+    "name": "Heritage Open Days",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница сентября (старт фестиваля)"
+    }
+  },
+  {
     "date": "2035-09-15",
     "name": "Battle of Britain Day",
     "isPublic": false,
@@ -6885,6 +7980,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2035-09-27",
+    "name": "World Maritime Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": -1,
+      "description": "Последний четверг сентября"
+    }
   },
   {
     "date": "2035-09-30",
@@ -7071,8 +8182,29 @@
     "isReligious": false
   },
   {
+    "date": "2036-01-07",
+    "name": "Plough Monday",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Первый понедельник после 6 января"
+    }
+  },
+  {
     "date": "2036-01-25",
     "name": "Burns Night",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-01-26",
+    "name": "International Customs Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7296,6 +8428,14 @@
   },
   {
     "date": "2036-05-29",
+    "name": "International Day of UN Peacekeepers",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-29",
     "name": "Oak Apple Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -7313,6 +8453,14 @@
   {
     "date": "2036-06-06",
     "name": "D-Day Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-14",
+    "name": "Falklands Liberation Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7351,6 +8499,22 @@
     }
   },
   {
+    "date": "2036-06-19",
+    "name": "Clean Air Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 3,
+      "occurrence": 3,
+      "description": "Третий четверг июня"
+    }
+  },
+  {
     "date": "2036-06-21",
     "name": "Birthday of HRH The Prince of Wales",
     "isPublic": false,
@@ -7361,6 +8525,14 @@
   {
     "date": "2036-06-22",
     "name": "Windrush Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-24",
+    "name": "Midsummer Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7394,6 +8566,14 @@
       "occurrence": -1,
       "description": "Последняя суббота июня"
     }
+  },
+  {
+    "date": "2036-07-01",
+    "name": "Battle of the Somme Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2036-07-05",
@@ -7484,6 +8664,22 @@
     "isReligious": false
   },
   {
+    "date": "2036-09-12",
+    "name": "Heritage Open Days",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": 2,
+      "description": "Вторая пятница сентября (старт фестиваля)"
+    }
+  },
+  {
     "date": "2036-09-13",
     "name": "World First Aid Day",
     "isPublic": false,
@@ -7514,6 +8710,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2036-09-25",
+    "name": "World Maritime Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 3,
+      "occurrence": -1,
+      "description": "Последний четверг сентября"
+    }
   },
   {
     "date": "2036-09-25",
