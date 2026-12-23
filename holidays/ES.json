@@ -2133,6 +2133,22 @@
     "isReligious": false
   },
   {
+    "date": "2028-01-01",
+    "name": "Año Nuevo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-01-06",
+    "name": "Epifanía del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2028-01-13",
     "name": "Aniversario de la Policía Nacional",
     "isPublic": false,
@@ -2277,6 +2293,14 @@
     "isReligious": false
   },
   {
+    "date": "2028-04-14",
+    "name": "Viernes Santo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2028-04-23",
     "name": "Día Mundial del Libro y del Derecho de Autor",
     "isPublic": false,
@@ -2323,6 +2347,14 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
+  },
+  {
+    "date": "2028-05-01",
+    "name": "Fiesta del Trabajo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2028-05-02",
@@ -2559,6 +2591,14 @@
     "isReligious": false
   },
   {
+    "date": "2028-08-15",
+    "name": "Asunción de la Virgen",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2028-09-02",
     "name": "Día de Ceuta",
     "isPublic": false,
@@ -2703,6 +2743,14 @@
     "isReligious": false
   },
   {
+    "date": "2028-10-12",
+    "name": "Fiesta Nacional de España",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-10-16",
     "name": "Día Mundial del Pan",
     "isPublic": false,
@@ -2762,6 +2810,14 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2028-11-01",
+    "name": "Todos los Santos",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2028-11-10",
@@ -2836,12 +2892,52 @@
     "isReligious": false
   },
   {
+    "date": "2028-12-06",
+    "name": "Día de la Constitución Española",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-08",
+    "name": "Inmaculada Concepción",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2028-12-25",
+    "name": "Natividad del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2028-12-28",
     "name": "Día de los Santos Inocentes",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2029-01-01",
+    "name": "Año Nuevo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-01-06",
+    "name": "Epifanía del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2029-01-13",
@@ -2980,6 +3076,14 @@
     "isReligious": false
   },
   {
+    "date": "2029-03-30",
+    "name": "Viernes Santo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2029-04-08",
     "name": "Día Internacional del Pueblo Gitano",
     "isPublic": false,
@@ -3034,6 +3138,14 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
+  },
+  {
+    "date": "2029-05-01",
+    "name": "Fiesta del Trabajo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2029-05-02",
@@ -3270,6 +3382,14 @@
     "isReligious": false
   },
   {
+    "date": "2029-08-15",
+    "name": "Asunción de la Virgen",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2029-09-02",
     "name": "Día de Ceuta",
     "isPublic": false,
@@ -3414,6 +3534,14 @@
     "isReligious": false
   },
   {
+    "date": "2029-10-12",
+    "name": "Fiesta Nacional de España",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-10-15",
     "name": "Día de las Escritoras",
     "isPublic": false,
@@ -3473,6 +3601,14 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2029-11-01",
+    "name": "Todos los Santos",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2029-11-10",
@@ -3547,9 +3683,41 @@
     "isReligious": false
   },
   {
+    "date": "2029-12-06",
+    "name": "Día de la Constitución Española",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-08",
+    "name": "Inmaculada Concepción",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2029-12-25",
+    "name": "Natividad del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2029-12-28",
     "name": "Día de los Santos Inocentes",
     "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-01-01",
+    "name": "Año Nuevo",
+    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3699,6 +3867,14 @@
     "isReligious": false
   },
   {
+    "date": "2030-04-19",
+    "name": "Viernes Santo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2030-04-23",
     "name": "Día Mundial del Libro y del Derecho de Autor",
     "isPublic": false,
@@ -3742,6 +3918,14 @@
     "date": "2030-04-28",
     "name": "Día Mundial de la Seguridad y la Salud en el Trabajo",
     "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-01",
+    "name": "Fiesta del Trabajo",
+    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3981,6 +4165,14 @@
     "isReligious": false
   },
   {
+    "date": "2030-08-15",
+    "name": "Asunción de la Virgen",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2030-09-02",
     "name": "Día de Ceuta",
     "isPublic": false,
@@ -4125,6 +4317,14 @@
     "isReligious": false
   },
   {
+    "date": "2030-10-12",
+    "name": "Fiesta Nacional de España",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-10-14",
     "name": "Día de las Escritoras",
     "isPublic": false,
@@ -4184,6 +4384,14 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2030-11-01",
+    "name": "Todos los Santos",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2030-11-10",
@@ -4258,12 +4466,44 @@
     "isReligious": false
   },
   {
+    "date": "2030-12-06",
+    "name": "Día de la Constitución Española",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-25",
+    "name": "Natividad del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2030-12-28",
     "name": "Día de los Santos Inocentes",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2031-01-01",
+    "name": "Año Nuevo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-01-06",
+    "name": "Epifanía del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2031-01-13",
@@ -4410,6 +4650,14 @@
     "isReligious": false
   },
   {
+    "date": "2031-04-11",
+    "name": "Viernes Santo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2031-04-23",
     "name": "Día Mundial del Libro y del Derecho de Autor",
     "isPublic": false,
@@ -4453,6 +4701,14 @@
     "date": "2031-04-28",
     "name": "Día Mundial de la Seguridad y la Salud en el Trabajo",
     "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-01",
+    "name": "Fiesta del Trabajo",
+    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -4692,6 +4948,14 @@
     "isReligious": false
   },
   {
+    "date": "2031-08-15",
+    "name": "Asunción de la Virgen",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2031-09-02",
     "name": "Día de Ceuta",
     "isPublic": false,
@@ -4897,6 +5161,14 @@
     "isReligious": false
   },
   {
+    "date": "2031-11-01",
+    "name": "Todos los Santos",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2031-11-10",
     "name": "Día Mundial de la Ciencia para la Paz y el Desarrollo",
     "isPublic": false,
@@ -4969,12 +5241,52 @@
     "isReligious": false
   },
   {
+    "date": "2031-12-06",
+    "name": "Día de la Constitución Española",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-08",
+    "name": "Inmaculada Concepción",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2031-12-25",
+    "name": "Natividad del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2031-12-28",
     "name": "Día de los Santos Inocentes",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2032-01-01",
+    "name": "Año Nuevo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-01-06",
+    "name": "Epifanía del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2032-01-13",
@@ -5105,6 +5417,14 @@
     "isReligious": false
   },
   {
+    "date": "2032-03-26",
+    "name": "Viernes Santo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2032-03-27",
     "name": "Día Mundial del Teatro",
     "isPublic": false,
@@ -5164,6 +5484,14 @@
     "date": "2032-04-28",
     "name": "Día Mundial de la Seguridad y la Salud en el Trabajo",
     "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-01",
+    "name": "Fiesta del Trabajo",
+    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -5547,6 +5875,14 @@
     }
   },
   {
+    "date": "2032-10-12",
+    "name": "Fiesta Nacional de España",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-10-16",
     "name": "Día Mundial del Pan",
     "isPublic": false,
@@ -5606,6 +5942,14 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2032-11-01",
+    "name": "Todos los Santos",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2032-11-10",
@@ -5680,12 +6024,52 @@
     "isReligious": false
   },
   {
+    "date": "2032-12-06",
+    "name": "Día de la Constitución Española",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-08",
+    "name": "Inmaculada Concepción",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2032-12-25",
+    "name": "Natividad del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2032-12-28",
     "name": "Día de los Santos Inocentes",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2033-01-01",
+    "name": "Año Nuevo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-01-06",
+    "name": "Epifanía del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2033-01-13",
@@ -5830,6 +6214,14 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2033-04-15",
+    "name": "Viernes Santo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2033-04-23",
@@ -6114,6 +6506,14 @@
     "isReligious": false
   },
   {
+    "date": "2033-08-15",
+    "name": "Asunción de la Virgen",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2033-09-02",
     "name": "Día de Ceuta",
     "isPublic": false,
@@ -6258,6 +6658,14 @@
     "isReligious": false
   },
   {
+    "date": "2033-10-12",
+    "name": "Fiesta Nacional de España",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-10-16",
     "name": "Día Mundial del Pan",
     "isPublic": false,
@@ -6317,6 +6725,14 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2033-11-01",
+    "name": "Todos los Santos",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2033-11-10",
@@ -6391,12 +6807,36 @@
     "isReligious": false
   },
   {
+    "date": "2033-12-06",
+    "name": "Día de la Constitución Española",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-08",
+    "name": "Inmaculada Concepción",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2033-12-28",
     "name": "Día de los Santos Inocentes",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2034-01-06",
+    "name": "Epifanía del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2034-01-13",
@@ -6535,6 +6975,14 @@
     "isReligious": false
   },
   {
+    "date": "2034-04-07",
+    "name": "Viernes Santo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2034-04-08",
     "name": "Día Internacional del Pueblo Gitano",
     "isPublic": false,
@@ -6589,6 +7037,14 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
+  },
+  {
+    "date": "2034-05-01",
+    "name": "Fiesta del Trabajo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2034-05-02",
@@ -6825,6 +7281,14 @@
     "isReligious": false
   },
   {
+    "date": "2034-08-15",
+    "name": "Asunción de la Virgen",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2034-09-02",
     "name": "Día de Ceuta",
     "isPublic": false,
@@ -6969,6 +7433,14 @@
     "isReligious": false
   },
   {
+    "date": "2034-10-12",
+    "name": "Fiesta Nacional de España",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-10-16",
     "name": "Día Mundial del Pan",
     "isPublic": false,
@@ -7028,6 +7500,14 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2034-11-01",
+    "name": "Todos los Santos",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2034-11-10",
@@ -7102,12 +7582,52 @@
     "isReligious": false
   },
   {
+    "date": "2034-12-06",
+    "name": "Día de la Constitución Española",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-08",
+    "name": "Inmaculada Concepción",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2034-12-25",
+    "name": "Natividad del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2034-12-28",
     "name": "Día de los Santos Inocentes",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2035-01-01",
+    "name": "Año Nuevo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-01-06",
+    "name": "Epifanía del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2035-01-13",
@@ -7238,6 +7758,14 @@
     "isReligious": false
   },
   {
+    "date": "2035-03-23",
+    "name": "Viernes Santo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2035-03-27",
     "name": "Día Mundial del Teatro",
     "isPublic": false,
@@ -7300,6 +7828,14 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
+  },
+  {
+    "date": "2035-05-01",
+    "name": "Fiesta del Trabajo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2035-05-02",
@@ -7536,6 +8072,14 @@
     "isReligious": false
   },
   {
+    "date": "2035-08-15",
+    "name": "Asunción de la Virgen",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2035-09-02",
     "name": "Día de Ceuta",
     "isPublic": false,
@@ -7680,6 +8224,14 @@
     "isReligious": false
   },
   {
+    "date": "2035-10-12",
+    "name": "Fiesta Nacional de España",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-10-15",
     "name": "Día de las Escritoras",
     "isPublic": false,
@@ -7739,6 +8291,14 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2035-11-01",
+    "name": "Todos los Santos",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2035-11-10",
@@ -7813,9 +8373,41 @@
     "isReligious": false
   },
   {
+    "date": "2035-12-06",
+    "name": "Día de la Constitución Española",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-08",
+    "name": "Inmaculada Concepción",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2035-12-25",
+    "name": "Natividad del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2035-12-28",
     "name": "Día de los Santos Inocentes",
     "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-01-01",
+    "name": "Año Nuevo",
+    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -7965,6 +8557,14 @@
     "isReligious": false
   },
   {
+    "date": "2036-04-11",
+    "name": "Viernes Santo",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2036-04-23",
     "name": "Día Mundial del Libro y del Derecho de Autor",
     "isPublic": false,
@@ -8008,6 +8608,14 @@
     "date": "2036-04-28",
     "name": "Día Mundial de la Seguridad y la Salud en el Trabajo",
     "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-01",
+    "name": "Fiesta del Trabajo",
+    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -8247,6 +8855,14 @@
     "isReligious": false
   },
   {
+    "date": "2036-08-15",
+    "name": "Asunción de la Virgen",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2036-09-02",
     "name": "Día de Ceuta",
     "isPublic": false,
@@ -8452,6 +9068,14 @@
     "isReligious": false
   },
   {
+    "date": "2036-11-01",
+    "name": "Todos los Santos",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
     "date": "2036-11-10",
     "name": "Día Mundial de la Ciencia para la Paz y el Desarrollo",
     "isPublic": false,
@@ -8522,6 +9146,30 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2036-12-06",
+    "name": "Día de la Constitución Española",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-08",
+    "name": "Inmaculada Concepción",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
+  },
+  {
+    "date": "2036-12-25",
+    "name": "Natividad del Señor",
+    "isPublic": true,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": true
   },
   {
     "date": "2036-12-28",
