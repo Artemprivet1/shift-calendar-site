@@ -933,14 +933,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-01-01",
-    "name": "Ano Novo",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-03-01",
     "name": "Dia da Proteção Civil",
     "isPublic": false,
@@ -981,30 +973,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-04-14",
-    "name": "Sexta-feira Santa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-04-16",
-    "name": "Páscoa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-04-25",
-    "name": "Dia da Liberdade",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-04-29",
     "name": "Dia Mundial do Veterinário",
     "isPublic": false,
@@ -1019,14 +987,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2028-05-01",
-    "name": "Dia do Trabalhador",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2028-05-03",
@@ -1132,14 +1092,6 @@
     }
   },
   {
-    "date": "2028-06-10",
-    "name": "Dia de Portugal, de Camões e das Comunidades Portuguesas",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-06-13",
     "name": "Dia de Santo António (Lisboa)",
     "isPublic": false,
@@ -1154,14 +1106,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2028-06-15",
-    "name": "Corpo de Deus",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2028-06-18",
@@ -1220,14 +1164,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-08-15",
-    "name": "Assunção de Nossa Senhora",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2028-09-26",
     "name": "Dia Nacional do Farmacêutico",
     "isPublic": false,
@@ -1239,14 +1175,6 @@
     "date": "2028-10-05",
     "name": "Dia Mundial dos Docentes",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-10-05",
-    "name": "Implantação da República",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -1266,14 +1194,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2028-11-01",
-    "name": "Dia de Todos os Santos",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2028-11-11",
@@ -1308,14 +1228,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-12-01",
-    "name": "Restauração da Independência",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-12-04",
     "name": "Dia do Mineiro",
     "isPublic": false,
@@ -1324,33 +1236,9 @@
     "isReligious": false
   },
   {
-    "date": "2028-12-08",
-    "name": "Imaculada Conceição",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-12-25",
-    "name": "Dia de Natal",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2028-12-26",
     "name": "Primeira Oitava (Madeira)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-01-01",
-    "name": "Ano Novo",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -1380,14 +1268,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-03-30",
-    "name": "Sexta-feira Santa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2029-04-01",
     "name": "Dia das Mentiras",
     "isPublic": false,
@@ -1396,25 +1276,9 @@
     "isReligious": false
   },
   {
-    "date": "2029-04-01",
-    "name": "Páscoa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2029-04-09",
     "name": "Dia do Combatente",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-04-25",
-    "name": "Dia da Liberdade",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -1434,14 +1298,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2029-05-01",
-    "name": "Dia do Trabalhador",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2029-05-03",
@@ -1532,14 +1388,6 @@
   },
   {
     "date": "2029-05-31",
-    "name": "Corpo de Deus",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-05-31",
     "name": "Dia Nacional do Pescador",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -1550,14 +1398,6 @@
     "date": "2029-06-01",
     "name": "Dia Mundial da Criança",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-06-10",
-    "name": "Dia de Portugal, de Camões e das Comunidades Portuguesas",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -1635,14 +1475,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-08-15",
-    "name": "Assunção de Nossa Senhora",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2029-09-26",
     "name": "Dia Nacional do Farmacêutico",
     "isPublic": false,
@@ -1654,14 +1486,6 @@
     "date": "2029-10-05",
     "name": "Dia Mundial dos Docentes",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-05",
-    "name": "Implantação da República",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -1681,14 +1505,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-11-01",
-    "name": "Dia de Todos os Santos",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2029-11-11",
@@ -1723,14 +1539,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-12-01",
-    "name": "Restauração da Independência",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-12-04",
     "name": "Dia do Mineiro",
     "isPublic": false,
@@ -1739,33 +1547,9 @@
     "isReligious": false
   },
   {
-    "date": "2029-12-08",
-    "name": "Imaculada Conceição",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-12-25",
-    "name": "Dia de Natal",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2029-12-26",
     "name": "Primeira Oitava (Madeira)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-01-01",
-    "name": "Ano Novo",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -1811,30 +1595,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-04-19",
-    "name": "Sexta-feira Santa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-04-21",
-    "name": "Páscoa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-04-25",
-    "name": "Dia da Liberdade",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-04-27",
     "name": "Dia Mundial do Veterinário",
     "isPublic": false,
@@ -1849,14 +1609,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2030-05-01",
-    "name": "Dia do Trabalhador",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2030-05-03",
@@ -1962,14 +1714,6 @@
     }
   },
   {
-    "date": "2030-06-10",
-    "name": "Dia de Portugal, de Camões e das Comunidades Portuguesas",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-06-13",
     "name": "Dia de Santo António (Lisboa)",
     "isPublic": false,
@@ -1992,14 +1736,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2030-06-20",
-    "name": "Corpo de Deus",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2030-06-24",
@@ -2050,14 +1786,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-08-15",
-    "name": "Assunção de Nossa Senhora",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2030-09-26",
     "name": "Dia Nacional do Farmacêutico",
     "isPublic": false,
@@ -2069,14 +1797,6 @@
     "date": "2030-10-05",
     "name": "Dia Mundial dos Docentes",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-10-05",
-    "name": "Implantação da República",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2096,14 +1816,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2030-11-01",
-    "name": "Dia de Todos os Santos",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2030-11-11",
@@ -2138,14 +1850,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-12-01",
-    "name": "Restauração da Independência",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-12-04",
     "name": "Dia do Mineiro",
     "isPublic": false,
@@ -2154,33 +1858,9 @@
     "isReligious": false
   },
   {
-    "date": "2030-12-08",
-    "name": "Imaculada Conceição",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-12-25",
-    "name": "Dia de Natal",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2030-12-26",
     "name": "Primeira Oitava (Madeira)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-01-01",
-    "name": "Ano Novo",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2226,30 +1906,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-04-11",
-    "name": "Sexta-feira Santa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-04-13",
-    "name": "Páscoa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-04-25",
-    "name": "Dia da Liberdade",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-04-26",
     "name": "Dia Mundial do Veterinário",
     "isPublic": false,
@@ -2264,14 +1920,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2031-05-01",
-    "name": "Dia do Trabalhador",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2031-05-03",
@@ -2377,22 +2025,6 @@
     }
   },
   {
-    "date": "2031-06-10",
-    "name": "Dia de Portugal, de Camões e das Comunidades Portuguesas",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-06-12",
-    "name": "Corpo de Deus",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2031-06-13",
     "name": "Dia de Santo António (Lisboa)",
     "isPublic": false,
@@ -2465,14 +2097,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-08-15",
-    "name": "Assunção de Nossa Senhora",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2031-09-26",
     "name": "Dia Nacional do Farmacêutico",
     "isPublic": false,
@@ -2484,14 +2108,6 @@
     "date": "2031-10-05",
     "name": "Dia Mundial dos Docentes",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-05",
-    "name": "Implantação da República",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2511,14 +2127,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2031-11-01",
-    "name": "Dia de Todos os Santos",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2031-11-11",
@@ -2553,14 +2161,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-12-01",
-    "name": "Restauração da Independência",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-12-04",
     "name": "Dia do Mineiro",
     "isPublic": false,
@@ -2569,33 +2169,9 @@
     "isReligious": false
   },
   {
-    "date": "2031-12-08",
-    "name": "Imaculada Conceição",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-12-25",
-    "name": "Dia de Natal",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2031-12-26",
     "name": "Primeira Oitava (Madeira)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-01-01",
-    "name": "Ano Novo",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2623,22 +2199,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2032-03-26",
-    "name": "Sexta-feira Santa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-03-28",
-    "name": "Páscoa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2032-04-01",
@@ -2671,22 +2231,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2032-04-25",
-    "name": "Dia da Liberdade",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-01",
-    "name": "Dia do Trabalhador",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2032-05-03",
@@ -2776,14 +2320,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-05-27",
-    "name": "Corpo de Deus",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2032-05-31",
     "name": "Dia Nacional do Pescador",
     "isPublic": false,
@@ -2795,14 +2331,6 @@
     "date": "2032-06-01",
     "name": "Dia Mundial da Criança",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-06-10",
-    "name": "Dia de Portugal, de Camões e das Comunidades Portuguesas",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2880,14 +2408,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-08-15",
-    "name": "Assunção de Nossa Senhora",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2032-09-26",
     "name": "Dia Nacional do Farmacêutico",
     "isPublic": false,
@@ -2899,14 +2419,6 @@
     "date": "2032-10-05",
     "name": "Dia Mundial dos Docentes",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-05",
-    "name": "Implantação da República",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2926,14 +2438,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2032-11-01",
-    "name": "Dia de Todos os Santos",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2032-11-11",
@@ -2968,14 +2472,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-12-01",
-    "name": "Restauração da Independência",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-12-04",
     "name": "Dia do Mineiro",
     "isPublic": false,
@@ -2984,33 +2480,9 @@
     "isReligious": false
   },
   {
-    "date": "2032-12-08",
-    "name": "Imaculada Conceição",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-12-25",
-    "name": "Dia de Natal",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2032-12-26",
     "name": "Primeira Oitava (Madeira)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-01-01",
-    "name": "Ano Novo",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3056,30 +2528,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-04-15",
-    "name": "Sexta-feira Santa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-04-17",
-    "name": "Páscoa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-04-25",
-    "name": "Dia da Liberdade",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-04-30",
     "name": "Dia Mundial do Veterinário",
     "isPublic": false,
@@ -3094,14 +2542,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2033-05-01",
-    "name": "Dia do Trabalhador",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2033-05-03",
@@ -3207,14 +2647,6 @@
     }
   },
   {
-    "date": "2033-06-10",
-    "name": "Dia de Portugal, de Camões e das Comunidades Portuguesas",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-06-13",
     "name": "Dia de Santo António (Lisboa)",
     "isPublic": false,
@@ -3229,14 +2661,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2033-06-16",
-    "name": "Corpo de Deus",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2033-06-18",
@@ -3295,14 +2719,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-08-15",
-    "name": "Assunção de Nossa Senhora",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2033-09-26",
     "name": "Dia Nacional do Farmacêutico",
     "isPublic": false,
@@ -3314,14 +2730,6 @@
     "date": "2033-10-05",
     "name": "Dia Mundial dos Docentes",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-05",
-    "name": "Implantação da República",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3341,14 +2749,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2033-11-01",
-    "name": "Dia de Todos os Santos",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2033-11-11",
@@ -3383,14 +2783,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-12-01",
-    "name": "Restauração da Independência",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-12-04",
     "name": "Dia do Mineiro",
     "isPublic": false,
@@ -3399,33 +2791,9 @@
     "isReligious": false
   },
   {
-    "date": "2033-12-08",
-    "name": "Imaculada Conceição",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-12-25",
-    "name": "Dia de Natal",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2033-12-26",
     "name": "Primeira Oitava (Madeira)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-01-01",
-    "name": "Ano Novo",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3463,33 +2831,9 @@
     "isReligious": false
   },
   {
-    "date": "2034-04-07",
-    "name": "Sexta-feira Santa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2034-04-09",
     "name": "Dia do Combatente",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-04-09",
-    "name": "Páscoa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-04-25",
-    "name": "Dia da Liberdade",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3509,14 +2853,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2034-05-01",
-    "name": "Dia do Trabalhador",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2034-05-03",
@@ -3622,22 +2958,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-06-08",
-    "name": "Corpo de Deus",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-06-10",
-    "name": "Dia de Portugal, de Camões e das Comunidades Portuguesas",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-06-13",
     "name": "Dia de Santo António (Lisboa)",
     "isPublic": false,
@@ -3710,14 +3030,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-08-15",
-    "name": "Assunção de Nossa Senhora",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2034-09-26",
     "name": "Dia Nacional do Farmacêutico",
     "isPublic": false,
@@ -3729,14 +3041,6 @@
     "date": "2034-10-05",
     "name": "Dia Mundial dos Docentes",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-10-05",
-    "name": "Implantação da República",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3756,14 +3060,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2034-11-01",
-    "name": "Dia de Todos os Santos",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2034-11-11",
@@ -3798,14 +3094,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-12-01",
-    "name": "Restauração da Independência",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-12-04",
     "name": "Dia do Mineiro",
     "isPublic": false,
@@ -3814,33 +3102,9 @@
     "isReligious": false
   },
   {
-    "date": "2034-12-08",
-    "name": "Imaculada Conceição",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-12-25",
-    "name": "Dia de Natal",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2034-12-26",
     "name": "Primeira Oitava (Madeira)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-01-01",
-    "name": "Ano Novo",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3862,28 +3126,12 @@
     "isReligious": false
   },
   {
-    "date": "2035-03-23",
-    "name": "Sexta-feira Santa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2035-03-24",
     "name": "Dia Nacional do Estudante",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2035-03-25",
-    "name": "Páscoa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2035-04-01",
@@ -3897,14 +3145,6 @@
     "date": "2035-04-09",
     "name": "Dia do Combatente",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-04-25",
-    "name": "Dia da Liberdade",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3924,14 +3164,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2035-05-01",
-    "name": "Dia do Trabalhador",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2035-05-03",
@@ -4021,14 +3253,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-05-24",
-    "name": "Corpo de Deus",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2035-05-31",
     "name": "Dia Nacional do Pescador",
     "isPublic": false,
@@ -4040,14 +3264,6 @@
     "date": "2035-06-01",
     "name": "Dia Mundial da Criança",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-06-10",
-    "name": "Dia de Portugal, de Camões e das Comunidades Portuguesas",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -4125,14 +3341,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-08-15",
-    "name": "Assunção de Nossa Senhora",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2035-09-26",
     "name": "Dia Nacional do Farmacêutico",
     "isPublic": false,
@@ -4144,14 +3352,6 @@
     "date": "2035-10-05",
     "name": "Dia Mundial dos Docentes",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-05",
-    "name": "Implantação da República",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -4171,14 +3371,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2035-11-01",
-    "name": "Dia de Todos os Santos",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2035-11-11",
@@ -4213,14 +3405,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-12-01",
-    "name": "Restauração da Independência",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-12-04",
     "name": "Dia do Mineiro",
     "isPublic": false,
@@ -4229,33 +3413,9 @@
     "isReligious": false
   },
   {
-    "date": "2035-12-08",
-    "name": "Imaculada Conceição",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-12-25",
-    "name": "Dia de Natal",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2035-12-26",
     "name": "Primeira Oitava (Madeira)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-01-01",
-    "name": "Ano Novo",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -4301,30 +3461,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-04-11",
-    "name": "Sexta-feira Santa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-04-13",
-    "name": "Páscoa",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-04-25",
-    "name": "Dia da Liberdade",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-04-26",
     "name": "Dia Mundial do Veterinário",
     "isPublic": false,
@@ -4339,14 +3475,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2036-05-01",
-    "name": "Dia do Trabalhador",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2036-05-03",
@@ -4452,22 +3580,6 @@
     }
   },
   {
-    "date": "2036-06-10",
-    "name": "Dia de Portugal, de Camões e das Comunidades Portuguesas",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-06-12",
-    "name": "Corpo de Deus",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2036-06-13",
     "name": "Dia de Santo António (Lisboa)",
     "isPublic": false,
@@ -4540,14 +3652,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-08-15",
-    "name": "Assunção de Nossa Senhora",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2036-09-26",
     "name": "Dia Nacional do Farmacêutico",
     "isPublic": false,
@@ -4559,14 +3663,6 @@
     "date": "2036-10-05",
     "name": "Dia Mundial dos Docentes",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-05",
-    "name": "Implantação da República",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -4586,14 +3682,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2036-11-01",
-    "name": "Dia de Todos os Santos",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2036-11-11",
@@ -4628,36 +3716,12 @@
     "isReligious": false
   },
   {
-    "date": "2036-12-01",
-    "name": "Restauração da Independência",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-12-04",
     "name": "Dia do Mineiro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2036-12-08",
-    "name": "Imaculada Conceição",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-12-25",
-    "name": "Dia de Natal",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2036-12-26",

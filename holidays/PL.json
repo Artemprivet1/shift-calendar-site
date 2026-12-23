@@ -1914,22 +1914,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-01-01",
-    "name": "Nowy Rok",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-01-06",
-    "name": "Święto Trzech Króli",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2028-01-21",
     "name": "Dzień Babci",
     "isPublic": false,
@@ -2096,22 +2080,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-04-16",
-    "name": "Niedziela Wielkanocna",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-04-17",
-    "name": "Poniedziałek Wielkanocny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2028-04-19",
     "name": "Rocznica wybuchu powstania w getcie warszawskim",
     "isPublic": false,
@@ -2128,25 +2096,9 @@
     "isReligious": false
   },
   {
-    "date": "2028-05-01",
-    "name": "Święto Państwowe",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-05-02",
     "name": "Dzień Polonii i Polaków za Granicą",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-05-03",
-    "name": "Święto Narodowe Trzeciego Maja",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2256,14 +2208,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-06-04",
-    "name": "Zielone Świątki",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2028-06-09",
     "name": "Dzień Księgowego",
     "isPublic": false,
@@ -2278,14 +2222,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2028-06-15",
-    "name": "Dzień Bożego Ciała",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2028-06-20",
@@ -2382,14 +2318,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2028-08-15",
-    "name": "Wniebowzięcie Najświętszej Marii Panny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2028-08-15",
@@ -2544,22 +2472,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-11-01",
-    "name": "Uroczystość Wszystkich Świętych",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-11-11",
-    "name": "Narodowe Święto Niepodległości",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-11-16",
     "name": "Dzień Służby Zagranicznej",
     "isPublic": false,
@@ -2638,46 +2550,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2028-12-24",
-    "name": "Wigilia Bożego Narodzenia",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-12-25",
-    "name": "Boże Narodzenie (pierwszy dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-12-26",
-    "name": "Boże Narodzenie (drugi dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-01-01",
-    "name": "Nowy Rok",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-01-06",
-    "name": "Święto Trzech Króli",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2029-01-21",
@@ -2831,27 +2703,11 @@
   },
   {
     "date": "2029-04-01",
-    "name": "Niedziela Wielkanocna",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-04-01",
     "name": "Prima Aprilis",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-04-02",
-    "name": "Poniedziałek Wielkanocny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2029-04-13",
@@ -2878,25 +2734,9 @@
     "isReligious": false
   },
   {
-    "date": "2029-05-01",
-    "name": "Święto Państwowe",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-05-02",
     "name": "Dzień Polonii i Polaków za Granicą",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-05-03",
-    "name": "Święto Narodowe Trzeciego Maja",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2958,14 +2798,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-05-20",
-    "name": "Zielone Świątki",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2029-05-24",
     "name": "Święto Wojsk Specjalnych",
     "isPublic": false,
@@ -2996,14 +2828,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-05-31",
-    "name": "Dzień Bożego Ciała",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2029-06-04",
@@ -3132,14 +2956,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-08-15",
-    "name": "Wniebowzięcie Najświętszej Marii Panny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2029-08-15",
@@ -3294,22 +3110,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-11-01",
-    "name": "Uroczystość Wszystkich Świętych",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-11-11",
-    "name": "Narodowe Święto Niepodległości",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-11-16",
     "name": "Dzień Służby Zagranicznej",
     "isPublic": false,
@@ -3388,46 +3188,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-12-24",
-    "name": "Wigilia Bożego Narodzenia",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-12-25",
-    "name": "Boże Narodzenie (pierwszy dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-12-26",
-    "name": "Boże Narodzenie (drugi dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-01-01",
-    "name": "Nowy Rok",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-01-06",
-    "name": "Święto Trzech Króli",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2030-01-21",
@@ -3604,22 +3364,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-04-21",
-    "name": "Niedziela Wielkanocna",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-04-22",
-    "name": "Poniedziałek Wielkanocny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2030-04-26",
     "name": "Dzień Drogowca i Transportowca",
     "isPublic": false,
@@ -3628,25 +3372,9 @@
     "isReligious": false
   },
   {
-    "date": "2030-05-01",
-    "name": "Święto Państwowe",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-05-02",
     "name": "Dzień Polonii i Polaków za Granicą",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-05-03",
-    "name": "Święto Narodowe Trzeciego Maja",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3764,28 +3492,12 @@
     "isReligious": false
   },
   {
-    "date": "2030-06-09",
-    "name": "Zielone Świątki",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2030-06-14",
     "name": "Narodowy Dzień Pamięci Ofiar Niemieckich Nazistowskich Obozów Koncentracyjnych i Obozów Zagłady",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2030-06-20",
-    "name": "Dzień Bożego Ciała",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2030-06-20",
@@ -3882,14 +3594,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2030-08-15",
-    "name": "Wniebowzięcie Najświętszej Marii Panny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2030-08-15",
@@ -4044,22 +3748,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-11-01",
-    "name": "Uroczystość Wszystkich Świętych",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-11-11",
-    "name": "Narodowe Święto Niepodległości",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-11-16",
     "name": "Dzień Służby Zagranicznej",
     "isPublic": false,
@@ -4138,46 +3826,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2030-12-24",
-    "name": "Wigilia Bożego Narodzenia",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-12-25",
-    "name": "Boże Narodzenie (pierwszy dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-12-26",
-    "name": "Boże Narodzenie (drugi dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-01-01",
-    "name": "Nowy Rok",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-01-06",
-    "name": "Święto Trzech Króli",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2031-01-21",
@@ -4346,22 +3994,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-04-13",
-    "name": "Niedziela Wielkanocna",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-04-14",
-    "name": "Poniedziałek Wielkanocny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2031-04-19",
     "name": "Rocznica wybuchu powstania w getcie warszawskim",
     "isPublic": false,
@@ -4378,25 +4010,9 @@
     "isReligious": false
   },
   {
-    "date": "2031-05-01",
-    "name": "Święto Państwowe",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-05-02",
     "name": "Dzień Polonii i Polaków za Granicą",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-05-03",
-    "name": "Święto Narodowe Trzeciego Maja",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -4490,14 +4106,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-06-01",
-    "name": "Zielone Świątki",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2031-06-04",
     "name": "Dzień Drukarza",
     "isPublic": false,
@@ -4520,14 +4128,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2031-06-12",
-    "name": "Dzień Bożego Ciała",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2031-06-14",
@@ -4632,14 +4232,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2031-08-15",
-    "name": "Wniebowzięcie Najświętszej Marii Panny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2031-08-15",
@@ -4794,22 +4386,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-11-01",
-    "name": "Uroczystość Wszystkich Świętych",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-11-11",
-    "name": "Narodowe Święto Niepodległości",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-11-16",
     "name": "Dzień Służby Zagranicznej",
     "isPublic": false,
@@ -4888,46 +4464,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2031-12-24",
-    "name": "Wigilia Bożego Narodzenia",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-12-25",
-    "name": "Boże Narodzenie (pierwszy dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-12-26",
-    "name": "Boże Narodzenie (drugi dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-01-01",
-    "name": "Nowy Rok",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-01-06",
-    "name": "Święto Trzech Króli",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2032-01-21",
@@ -5080,22 +4616,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-03-28",
-    "name": "Niedziela Wielkanocna",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-03-29",
-    "name": "Poniedziałek Wielkanocny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2032-04-01",
     "name": "Prima Aprilis",
     "isPublic": false,
@@ -5128,25 +4648,9 @@
     "isReligious": false
   },
   {
-    "date": "2032-05-01",
-    "name": "Święto Państwowe",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-05-02",
     "name": "Dzień Polonii i Polaków za Granicą",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-03",
-    "name": "Święto Narodowe Trzeciego Maja",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -5201,14 +4705,6 @@
   },
   {
     "date": "2032-05-16",
-    "name": "Zielone Świątki",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-05-16",
     "name": "Święto Straży Granicznej",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -5222,14 +4718,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2032-05-27",
-    "name": "Dzień Bożego Ciała",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2032-05-27",
@@ -5385,14 +4873,6 @@
   },
   {
     "date": "2032-08-15",
-    "name": "Wniebowzięcie Najświętszej Marii Panny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-08-15",
     "name": "Święto Wojska Polskiego",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -5544,22 +5024,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-11-01",
-    "name": "Uroczystość Wszystkich Świętych",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-11-11",
-    "name": "Narodowe Święto Niepodległości",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-11-16",
     "name": "Dzień Służby Zagranicznej",
     "isPublic": false,
@@ -5638,46 +5102,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2032-12-24",
-    "name": "Wigilia Bożego Narodzenia",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-12-25",
-    "name": "Boże Narodzenie (pierwszy dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-12-26",
-    "name": "Boże Narodzenie (drugi dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-01-01",
-    "name": "Nowy Rok",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-01-06",
-    "name": "Święto Trzech Króli",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2033-01-21",
@@ -5846,22 +5270,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-04-17",
-    "name": "Niedziela Wielkanocna",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-04-18",
-    "name": "Poniedziałek Wielkanocny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2033-04-19",
     "name": "Rocznica wybuchu powstania w getcie warszawskim",
     "isPublic": false,
@@ -5878,25 +5286,9 @@
     "isReligious": false
   },
   {
-    "date": "2033-05-01",
-    "name": "Święto Państwowe",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-05-02",
     "name": "Dzień Polonii i Polaków za Granicą",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-05-03",
-    "name": "Święto Narodowe Trzeciego Maja",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -6006,14 +5398,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-06-05",
-    "name": "Zielone Świątki",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2033-06-09",
     "name": "Dzień Księgowego",
     "isPublic": false,
@@ -6028,14 +5412,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2033-06-16",
-    "name": "Dzień Bożego Ciała",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2033-06-20",
@@ -6132,14 +5508,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2033-08-15",
-    "name": "Wniebowzięcie Najświętszej Marii Panny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2033-08-15",
@@ -6294,22 +5662,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-11-01",
-    "name": "Uroczystość Wszystkich Świętych",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-11-11",
-    "name": "Narodowe Święto Niepodległości",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-11-16",
     "name": "Dzień Służby Zagranicznej",
     "isPublic": false,
@@ -6388,46 +5740,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2033-12-24",
-    "name": "Wigilia Bożego Narodzenia",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-12-25",
-    "name": "Boże Narodzenie (pierwszy dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-12-26",
-    "name": "Boże Narodzenie (drugi dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-01-01",
-    "name": "Nowy Rok",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-01-06",
-    "name": "Święto Trzech Króli",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2034-01-21",
@@ -6588,22 +5900,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-04-09",
-    "name": "Niedziela Wielkanocna",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-04-10",
-    "name": "Poniedziałek Wielkanocny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2034-04-13",
     "name": "Dzień Pamięci Ofiar Zbrodni Katyńskiej",
     "isPublic": false,
@@ -6628,25 +5924,9 @@
     "isReligious": false
   },
   {
-    "date": "2034-05-01",
-    "name": "Święto Państwowe",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-05-02",
     "name": "Dzień Polonii i Polaków za Granicą",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-05-03",
-    "name": "Święto Narodowe Trzeciego Maja",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -6732,14 +6012,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-05-28",
-    "name": "Zielone Świątki",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2034-05-29",
     "name": "Dzień Weterana Działań poza Granicami Państwa",
     "isPublic": false,
@@ -6762,14 +6034,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2034-06-08",
-    "name": "Dzień Bożego Ciała",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2034-06-09",
@@ -6882,14 +6146,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2034-08-15",
-    "name": "Wniebowzięcie Najświętszej Marii Panny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2034-08-15",
@@ -7044,22 +6300,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-11-01",
-    "name": "Uroczystość Wszystkich Świętych",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-11-11",
-    "name": "Narodowe Święto Niepodległości",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-11-16",
     "name": "Dzień Służby Zagranicznej",
     "isPublic": false,
@@ -7138,46 +6378,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2034-12-24",
-    "name": "Wigilia Bożego Narodzenia",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-12-25",
-    "name": "Boże Narodzenie (pierwszy dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-12-26",
-    "name": "Boże Narodzenie (drugi dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-01-01",
-    "name": "Nowy Rok",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-01-06",
-    "name": "Święto Trzech Króli",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2035-01-21",
@@ -7330,22 +6530,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-03-25",
-    "name": "Niedziela Wielkanocna",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-03-26",
-    "name": "Poniedziałek Wielkanocny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2035-04-01",
     "name": "Prima Aprilis",
     "isPublic": false,
@@ -7378,25 +6562,9 @@
     "isReligious": false
   },
   {
-    "date": "2035-05-01",
-    "name": "Święto Państwowe",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-05-02",
     "name": "Dzień Polonii i Polaków za Granicą",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-05-03",
-    "name": "Święto Narodowe Trzeciego Maja",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -7450,28 +6618,12 @@
     "isReligious": false
   },
   {
-    "date": "2035-05-13",
-    "name": "Zielone Świątki",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2035-05-16",
     "name": "Święto Straży Granicznej",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2035-05-24",
-    "name": "Dzień Bożego Ciała",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2035-05-24",
@@ -7635,14 +6787,6 @@
   },
   {
     "date": "2035-08-15",
-    "name": "Wniebowzięcie Najświętszej Marii Panny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-08-15",
     "name": "Święto Wojska Polskiego",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -7794,22 +6938,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-11-01",
-    "name": "Uroczystość Wszystkich Świętych",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-11-11",
-    "name": "Narodowe Święto Niepodległości",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-11-16",
     "name": "Dzień Służby Zagranicznej",
     "isPublic": false,
@@ -7888,46 +7016,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2035-12-24",
-    "name": "Wigilia Bożego Narodzenia",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-12-25",
-    "name": "Boże Narodzenie (pierwszy dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-12-26",
-    "name": "Boże Narodzenie (drugi dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-01-01",
-    "name": "Nowy Rok",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-01-06",
-    "name": "Święto Trzech Króli",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2036-01-21",
@@ -8096,22 +7184,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-04-13",
-    "name": "Niedziela Wielkanocna",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-04-14",
-    "name": "Poniedziałek Wielkanocny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2036-04-19",
     "name": "Rocznica wybuchu powstania w getcie warszawskim",
     "isPublic": false,
@@ -8128,25 +7200,9 @@
     "isReligious": false
   },
   {
-    "date": "2036-05-01",
-    "name": "Święto Państwowe",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-05-02",
     "name": "Dzień Polonii i Polaków za Granicą",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-05-03",
-    "name": "Święto Narodowe Trzeciego Maja",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -8240,14 +7296,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-06-01",
-    "name": "Zielone Świątki",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2036-06-04",
     "name": "Dzień Drukarza",
     "isPublic": false,
@@ -8270,14 +7318,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2036-06-12",
-    "name": "Dzień Bożego Ciała",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2036-06-14",
@@ -8382,14 +7422,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2036-08-15",
-    "name": "Wniebowzięcie Najświętszej Marii Panny",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2036-08-15",
@@ -8544,22 +7576,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-11-01",
-    "name": "Uroczystość Wszystkich Świętych",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-11-11",
-    "name": "Narodowe Święto Niepodległości",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-11-16",
     "name": "Dzień Służby Zagranicznej",
     "isPublic": false,
@@ -8638,29 +7654,5 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2036-12-24",
-    "name": "Wigilia Bożego Narodzenia",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-12-25",
-    "name": "Boże Narodzenie (pierwszy dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-12-26",
-    "name": "Boże Narodzenie (drugi dzień)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   }
 ]

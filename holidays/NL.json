@@ -1470,14 +1470,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-01-01",
-    "name": "Nieuwjaarsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-01-06",
     "name": "Driekoningen",
     "isPublic": false,
@@ -1603,30 +1595,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-04-14",
-    "name": "Goede vrijdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-04-16",
-    "name": "Eerste paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-04-17",
-    "name": "Tweede paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2028-04-20",
     "name": "Secretaressedag",
     "isPublic": false,
@@ -1656,14 +1624,6 @@
     }
   },
   {
-    "date": "2028-04-27",
-    "name": "Koningsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-05-01",
     "name": "Dag van de Arbeid",
     "isPublic": false,
@@ -1682,14 +1642,6 @@
   {
     "date": "2028-05-04",
     "name": "Internationale Dag van de Brandweer",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-05-05",
-    "name": "Bevrijdingsdag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1720,36 +1672,12 @@
     "isReligious": false
   },
   {
-    "date": "2028-05-25",
-    "name": "Hemelvaartsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-06-04",
-    "name": "Eerste pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2028-06-04",
     "name": "Opa en Omadag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2028-06-05",
-    "name": "Tweede pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2028-06-17",
@@ -2032,30 +1960,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-12-25",
-    "name": "Eerste kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-12-26",
-    "name": "Tweede kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-01-01",
-    "name": "Nieuwjaarsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-01-06",
     "name": "Driekoningen",
     "isPublic": false,
@@ -2173,36 +2077,12 @@
     }
   },
   {
-    "date": "2029-03-30",
-    "name": "Goede vrijdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2029-04-01",
     "name": "1 april (Aprilgrappendag)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-04-01",
-    "name": "Eerste paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-04-02",
-    "name": "Tweede paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2029-04-19",
@@ -2234,14 +2114,6 @@
     }
   },
   {
-    "date": "2029-04-27",
-    "name": "Koningsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-05-01",
     "name": "Dag van de Arbeid",
     "isPublic": false,
@@ -2266,28 +2138,12 @@
     "isReligious": false
   },
   {
-    "date": "2029-05-05",
-    "name": "Bevrijdingsdag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-05-09",
     "name": "Europadag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-05-10",
-    "name": "Hemelvaartsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2029-05-12",
@@ -2304,22 +2160,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-05-20",
-    "name": "Eerste pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-05-21",
-    "name": "Tweede pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2029-06-04",
@@ -2610,30 +2450,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-12-25",
-    "name": "Eerste kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-12-26",
-    "name": "Tweede kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-01-01",
-    "name": "Nieuwjaarsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-01-06",
     "name": "Driekoningen",
     "isPublic": false,
@@ -2775,30 +2591,6 @@
     }
   },
   {
-    "date": "2030-04-19",
-    "name": "Goede vrijdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-04-21",
-    "name": "Eerste paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-04-22",
-    "name": "Tweede paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2030-04-26",
     "name": "Koningsnacht",
     "isPublic": false,
@@ -2810,14 +2602,6 @@
       "type": "complex",
       "description": "Вечер перед Koningsdag (26 апреля, или 25 апреля если 27 апреля — воскресенье)"
     }
-  },
-  {
-    "date": "2030-04-27",
-    "name": "Koningsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2030-05-01",
@@ -2839,14 +2623,6 @@
     "date": "2030-05-04",
     "name": "Internationale Dag van de Brandweer",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-05-05",
-    "name": "Bevrijdingsdag",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2876,36 +2652,12 @@
     "isReligious": false
   },
   {
-    "date": "2030-05-30",
-    "name": "Hemelvaartsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2030-06-04",
     "name": "Opa en Omadag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2030-06-09",
-    "name": "Eerste pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-06-10",
-    "name": "Tweede pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2030-06-15",
@@ -3188,30 +2940,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-12-25",
-    "name": "Eerste kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-12-26",
-    "name": "Tweede kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-01-01",
-    "name": "Nieuwjaarsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-01-06",
     "name": "Driekoningen",
     "isPublic": false,
@@ -3337,30 +3065,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-04-11",
-    "name": "Goede vrijdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-04-13",
-    "name": "Eerste paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-04-14",
-    "name": "Tweede paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2031-04-17",
     "name": "Secretaressedag",
     "isPublic": false,
@@ -3390,14 +3094,6 @@
     }
   },
   {
-    "date": "2031-04-26",
-    "name": "Koningsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-05-01",
     "name": "Dag van de Arbeid",
     "isPublic": false,
@@ -3416,14 +3112,6 @@
   {
     "date": "2031-05-04",
     "name": "Internationale Dag van de Brandweer",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-05-05",
-    "name": "Bevrijdingsdag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3452,30 +3140,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2031-05-22",
-    "name": "Hemelvaartsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-06-01",
-    "name": "Eerste pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-06-02",
-    "name": "Tweede pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2031-06-04",
@@ -3766,30 +3430,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-12-25",
-    "name": "Eerste kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-12-26",
-    "name": "Tweede kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-01-01",
-    "name": "Nieuwjaarsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-01-06",
     "name": "Driekoningen",
     "isPublic": false,
@@ -3907,30 +3547,6 @@
     }
   },
   {
-    "date": "2032-03-26",
-    "name": "Goede vrijdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-03-28",
-    "name": "Eerste paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-03-29",
-    "name": "Tweede paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2032-04-01",
     "name": "1 april (Aprilgrappendag)",
     "isPublic": false,
@@ -3968,14 +3584,6 @@
     }
   },
   {
-    "date": "2032-04-27",
-    "name": "Koningsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-05-01",
     "name": "Dag van de Arbeid",
     "isPublic": false,
@@ -4000,22 +3608,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-05-05",
-    "name": "Bevrijdingsdag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-06",
-    "name": "Hemelvaartsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2032-05-09",
     "name": "Europadag",
     "isPublic": false,
@@ -4030,22 +3622,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2032-05-16",
-    "name": "Eerste pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-05-17",
-    "name": "Tweede pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2032-05-17",
@@ -4344,30 +3920,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-12-25",
-    "name": "Eerste kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-12-26",
-    "name": "Tweede kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-01-01",
-    "name": "Nieuwjaarsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-01-06",
     "name": "Driekoningen",
     "isPublic": false,
@@ -4493,30 +4045,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-04-15",
-    "name": "Goede vrijdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-04-17",
-    "name": "Eerste paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-04-18",
-    "name": "Tweede paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2033-04-21",
     "name": "Secretaressedag",
     "isPublic": false,
@@ -4546,14 +4074,6 @@
     }
   },
   {
-    "date": "2033-04-27",
-    "name": "Koningsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-05-01",
     "name": "Dag van de Arbeid",
     "isPublic": false,
@@ -4572,14 +4092,6 @@
   {
     "date": "2033-05-04",
     "name": "Internationale Dag van de Brandweer",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-05-05",
-    "name": "Bevrijdingsdag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4610,36 +4122,12 @@
     "isReligious": false
   },
   {
-    "date": "2033-05-26",
-    "name": "Hemelvaartsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2033-06-04",
     "name": "Opa en Omadag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2033-06-05",
-    "name": "Eerste pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-06-06",
-    "name": "Tweede pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2033-06-18",
@@ -4922,30 +4410,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-12-25",
-    "name": "Eerste kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-12-26",
-    "name": "Tweede kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-01-01",
-    "name": "Nieuwjaarsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-01-06",
     "name": "Driekoningen",
     "isPublic": false,
@@ -5071,30 +4535,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-04-07",
-    "name": "Goede vrijdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-04-09",
-    "name": "Eerste paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-04-10",
-    "name": "Tweede paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2034-04-20",
     "name": "Secretaressedag",
     "isPublic": false,
@@ -5124,14 +4564,6 @@
     }
   },
   {
-    "date": "2034-04-27",
-    "name": "Koningsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-05-01",
     "name": "Dag van de Arbeid",
     "isPublic": false,
@@ -5150,14 +4582,6 @@
   {
     "date": "2034-05-04",
     "name": "Internationale Dag van de Brandweer",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-05-05",
-    "name": "Bevrijdingsdag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5186,30 +4610,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2034-05-18",
-    "name": "Hemelvaartsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-05-28",
-    "name": "Eerste pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-05-29",
-    "name": "Tweede pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2034-06-04",
@@ -5500,30 +4900,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-12-25",
-    "name": "Eerste kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-12-26",
-    "name": "Tweede kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-01-01",
-    "name": "Nieuwjaarsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-01-06",
     "name": "Driekoningen",
     "isPublic": false,
@@ -5641,30 +5017,6 @@
     }
   },
   {
-    "date": "2035-03-23",
-    "name": "Goede vrijdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-03-25",
-    "name": "Eerste paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-03-26",
-    "name": "Tweede paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2035-04-01",
     "name": "1 april (Aprilgrappendag)",
     "isPublic": false,
@@ -5702,28 +5054,12 @@
     }
   },
   {
-    "date": "2035-04-27",
-    "name": "Koningsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-05-01",
     "name": "Dag van de Arbeid",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2035-05-03",
-    "name": "Hemelvaartsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2035-05-04",
@@ -5737,14 +5073,6 @@
     "date": "2035-05-04",
     "name": "Internationale Dag van de Brandweer",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-05-05",
-    "name": "Bevrijdingsdag",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -5764,22 +5092,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2035-05-13",
-    "name": "Eerste pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-05-14",
-    "name": "Tweede pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2035-05-17",
@@ -6078,30 +5390,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-12-25",
-    "name": "Eerste kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-12-26",
-    "name": "Tweede kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-01-01",
-    "name": "Nieuwjaarsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-01-06",
     "name": "Driekoningen",
     "isPublic": false,
@@ -6227,30 +5515,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-04-11",
-    "name": "Goede vrijdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-04-13",
-    "name": "Eerste paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-04-14",
-    "name": "Tweede paasdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2036-04-17",
     "name": "Secretaressedag",
     "isPublic": false,
@@ -6280,14 +5544,6 @@
     }
   },
   {
-    "date": "2036-04-26",
-    "name": "Koningsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-05-01",
     "name": "Dag van de Arbeid",
     "isPublic": false,
@@ -6306,14 +5562,6 @@
   {
     "date": "2036-05-04",
     "name": "Internationale Dag van de Brandweer",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-05-05",
-    "name": "Bevrijdingsdag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6342,30 +5590,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2036-05-22",
-    "name": "Hemelvaartsdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-06-01",
-    "name": "Eerste pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-06-02",
-    "name": "Tweede pinksterdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2036-06-04",
@@ -6654,21 +5878,5 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2036-12-25",
-    "name": "Eerste kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-12-26",
-    "name": "Tweede kerstdag",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   }
 ]

@@ -1464,38 +1464,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-01-01",
-    "name": "New Year's Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-01-03",
-    "name": "New Year's Day (TAS)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-01-03",
-    "name": "New Year's Day (observed)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-01-26",
-    "name": "Australia Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-02-14",
     "name": "Valentine's Day",
     "isPublic": false,
@@ -1544,14 +1512,6 @@
     }
   },
   {
-    "date": "2028-03-06",
-    "name": "Labour Day (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-03-08",
     "name": "International Women's Day",
     "isPublic": false,
@@ -1570,22 +1530,6 @@
   {
     "date": "2028-03-13",
     "name": "Canberra Day (ACT)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-03-13",
-    "name": "Eight Hours Day (TAS)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-03-13",
-    "name": "Labour Day (VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1616,30 +1560,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-04-14",
-    "name": "Good Friday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-04-17",
-    "name": "Easter Monday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-04-25",
-    "name": "ANZAC Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-04-29",
     "name": "World Veterinary Day",
     "isPublic": false,
@@ -1654,22 +1574,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2028-05-01",
-    "name": "Labour Day (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-05-01",
-    "name": "May Day (NT)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2028-05-04",
@@ -1786,14 +1690,6 @@
   {
     "date": "2028-06-06",
     "name": "Queensland Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-06-12",
-    "name": "King's Birthday (ACT/NSW/NT/SA/TAS/VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1969,14 +1865,6 @@
   },
   {
     "date": "2028-09-25",
-    "name": "King's Birthday (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-09-25",
     "name": "World Pharmacist Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -1994,22 +1882,6 @@
   {
     "date": "2028-09-29",
     "name": "National Police Remembrance Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-10-02",
-    "name": "King's Birthday (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-10-02",
-    "name": "Labour Day (ACT/NSW/SA)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2064,41 +1936,9 @@
     "isReligious": false
   },
   {
-    "date": "2028-12-25",
-    "name": "Christmas Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-12-26",
-    "name": "Boxing Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-12-26",
     "name": "Proclamation Day (SA)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-01-01",
-    "name": "New Year's Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-01-26",
-    "name": "Australia Day",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2152,14 +1992,6 @@
     }
   },
   {
-    "date": "2029-03-05",
-    "name": "Labour Day (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-03-08",
     "name": "International Women's Day",
     "isPublic": false,
@@ -2184,36 +2016,12 @@
     "isReligious": false
   },
   {
-    "date": "2029-03-12",
-    "name": "Eight Hours Day (TAS)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-03-12",
-    "name": "Labour Day (VIC)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-03-17",
     "name": "St Patrick's Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-03-30",
-    "name": "Good Friday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2029-03-31",
@@ -2227,22 +2035,6 @@
     "date": "2029-04-01",
     "name": "April Fools' Day",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-04-02",
-    "name": "Easter Monday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-04-25",
-    "name": "ANZAC Day",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2274,22 +2066,6 @@
   {
     "date": "2029-05-05",
     "name": "International Day of the Midwife",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-05-07",
-    "name": "Labour Day (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-05-07",
-    "name": "May Day (NT)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2394,14 +2170,6 @@
   {
     "date": "2029-06-06",
     "name": "Queensland Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-06-11",
-    "name": "King's Birthday (ACT/NSW/NT/SA/TAS/VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2576,14 +2344,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-09-24",
-    "name": "King's Birthday (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-09-25",
     "name": "World Pharmacist Day",
     "isPublic": false,
@@ -2602,22 +2362,6 @@
   {
     "date": "2029-09-29",
     "name": "National Police Remembrance Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-01",
-    "name": "King's Birthday (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-01",
-    "name": "Labour Day (ACT/NSW/SA)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2672,50 +2416,10 @@
     "isReligious": false
   },
   {
-    "date": "2029-12-25",
-    "name": "Christmas Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-12-26",
-    "name": "Boxing Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-12-26",
     "name": "Proclamation Day (SA)",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-01-01",
-    "name": "New Year's Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-01-26",
-    "name": "Australia Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-01-28",
-    "name": "Australia Day (observed)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -2768,14 +2472,6 @@
     }
   },
   {
-    "date": "2030-03-04",
-    "name": "Labour Day (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-03-08",
     "name": "International Women's Day",
     "isPublic": false,
@@ -2794,22 +2490,6 @@
   {
     "date": "2030-03-11",
     "name": "Canberra Day (ACT)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-03-11",
-    "name": "Eight Hours Day (TAS)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-03-11",
-    "name": "Labour Day (VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2835,30 +2515,6 @@
     "date": "2030-04-01",
     "name": "April Fools' Day",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-04-19",
-    "name": "Good Friday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-04-22",
-    "name": "Easter Monday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-04-25",
-    "name": "ANZAC Day",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2890,22 +2546,6 @@
   {
     "date": "2030-05-05",
     "name": "International Day of the Midwife",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-05-06",
-    "name": "Labour Day (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-05-06",
-    "name": "May Day (NT)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3010,14 +2650,6 @@
   {
     "date": "2030-06-06",
     "name": "Queensland Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-06-10",
-    "name": "King's Birthday (ACT/NSW/NT/SA/TAS/VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3216,30 +2848,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-09-30",
-    "name": "King's Birthday (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-10-07",
-    "name": "King's Birthday (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-10-07",
-    "name": "Labour Day (ACT/NSW/SA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-10-25",
     "name": "World Teachers' Day (Australia)",
     "isPublic": false,
@@ -3288,50 +2896,10 @@
     "isReligious": false
   },
   {
-    "date": "2030-12-25",
-    "name": "Christmas Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-12-26",
-    "name": "Boxing Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-12-26",
     "name": "Proclamation Day (SA)",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-01-01",
-    "name": "New Year's Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-01-26",
-    "name": "Australia Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-01-27",
-    "name": "Australia Day (observed)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -3384,14 +2952,6 @@
     }
   },
   {
-    "date": "2031-03-03",
-    "name": "Labour Day (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-03-08",
     "name": "International Women's Day",
     "isPublic": false,
@@ -3410,22 +2970,6 @@
   {
     "date": "2031-03-10",
     "name": "Canberra Day (ACT)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-03-10",
-    "name": "Eight Hours Day (TAS)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-03-10",
-    "name": "Labour Day (VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3451,30 +2995,6 @@
     "date": "2031-04-01",
     "name": "April Fools' Day",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-04-11",
-    "name": "Good Friday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-04-14",
-    "name": "Easter Monday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-04-25",
-    "name": "ANZAC Day",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3506,22 +3026,6 @@
   {
     "date": "2031-05-05",
     "name": "International Day of the Midwife",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-05-05",
-    "name": "Labour Day (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-05-05",
-    "name": "May Day (NT)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3626,14 +3130,6 @@
   {
     "date": "2031-06-06",
     "name": "Queensland Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-06-09",
-    "name": "King's Birthday (ACT/NSW/NT/SA/TAS/VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3825,31 +3321,7 @@
   },
   {
     "date": "2031-09-29",
-    "name": "King's Birthday (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-09-29",
     "name": "National Police Remembrance Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-06",
-    "name": "King's Birthday (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-06",
-    "name": "Labour Day (ACT/NSW/SA)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3904,41 +3376,9 @@
     "isReligious": false
   },
   {
-    "date": "2031-12-25",
-    "name": "Christmas Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-12-26",
-    "name": "Boxing Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-12-26",
     "name": "Proclamation Day (SA)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-01-01",
-    "name": "New Year's Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-01-26",
-    "name": "Australia Day",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3962,14 +3402,6 @@
   {
     "date": "2032-03-01",
     "name": "Australian Army Birthday",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-03-01",
-    "name": "Labour Day (WA)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4017,23 +3449,7 @@
   },
   {
     "date": "2032-03-08",
-    "name": "Eight Hours Day (TAS)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-03-08",
     "name": "International Women's Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-03-08",
-    "name": "Labour Day (VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4043,22 +3459,6 @@
     "date": "2032-03-17",
     "name": "St Patrick's Day",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-03-26",
-    "name": "Good Friday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-03-29",
-    "name": "Easter Monday",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -4096,14 +3496,6 @@
     }
   },
   {
-    "date": "2032-04-25",
-    "name": "ANZAC Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-04-26",
     "name": "ANZAC Day (ACT/NT/QLD)",
     "isPublic": false,
@@ -4116,22 +3508,6 @@
     "name": "ANZAC Day (observed) (WA)",
     "isPublic": false,
     "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-03",
-    "name": "Labour Day (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-03",
-    "name": "May Day (NT)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
@@ -4250,14 +3626,6 @@
   {
     "date": "2032-06-07",
     "name": "Western Australia Day (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-06-14",
-    "name": "King's Birthday (ACT/NSW/NT/SA/TAS/VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4448,32 +3816,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-09-27",
-    "name": "King's Birthday (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-09-29",
     "name": "National Police Remembrance Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-04",
-    "name": "King's Birthday (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-04",
-    "name": "Labour Day (ACT/NSW/SA)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4528,73 +3872,9 @@
     "isReligious": false
   },
   {
-    "date": "2032-12-25",
-    "name": "Christmas Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-12-26",
-    "name": "Boxing Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-12-26",
     "name": "Proclamation Day (SA)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-12-27",
-    "name": "Christmas Day (observed)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-12-28",
-    "name": "Boxing Day (observed)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-01-01",
-    "name": "New Year's Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-01-03",
-    "name": "New Year's Day (TAS)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-01-03",
-    "name": "New Year's Day (observed)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-01-26",
-    "name": "Australia Day",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -4648,14 +3928,6 @@
     }
   },
   {
-    "date": "2033-03-07",
-    "name": "Labour Day (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-03-08",
     "name": "International Women's Day",
     "isPublic": false,
@@ -4674,22 +3946,6 @@
   {
     "date": "2033-03-14",
     "name": "Canberra Day (ACT)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-03-14",
-    "name": "Eight Hours Day (TAS)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-03-14",
-    "name": "Labour Day (VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4720,30 +3976,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-04-15",
-    "name": "Good Friday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-04-18",
-    "name": "Easter Monday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-04-25",
-    "name": "ANZAC Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-04-30",
     "name": "World Veterinary Day",
     "isPublic": false,
@@ -4758,22 +3990,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2033-05-02",
-    "name": "Labour Day (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-05-02",
-    "name": "May Day (NT)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2033-05-04",
@@ -4890,14 +4106,6 @@
   {
     "date": "2033-06-06",
     "name": "Western Australia Day (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-06-13",
-    "name": "King's Birthday (ACT/NSW/NT/SA/TAS/VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5088,32 +4296,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-09-26",
-    "name": "King's Birthday (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-09-29",
     "name": "National Police Remembrance Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-03",
-    "name": "King's Birthday (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-03",
-    "name": "Labour Day (ACT/NSW/SA)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5168,89 +4352,9 @@
     "isReligious": false
   },
   {
-    "date": "2033-12-25",
-    "name": "Christmas Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-12-26",
-    "name": "Boxing Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-26",
-    "name": "Boxing Day; Christmas Day (observed) (NT/WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-26",
-    "name": "Christmas Day (observed); Proclamation Day (SA)",
-    "isPublic": false,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-12-26",
     "name": "Proclamation Day (SA)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-27",
-    "name": "Boxing Day (observed) (NT/WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-27",
-    "name": "Christmas Day (observed)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-01-01",
-    "name": "New Year's Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-01-02",
-    "name": "New Year's Day (TAS)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-01-02",
-    "name": "New Year's Day (observed)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-01-26",
-    "name": "Australia Day",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -5304,14 +4408,6 @@
     }
   },
   {
-    "date": "2034-03-06",
-    "name": "Labour Day (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-03-08",
     "name": "International Women's Day",
     "isPublic": false,
@@ -5330,22 +4426,6 @@
   {
     "date": "2034-03-13",
     "name": "Canberra Day (ACT)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-03-13",
-    "name": "Eight Hours Day (TAS)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-03-13",
-    "name": "Labour Day (VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5376,30 +4456,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-04-07",
-    "name": "Good Friday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-04-10",
-    "name": "Easter Monday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-04-25",
-    "name": "ANZAC Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-04-29",
     "name": "World Veterinary Day",
     "isPublic": false,
@@ -5414,22 +4470,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2034-05-01",
-    "name": "Labour Day (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-05-01",
-    "name": "May Day (NT)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2034-05-04",
@@ -5546,14 +4586,6 @@
   {
     "date": "2034-06-06",
     "name": "Queensland Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-06-12",
-    "name": "King's Birthday (ACT/NSW/NT/SA/TAS/VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5729,14 +4761,6 @@
   },
   {
     "date": "2034-09-25",
-    "name": "King's Birthday (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-09-25",
     "name": "World Pharmacist Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -5754,22 +4778,6 @@
   {
     "date": "2034-09-29",
     "name": "National Police Remembrance Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-10-02",
-    "name": "King's Birthday (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-10-02",
-    "name": "Labour Day (ACT/NSW/SA)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5824,41 +4832,9 @@
     "isReligious": false
   },
   {
-    "date": "2034-12-25",
-    "name": "Christmas Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-12-26",
-    "name": "Boxing Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-12-26",
     "name": "Proclamation Day (SA)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-01-01",
-    "name": "New Year's Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-01-26",
-    "name": "Australia Day",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -5912,14 +4888,6 @@
     }
   },
   {
-    "date": "2035-03-05",
-    "name": "Labour Day (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-03-08",
     "name": "International Women's Day",
     "isPublic": false,
@@ -5944,41 +4912,9 @@
     "isReligious": false
   },
   {
-    "date": "2035-03-12",
-    "name": "Eight Hours Day (TAS)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-03-12",
-    "name": "Labour Day (VIC)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-03-17",
     "name": "St Patrick's Day",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-03-23",
-    "name": "Good Friday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-03-26",
-    "name": "Easter Monday",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -5995,14 +4931,6 @@
     "date": "2035-04-01",
     "name": "April Fools' Day",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-04-25",
-    "name": "ANZAC Day",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -6034,22 +4962,6 @@
   {
     "date": "2035-05-05",
     "name": "International Day of the Midwife",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-05-07",
-    "name": "Labour Day (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-05-07",
-    "name": "May Day (NT)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6154,14 +5066,6 @@
   {
     "date": "2035-06-06",
     "name": "Queensland Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-06-11",
-    "name": "King's Birthday (ACT/NSW/NT/SA/TAS/VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6336,14 +5240,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-09-24",
-    "name": "King's Birthday (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-09-25",
     "name": "World Pharmacist Day",
     "isPublic": false,
@@ -6362,22 +5258,6 @@
   {
     "date": "2035-09-29",
     "name": "National Police Remembrance Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-01",
-    "name": "King's Birthday (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-01",
-    "name": "Labour Day (ACT/NSW/SA)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6432,50 +5312,10 @@
     "isReligious": false
   },
   {
-    "date": "2035-12-25",
-    "name": "Christmas Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-12-26",
-    "name": "Boxing Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-12-26",
     "name": "Proclamation Day (SA)",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-01-01",
-    "name": "New Year's Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-01-26",
-    "name": "Australia Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-01-28",
-    "name": "Australia Day (observed)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -6528,14 +5368,6 @@
     }
   },
   {
-    "date": "2036-03-03",
-    "name": "Labour Day (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-03-08",
     "name": "International Women's Day",
     "isPublic": false,
@@ -6554,22 +5386,6 @@
   {
     "date": "2036-03-10",
     "name": "Canberra Day (ACT)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-03-10",
-    "name": "Eight Hours Day (TAS)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-03-10",
-    "name": "Labour Day (VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6595,30 +5411,6 @@
     "date": "2036-04-01",
     "name": "April Fools' Day",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-04-11",
-    "name": "Good Friday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-04-14",
-    "name": "Easter Monday",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-04-25",
-    "name": "ANZAC Day",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -6650,22 +5442,6 @@
   {
     "date": "2036-05-05",
     "name": "International Day of the Midwife",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-05-05",
-    "name": "Labour Day (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-05-05",
-    "name": "May Day (NT)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6770,14 +5546,6 @@
   {
     "date": "2036-06-06",
     "name": "Queensland Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-06-09",
-    "name": "King's Birthday (ACT/NSW/NT/SA/TAS/VIC)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6969,31 +5737,7 @@
   },
   {
     "date": "2036-09-29",
-    "name": "King's Birthday (WA)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-09-29",
     "name": "National Police Remembrance Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-06",
-    "name": "King's Birthday (QLD)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-06",
-    "name": "Labour Day (ACT/NSW/SA)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7043,22 +5787,6 @@
     "date": "2036-11-04",
     "name": "Melbourne Cup Day (VIC)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-12-25",
-    "name": "Christmas Day",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-12-26",
-    "name": "Boxing Day",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false

@@ -3832,14 +3832,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-02-12",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-02-21",
     "name": "日刊新聞創刊の日",
     "isPublic": false,
@@ -3993,14 +3985,6 @@
     "name": "子ども読書の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-04-30",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -4421,14 +4405,6 @@
     "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-09-24",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -4944,14 +4920,6 @@
     }
   },
   {
-    "date": "2030-05-06",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-05-10",
     "name": "愛鳥週間（開始）",
     "isPublic": false,
@@ -5220,14 +5188,6 @@
     "name": "長崎原爆の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-08-12",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -5527,14 +5487,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-11-04",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-11-09",
     "name": "119番の日",
     "isPublic": false,
@@ -5748,14 +5700,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-02-24",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-03-07",
     "name": "消防記念日",
     "isPublic": false,
@@ -5892,14 +5836,6 @@
       "type": "complex",
       "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
     }
-  },
-  {
-    "date": "2031-05-06",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2031-05-10",
@@ -6521,14 +6457,6 @@
     "name": "ホテルの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-11-24",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -7227,14 +7155,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-09-21",
-    "name": "国民の休日",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-09-23",
     "name": "不動産の日",
     "isPublic": false,
@@ -7659,14 +7579,6 @@
       "type": "complex",
       "description": "За 3 дня до весеннего равноденствия (春分の日)"
     }
-  },
-  {
-    "date": "2033-03-21",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2033-03-22",
@@ -8437,14 +8349,6 @@
     "name": "世界人権デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-01-02",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -9436,14 +9340,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-02-12",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-02-21",
     "name": "日刊新聞創刊の日",
     "isPublic": false,
@@ -9597,14 +9493,6 @@
     "name": "子ども読書の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-04-30",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -10025,14 +9913,6 @@
     "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-09-24",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -10546,14 +10426,6 @@
       "type": "complex",
       "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
     }
-  },
-  {
-    "date": "2036-05-06",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2036-05-10",
@@ -11175,14 +11047,6 @@
     "name": "ホテルの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-11-24",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },

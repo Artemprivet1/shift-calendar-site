@@ -2102,14 +2102,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-01-03",
-    "name": "Substitute Bank Holiday for New Year's Day",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-01-05",
     "name": "Twelfth Night",
     "isPublic": false,
@@ -5592,34 +5584,10 @@
     }
   },
   {
-    "date": "2032-12-27",
-    "name": "Substitute Bank Holiday for Christmas Day",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-12-28",
-    "name": "Substitute Bank Holiday for Boxing Day",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-01-02",
     "name": "2nd January (Scotland)",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-01-03",
-    "name": "Substitute Bank Holiday for New Year's Day",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -6314,26 +6282,10 @@
     }
   },
   {
-    "date": "2033-12-27",
-    "name": "Substitute Bank Holiday for Christmas Day",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-01-02",
     "name": "2nd January (Scotland)",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-01-02",
-    "name": "Substitute Bank Holiday for New Year's Day",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },

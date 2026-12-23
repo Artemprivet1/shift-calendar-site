@@ -1929,22 +1929,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-01-01",
-    "name": "Tết Dương lịch",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-01-03",
-    "name": "Tết Dương lịch (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-01-09",
     "name": "Ngày Học sinh - Sinh viên Việt Nam",
     "isPublic": false,
@@ -1966,54 +1950,6 @@
       "lunarDay": 23,
       "description": "23-й день 12-го лунного месяца (вьетнамский календарь UTC+7)"
     }
-  },
-  {
-    "date": "2028-01-24",
-    "name": "29 Tết",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-01-25",
-    "name": "Giao thừa Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-01-26",
-    "name": "Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-01-27",
-    "name": "Mùng hai Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-01-28",
-    "name": "Mùng ba Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-01-29",
-    "name": "Mùng bốn Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2028-02-03",
@@ -2135,14 +2071,6 @@
   },
   {
     "date": "2028-04-04",
-    "name": "Ngày Giỗ Tổ Hùng Vương",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-04-04",
     "name": "Ngày thành lập Hội Nhà văn Việt Nam",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -2170,30 +2098,6 @@
     "name": "Ngày truyền thống ngành Xây dựng Việt Nam",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-04-30",
-    "name": "Ngày Chiến thắng",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-05-01",
-    "name": "Ngày Quốc tế Lao động",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-05-02",
-    "name": "Ngày Chiến thắng (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -2436,22 +2340,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-09-01",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-09-02",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-09-03",
     "name": "Lễ Vu Lan (Rằm tháng Bảy)",
     "isPublic": false,
@@ -2465,14 +2353,6 @@
       "lunarDay": 15,
       "description": "15-й день 7-го лунного месяца (вьетнамский календарь UTC+7)"
     }
-  },
-  {
-    "date": "2028-09-04",
-    "name": "Quốc khánh (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2028-09-05",
@@ -2665,14 +2545,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-11-24",
-    "name": "Ngày Văn hóa Việt Nam",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-11-27",
     "name": "Ngày truyền thống ngành Dầu khí Việt Nam",
     "isPublic": false,
@@ -2700,14 +2572,6 @@
     "date": "2028-12-22",
     "name": "Ngày thành lập Quân đội nhân dân Việt Nam",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-01-01",
-    "name": "Tết Dương lịch",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2744,49 +2608,9 @@
     }
   },
   {
-    "date": "2029-02-12",
-    "name": "Giao thừa Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-02-13",
-    "name": "Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-02-14",
-    "name": "Mùng hai Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-02-14",
     "name": "Ngày lễ tình nhân (Valentine)",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-02-15",
-    "name": "Mùng ba Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-02-16",
-    "name": "Mùng bốn Tết Nguyên Đán",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2910,14 +2734,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-04-23",
-    "name": "Ngày Giỗ Tổ Hùng Vương",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-04-27",
     "name": "Ngày Kiến trúc Việt Nam",
     "isPublic": false,
@@ -2929,22 +2745,6 @@
     "date": "2029-04-29",
     "name": "Ngày truyền thống ngành Xây dựng Việt Nam",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-04-30",
-    "name": "Ngày Chiến thắng",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-05-01",
-    "name": "Ngày Quốc tế Lao động",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3203,30 +3003,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-09-02",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-09-03",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-09-04",
-    "name": "Quốc khánh (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-09-05",
     "name": "Ngày toàn dân đưa trẻ đến trường",
     "isPublic": false,
@@ -3417,22 +3193,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-11-24",
-    "name": "Ngày Văn hóa Việt Nam",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-11-26",
-    "name": "Ngày Văn hóa Việt Nam (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-11-27",
     "name": "Ngày truyền thống ngành Dầu khí Việt Nam",
     "isPublic": false,
@@ -3465,14 +3225,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-01-01",
-    "name": "Tết Dương lịch",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-01-09",
     "name": "Ngày Học sinh - Sinh viên Việt Nam",
     "isPublic": false,
@@ -3496,65 +3248,9 @@
     }
   },
   {
-    "date": "2030-01-31",
-    "name": "29 Tết",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-02-01",
-    "name": "Giao thừa Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-02-02",
-    "name": "Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-02-03",
-    "name": "Mùng hai Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-02-03",
     "name": "Ngày thành lập Đảng Cộng sản Việt Nam",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-02-04",
-    "name": "Mùng ba Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-02-05",
-    "name": "Mùng bốn Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-02-06",
-    "name": "Mùng năm Tết Nguyên Đán",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3678,14 +3374,6 @@
     }
   },
   {
-    "date": "2030-04-12",
-    "name": "Ngày Giỗ Tổ Hùng Vương",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-04-21",
     "name": "Ngày Sách và Văn hóa đọc Việt Nam",
     "isPublic": false,
@@ -3705,22 +3393,6 @@
     "date": "2030-04-29",
     "name": "Ngày truyền thống ngành Xây dựng Việt Nam",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-04-30",
-    "name": "Ngày Chiến thắng",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-05-01",
-    "name": "Ngày Quốc tế Lao động",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3979,22 +3651,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-09-02",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-09-03",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-09-05",
     "name": "Ngày toàn dân đưa trẻ đến trường",
     "isPublic": false,
@@ -4185,22 +3841,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-11-24",
-    "name": "Ngày Văn hóa Việt Nam",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-11-25",
-    "name": "Ngày Văn hóa Việt Nam (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-11-27",
     "name": "Ngày truyền thống ngành Dầu khí Việt Nam",
     "isPublic": false,
@@ -4233,14 +3873,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-01-01",
-    "name": "Tết Dương lịch",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-01-09",
     "name": "Ngày Học sinh - Sinh viên Việt Nam",
     "isPublic": false,
@@ -4262,62 +3894,6 @@
       "lunarDay": 23,
       "description": "23-й день 12-го лунного месяца (вьетнамский календарь UTC+7)"
     }
-  },
-  {
-    "date": "2031-01-21",
-    "name": "29 Tết",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-01-22",
-    "name": "Giao thừa Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-01-23",
-    "name": "Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-01-24",
-    "name": "Mùng hai Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-01-25",
-    "name": "Mùng ba Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-01-26",
-    "name": "Mùng bốn Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-01-27",
-    "name": "Mùng năm Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2031-02-03",
@@ -4431,14 +4007,6 @@
   },
   {
     "date": "2031-04-01",
-    "name": "Ngày Giỗ Tổ Hùng Vương",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-04-01",
     "name": "Ngày truyền thống ngành Thủy sản Việt Nam",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -4473,22 +4041,6 @@
     "date": "2031-04-29",
     "name": "Ngày truyền thống ngành Xây dựng Việt Nam",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-04-30",
-    "name": "Ngày Chiến thắng",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-05-01",
-    "name": "Ngày Quốc tế Lao động",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -4747,22 +4299,6 @@
     }
   },
   {
-    "date": "2031-09-01",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-09-02",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-09-05",
     "name": "Ngày toàn dân đưa trẻ đến trường",
     "isPublic": false,
@@ -4953,14 +4489,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-11-24",
-    "name": "Ngày Văn hóa Việt Nam",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-11-27",
     "name": "Ngày truyền thống ngành Dầu khí Việt Nam",
     "isPublic": false,
@@ -4988,14 +4516,6 @@
     "date": "2031-12-22",
     "name": "Ngày thành lập Quân đội nhân dân Việt Nam",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-01-01",
-    "name": "Tết Dương lịch",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -5030,54 +4550,6 @@
       "lunarDay": 23,
       "description": "23-й день 12-го лунного месяца (вьетнамский календарь UTC+7)"
     }
-  },
-  {
-    "date": "2032-02-09",
-    "name": "29 Tết",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-02-10",
-    "name": "Giao thừa Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-02-11",
-    "name": "Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-02-12",
-    "name": "Mùng hai Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-02-13",
-    "name": "Mùng ba Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-02-14",
-    "name": "Mùng bốn Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2032-02-14",
@@ -5198,14 +4670,6 @@
     }
   },
   {
-    "date": "2032-04-19",
-    "name": "Ngày Giỗ Tổ Hùng Vương",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-04-21",
     "name": "Ngày Sách và Văn hóa đọc Việt Nam",
     "isPublic": false,
@@ -5226,30 +4690,6 @@
     "name": "Ngày truyền thống ngành Xây dựng Việt Nam",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-04-30",
-    "name": "Ngày Chiến thắng",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-01",
-    "name": "Ngày Quốc tế Lao động",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-03",
-    "name": "Ngày Quốc tế Lao động (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -5507,22 +4947,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-09-02",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-09-03",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-09-05",
     "name": "Ngày toàn dân đưa trẻ đến trường",
     "isPublic": false,
@@ -5713,14 +5137,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-11-24",
-    "name": "Ngày Văn hóa Việt Nam",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-11-27",
     "name": "Ngày truyền thống ngành Dầu khí Việt Nam",
     "isPublic": false,
@@ -5753,22 +5169,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-01-01",
-    "name": "Tết Dương lịch",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-01-03",
-    "name": "Tết Dương lịch (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-01-09",
     "name": "Ngày Học sinh - Sinh viên Việt Nam",
     "isPublic": false,
@@ -5792,57 +5192,9 @@
     }
   },
   {
-    "date": "2033-01-30",
-    "name": "Giao thừa Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-01-31",
-    "name": "Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-02-01",
-    "name": "Mùng hai Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-02-02",
-    "name": "Mùng ba Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-02-03",
-    "name": "Mùng bốn Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-02-03",
     "name": "Ngày thành lập Đảng Cộng sản Việt Nam",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-02-04",
-    "name": "Mùng năm Tết Nguyên Đán",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -5966,22 +5318,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-04-09",
-    "name": "Ngày Giỗ Tổ Hùng Vương",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-04-11",
-    "name": "Ngày Giỗ Tổ Hùng Vương (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-04-21",
     "name": "Ngày Sách và Văn hóa đọc Việt Nam",
     "isPublic": false,
@@ -6002,38 +5338,6 @@
     "name": "Ngày truyền thống ngành Xây dựng Việt Nam",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-04-30",
-    "name": "Ngày Chiến thắng",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-05-01",
-    "name": "Ngày Quốc tế Lao động",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-05-02",
-    "name": "Ngày Chiến thắng (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-05-03",
-    "name": "Ngày Quốc tế Lao động (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -6291,22 +5595,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-09-01",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-09-02",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-09-05",
     "name": "Ngày Sân khấu Việt Nam",
     "isPublic": false,
@@ -6497,14 +5785,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-11-24",
-    "name": "Ngày Văn hóa Việt Nam",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-11-27",
     "name": "Ngày truyền thống ngành Dầu khí Việt Nam",
     "isPublic": false,
@@ -6533,22 +5813,6 @@
     "name": "Ngày thành lập Quân đội nhân dân Việt Nam",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-01-01",
-    "name": "Tết Dương lịch",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-01-02",
-    "name": "Tết Dương lịch (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -6595,62 +5859,6 @@
     "date": "2034-02-16",
     "name": "Ngày truyền thống Bảo hiểm xã hội Việt Nam",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-02-17",
-    "name": "29 Tết",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-02-18",
-    "name": "Giao thừa Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-02-19",
-    "name": "Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-02-20",
-    "name": "Mùng hai Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-02-21",
-    "name": "Mùng ba Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-02-22",
-    "name": "Mùng bốn Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-02-23",
-    "name": "Mùng năm Tết Nguyên Đán",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -6774,42 +5982,10 @@
     "isReligious": false
   },
   {
-    "date": "2034-04-28",
-    "name": "Ngày Giỗ Tổ Hùng Vương",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-04-29",
     "name": "Ngày truyền thống ngành Xây dựng Việt Nam",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-04-30",
-    "name": "Ngày Chiến thắng",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-05-01",
-    "name": "Ngày Quốc tế Lao động",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-05-02",
-    "name": "Ngày Chiến thắng (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -7067,30 +6243,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-09-01",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-09-02",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-09-04",
-    "name": "Quốc khánh (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-09-05",
     "name": "Ngày toàn dân đưa trẻ đến trường",
     "isPublic": false,
@@ -7281,14 +6433,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-11-24",
-    "name": "Ngày Văn hóa Việt Nam",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-11-27",
     "name": "Ngày truyền thống ngành Dầu khí Việt Nam",
     "isPublic": false,
@@ -7321,14 +6465,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-01-01",
-    "name": "Tết Dương lịch",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-01-09",
     "name": "Ngày Học sinh - Sinh viên Việt Nam",
     "isPublic": false,
@@ -7355,62 +6491,6 @@
     "date": "2035-02-03",
     "name": "Ngày thành lập Đảng Cộng sản Việt Nam",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-02-06",
-    "name": "29 Tết",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-02-07",
-    "name": "Giao thừa Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-02-08",
-    "name": "Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-02-09",
-    "name": "Mùng hai Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-02-10",
-    "name": "Mùng ba Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-02-11",
-    "name": "Mùng bốn Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-02-12",
-    "name": "Mùng năm Tết Nguyên Đán",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -7534,14 +6614,6 @@
     }
   },
   {
-    "date": "2035-04-17",
-    "name": "Ngày Giỗ Tổ Hùng Vương",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-04-21",
     "name": "Ngày Sách và Văn hóa đọc Việt Nam",
     "isPublic": false,
@@ -7561,22 +6633,6 @@
     "date": "2035-04-29",
     "name": "Ngày truyền thống ngành Xây dựng Việt Nam",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-04-30",
-    "name": "Ngày Chiến thắng",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-05-01",
-    "name": "Ngày Quốc tế Lao động",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -7835,30 +6891,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-09-02",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-09-03",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-09-04",
-    "name": "Quốc khánh (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-09-05",
     "name": "Ngày toàn dân đưa trẻ đến trường",
     "isPublic": false,
@@ -8049,22 +7081,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-11-24",
-    "name": "Ngày Văn hóa Việt Nam",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-11-26",
-    "name": "Ngày Văn hóa Việt Nam (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-11-27",
     "name": "Ngày truyền thống ngành Dầu khí Việt Nam",
     "isPublic": false,
@@ -8097,14 +7113,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-01-01",
-    "name": "Tết Dương lịch",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-01-09",
     "name": "Ngày Học sinh - Sinh viên Việt Nam",
     "isPublic": false,
@@ -8126,54 +7134,6 @@
       "lunarDay": 23,
       "description": "23-й день 12-го лунного месяца (вьетнамский календарь UTC+7)"
     }
-  },
-  {
-    "date": "2036-01-27",
-    "name": "Giao thừa Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-01-28",
-    "name": "Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-01-29",
-    "name": "Mùng hai Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-01-30",
-    "name": "Mùng ba Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-01-31",
-    "name": "Mùng bốn Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-02-01",
-    "name": "Mùng năm Tết Nguyên Đán",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2036-02-03",
@@ -8302,22 +7262,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-04-06",
-    "name": "Ngày Giỗ Tổ Hùng Vương",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-04-07",
-    "name": "Ngày Giỗ Tổ Hùng Vương (nghỉ bù)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-04-21",
     "name": "Ngày Sách và Văn hóa đọc Việt Nam",
     "isPublic": false,
@@ -8337,22 +7281,6 @@
     "date": "2036-04-29",
     "name": "Ngày truyền thống ngành Xây dựng Việt Nam",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-04-30",
-    "name": "Ngày Chiến thắng",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-05-01",
-    "name": "Ngày Quốc tế Lao động",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -8596,22 +7524,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-09-01",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-09-02",
-    "name": "Quốc khánh",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-09-05",
     "name": "Lễ Vu Lan (Rằm tháng Bảy)",
     "isPublic": false,
@@ -8812,14 +7724,6 @@
     "date": "2036-11-23",
     "name": "Ngày Di sản Văn hóa Việt Nam",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-11-24",
-    "name": "Ngày Văn hóa Việt Nam",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false

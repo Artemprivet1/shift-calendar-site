@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T21:38:35Z",
+  "updatedAt": "2026-12-23T21:47:00Z",
   "totalCountries": 197,
-  "totalHolidays": 31602,
+  "totalHolidays": 30492,
   "i18nLanguages": [
     "ar",
     "be",
@@ -83,8 +83,8 @@
     },
     "AU": {
       "file": "AU.json",
-      "sha256": "48a505589833402250772a977727cb06e9d72ccb42bbe941b345d3ebaad331e2",
-      "holidayCount": 740
+      "sha256": "2130e7323927d717c39804f4a66e1c342b508f8b5f7299cf1f0ce064135550a4",
+      "holidayCount": 581
     },
     "AZ": {
       "file": "AZ.json",
@@ -178,8 +178,8 @@
     },
     "CA": {
       "file": "CA.json",
-      "sha256": "9cc01c6bc7631c2f0402959606d0b11a34ead29f4b7a9841219a0c2a0d44ef16",
-      "holidayCount": 918
+      "sha256": "9038f130c1e428eb54f5ea4e0dfe4aa6e34367c611786b7e33aa1ecc1695cb12",
+      "holidayCount": 900
     },
     "CD": {
       "file": "CD.json",
@@ -293,8 +293,8 @@
     },
     "EG": {
       "file": "EG.json",
-      "sha256": "ee217c3c0cc8acf601bfe91a530fa1b0c072053505dec1a30470d4fe028c8c2e",
-      "holidayCount": 938
+      "sha256": "a8e73e087851a7972916f705eec51972aa7c6f291592809b10f78f6e4449b752",
+      "holidayCount": 792
     },
     "ER": {
       "file": "ER.json",
@@ -303,8 +303,8 @@
     },
     "ES": {
       "file": "ES.json",
-      "sha256": "56f36cd09a9bffc58b04901f4d6a4d8ab827b6074407f604ea69d5b66fa36238",
-      "holidayCount": 1065
+      "sha256": "e6702bba6408e4e2ec881a0d3d6cec03417818d97ac47d2e86d3f6949302b97e",
+      "holidayCount": 984
     },
     "ET": {
       "file": "ET.json",
@@ -338,8 +338,8 @@
     },
     "GB": {
       "file": "GB.json",
-      "sha256": "d83917f8ac16462bd867018730cd216ffd85ef571e2cade00d4e4b316a679eb0",
-      "holidayCount": 822
+      "sha256": "f8e16cea548386b2c4652fcf042506ae9c96294b16b380ce92c4b9e23218dfc9",
+      "holidayCount": 816
     },
     "GD": {
       "file": "GD.json",
@@ -468,8 +468,8 @@
     },
     "JP": {
       "file": "JP.json",
-      "sha256": "5504ced71ce2d37c4df169e960d951363919a538d9be4e345aaf56d8aaf301ce",
-      "holidayCount": 1332
+      "sha256": "1998242071119eb3b66fcedabc722662cdbdbbc407d98e54c7539ee8e083df2f",
+      "holidayCount": 1315
     },
     "KE": {
       "file": "KE.json",
@@ -693,8 +693,8 @@
     },
     "NL": {
       "file": "NL.json",
-      "sha256": "c94a600d1e60b675cd6c4556fe85380dd9e0b716f28643312ad32868c956e043",
-      "holidayCount": 591
+      "sha256": "af56c1f287ae07b63e3170f6007c7ae5c087f3db10d406e4739cf252e84be278",
+      "holidayCount": 492
     },
     "NO": {
       "file": "NO.json",
@@ -748,8 +748,8 @@
     },
     "PL": {
       "file": "PL.json",
-      "sha256": "4445a1e575884b3476421e31d0ce536db37cce11cfe8d06cb164eecedc91d986",
-      "holidayCount": 1050
+      "sha256": "b7ede2876750438b98f659001165de45c74c8e45bbade96b2f0f586710d81358",
+      "holidayCount": 924
     },
     "PS": {
       "file": "PS.json",
@@ -758,8 +758,8 @@
     },
     "PT": {
       "file": "PT.json",
-      "sha256": "de34a90a429c892f5f21bd24018be98cc2ffd1901d2e114a00c2fcbb781e1a82",
-      "holidayCount": 561
+      "sha256": "4a116919c9f14d20ce162d987b5f185b6f7f721077a59458009b0ef25859a5e3",
+      "holidayCount": 444
     },
     "PW": {
       "file": "PW.json",
@@ -928,8 +928,8 @@
     },
     "TR": {
       "file": "TR.json",
-      "sha256": "32124f83cc5516e05d65e453f54f3e4786e1c7a32b146228b37104f6ee43c37f",
-      "holidayCount": 1057
+      "sha256": "4ddc807f1d15161564df1b7cd7326cd5fccff32ce3d10ada21130951c813a18d",
+      "holidayCount": 972
     },
     "TT": {
       "file": "TT.json",
@@ -988,8 +988,8 @@
     },
     "VN": {
       "file": "VN.json",
-      "sha256": "d2134957d55296cca1ca51d86696876706e310664d973fba064fbbe71539d646",
-      "holidayCount": 1000
+      "sha256": "721717edfc740a6112ba0f624b0fb51436fa52da7d7becec804f49296290c310",
+      "holidayCount": 863
     },
     "VU": {
       "file": "VU.json",
@@ -1008,8 +1008,8 @@
     },
     "ZA": {
       "file": "ZA.json",
-      "sha256": "0fba3109a93418647c10fb424dc4ed58f0b5dba9314053d6b92277663962283f",
-      "holidayCount": 731
+      "sha256": "cd1b28f15d1bae6c353e7f47fc3420e8b3035a5748641933c709204153f1156f",
+      "holidayCount": 612
     },
     "ZM": {
       "file": "ZM.json",

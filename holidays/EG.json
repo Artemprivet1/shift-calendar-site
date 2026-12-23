@@ -1640,14 +1640,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-01-07",
-    "name": "عيد الميلاد المجيد",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2028-01-14",
     "name": "عيد الأثريين المصريين",
     "isPublic": false,
@@ -1689,14 +1681,6 @@
   },
   {
     "date": "2028-01-27",
-    "name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-01-27",
     "name": "يوم البيئة الوطني",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -1726,22 +1710,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2028-02-26",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-02-27",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2028-03-01",
@@ -1864,14 +1832,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-04-17",
-    "name": "عيد شم النسيم",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-04-18",
     "name": "العيد القومي لمحافظة أسيوط",
     "isPublic": false,
@@ -1884,14 +1844,6 @@
     "name": "العيد القومي لمحافظة شمال سيناء",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-04-27",
-    "name": "عيد تحرير سيناء (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -1912,46 +1864,6 @@
     }
   },
   {
-    "date": "2028-05-04",
-    "name": "عيد العمال (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-05-04",
-    "name": "وقفة عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-05-05",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-05-06",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2028-05-07",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2028-05-08",
     "name": "العيد القومي لمحافظة دمياط",
     "isPublic": false,
@@ -1966,14 +1878,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2028-05-25",
-    "name": "رأس السنة الهجرية (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2028-05-31",
@@ -2024,14 +1928,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-06-30",
-    "name": "عيد ثورة ٣٠ يونيو",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-07-06",
     "name": "العيد القومي لمحافظة القاهرة",
     "isPublic": false,
@@ -2062,22 +1958,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2028-07-27",
-    "name": "عيد ثورة ٢٣ يوليو (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-08-03",
-    "name": "المولد النبوي الشريف (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2028-08-06",
@@ -2171,14 +2051,6 @@
     "date": "2028-10-03",
     "name": "العيد القومي لمحافظة الوادي الجديد",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-10-06",
-    "name": "عيد القوات المسلحة",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2312,14 +2184,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-01-07",
-    "name": "عيد الميلاد المجيد",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2029-01-14",
     "name": "عيد الأثريين المصريين",
     "isPublic": false,
@@ -2339,14 +2203,6 @@
     "date": "2029-01-22",
     "name": "العيد القومي لمحافظة البحر الأحمر",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-01-25",
-    "name": "ثورة ٢٥ يناير وعيد الشرطة",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2390,22 +2246,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-02-14",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-02-15",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2029-02-21",
@@ -2528,14 +2368,6 @@
     }
   },
   {
-    "date": "2029-04-09",
-    "name": "عيد شم النسيم",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-04-10",
     "name": "العيد القومي لمحافظة سوهاج",
     "isPublic": false,
@@ -2552,50 +2384,10 @@
     "isReligious": false
   },
   {
-    "date": "2029-04-23",
-    "name": "وقفة عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-04-24",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2029-04-25",
     "name": "العيد القومي لمحافظة شمال سيناء",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-04-25",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-04-26",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2029-04-26",
-    "name": "عيد تحرير سيناء (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -2616,14 +2408,6 @@
     }
   },
   {
-    "date": "2029-05-03",
-    "name": "عيد العمال (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-05-08",
     "name": "العيد القومي لمحافظة دمياط",
     "isPublic": false,
@@ -2638,14 +2422,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-05-17",
-    "name": "رأس السنة الهجرية (يوم تعويضي تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2029-05-31",
@@ -2696,14 +2472,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-06-30",
-    "name": "عيد ثورة ٣٠ يونيو",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-07-06",
     "name": "العيد القومي لمحافظة القاهرة",
     "isPublic": false,
@@ -2720,14 +2488,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-07-24",
-    "name": "المولد النبوي الشريف (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2029-07-26",
     "name": "العيد القومي لمحافظة الإسكندرية",
     "isPublic": false,
@@ -2740,14 +2500,6 @@
     "name": "ذكرى تأميم قناة السويس",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-07-26",
-    "name": "عيد ثورة ٢٣ يوليو (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -2843,14 +2595,6 @@
     "date": "2029-10-03",
     "name": "العيد القومي لمحافظة الوادي الجديد",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-06",
-    "name": "عيد القوات المسلحة",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -2984,14 +2728,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-01-07",
-    "name": "عيد الميلاد المجيد",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2030-01-14",
     "name": "عيد الأثريين المصريين",
     "isPublic": false,
@@ -3011,14 +2747,6 @@
     "date": "2030-01-22",
     "name": "العيد القومي لمحافظة البحر الأحمر",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-01-25",
-    "name": "ثورة ٢٥ يناير وعيد الشرطة",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3046,22 +2774,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2030-02-04",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-02-05",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2030-02-08",
@@ -3208,38 +2920,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-04-12",
-    "name": "وقفة عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-04-13",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-04-14",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2030-04-15",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2030-04-18",
     "name": "العيد القومي لمحافظة أسيوط",
     "isPublic": false,
@@ -3251,14 +2931,6 @@
     "date": "2030-04-25",
     "name": "العيد القومي لمحافظة شمال سيناء",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-04-25",
-    "name": "عيد تحرير سيناء",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3278,30 +2950,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2030-04-29",
-    "name": "عيد شم النسيم",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-05-02",
-    "name": "عيد العمال (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-05-03",
-    "name": "رأس السنة الهجرية (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2030-05-08",
@@ -3368,14 +3016,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-07-04",
-    "name": "عيد ثورة ٣٠ يونيو (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-07-06",
     "name": "العيد القومي لمحافظة القاهرة",
     "isPublic": false,
@@ -3384,26 +3024,10 @@
     "isReligious": false
   },
   {
-    "date": "2030-07-13",
-    "name": "المولد النبوي الشريف (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2030-07-21",
     "name": "عيد التليفزيون المصري",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-07-25",
-    "name": "عيد ثورة ٢٣ يوليو (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -3528,14 +3152,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-10-10",
-    "name": "عيد القوات المسلحة (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-10-14",
     "name": "عيد القوات الجوية",
     "isPublic": false,
@@ -3656,14 +3272,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-01-07",
-    "name": "عيد الميلاد المجيد",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2031-01-14",
     "name": "عيد الأثريين المصريين",
     "isPublic": false,
@@ -3688,36 +3296,12 @@
     "isReligious": false
   },
   {
-    "date": "2031-01-24",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-01-25",
-    "name": "ثورة ٢٥ يناير وعيد الشرطة",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-01-25",
     "name": "عيد الشرطة المصرية",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2031-01-25",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2031-01-26",
@@ -3856,38 +3440,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-04-01",
-    "name": "وقفة عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-04-02",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-04-03",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-04-04",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2031-04-04",
     "name": "يوم اليتيم",
     "isPublic": false,
@@ -3912,14 +3464,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-04-14",
-    "name": "عيد شم النسيم",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-04-18",
     "name": "العيد القومي لمحافظة أسيوط",
     "isPublic": false,
@@ -3928,25 +3472,9 @@
     "isReligious": false
   },
   {
-    "date": "2031-04-24",
-    "name": "رأس السنة الهجرية (يوم تعويضي تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2031-04-25",
     "name": "العيد القومي لمحافظة شمال سيناء",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-04-25",
-    "name": "عيد تحرير سيناء",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -3966,14 +3494,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2031-05-01",
-    "name": "عيد العمال",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2031-05-08",
@@ -4040,22 +3560,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-07-02",
-    "name": "المولد النبوي الشريف (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2031-07-03",
-    "name": "عيد ثورة ٣٠ يونيو (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-07-06",
     "name": "العيد القومي لمحافظة القاهرة",
     "isPublic": false,
@@ -4068,14 +3572,6 @@
     "name": "عيد التليفزيون المصري",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-07-24",
-    "name": "عيد ثورة ٢٣ يوليو (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -4200,14 +3696,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-10-09",
-    "name": "عيد القوات المسلحة (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-10-14",
     "name": "عيد القوات الجوية",
     "isPublic": false,
@@ -4328,14 +3816,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-01-07",
-    "name": "عيد الميلاد المجيد",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2032-01-14",
     "name": "عيد الأثريين المصريين",
     "isPublic": false,
@@ -4344,28 +3824,12 @@
     "isReligious": false
   },
   {
-    "date": "2032-01-14",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2032-01-15",
     "name": "العيد القومي لمحافظة أسوان (عيد السد العالي)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2032-01-15",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2032-01-22",
@@ -4396,14 +3860,6 @@
     "name": "يوم البيئة الوطني",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-01-29",
-    "name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -4520,38 +3976,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-03-21",
-    "name": "وقفة عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-03-22",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-03-23",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2032-03-24",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2032-03-31",
     "name": "العيد القومي لمحافظة الجيزة",
     "isPublic": false,
@@ -4584,14 +4008,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-04-15",
-    "name": "رأس السنة الهجرية (يوم تعويضي تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2032-04-18",
     "name": "العيد القومي لمحافظة أسيوط",
     "isPublic": false,
@@ -4619,30 +4035,6 @@
     "date": "2032-04-25",
     "name": "العيد القومي لمحافظة شمال سيناء",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-04-29",
-    "name": "عيد تحرير سيناء (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-01",
-    "name": "عيد العمال",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-03",
-    "name": "عيد شم النسيم",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -4696,14 +4088,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-06-20",
-    "name": "المولد النبوي الشريف (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2032-06-21",
     "name": "عيد الأب",
     "isPublic": false,
@@ -4720,14 +4104,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-07-01",
-    "name": "عيد ثورة ٣٠ يونيو (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-07-06",
     "name": "العيد القومي لمحافظة القاهرة",
     "isPublic": false,
@@ -4739,14 +4115,6 @@
     "date": "2032-07-21",
     "name": "عيد التليفزيون المصري",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-07-23",
-    "name": "عيد ثورة ٢٣ يوليو",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -4872,14 +4240,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-10-07",
-    "name": "عيد القوات المسلحة (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-10-14",
     "name": "عيد القوات الجوية",
     "isPublic": false,
@@ -5000,30 +4360,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-01-02",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-01-03",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-01-07",
-    "name": "عيد الميلاد المجيد",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2033-01-14",
     "name": "عيد الأثريين المصريين",
     "isPublic": false,
@@ -5060,14 +4396,6 @@
     "name": "عيد الطيران المدني المصري",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-01-27",
-    "name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -5136,38 +4464,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-03-10",
-    "name": "وقفة عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-03-11",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-03-12",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-03-13",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2033-03-15",
     "name": "العيد القومي لمحافظة الفيوم",
     "isPublic": false,
@@ -5233,14 +4529,6 @@
   },
   {
     "date": "2033-04-01",
-    "name": "رأس السنة الهجرية (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-04-01",
     "name": "يوم اليتيم",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -5280,22 +4568,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-04-25",
-    "name": "عيد شم النسيم",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-04-28",
-    "name": "عيد تحرير سيناء (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-04-30",
     "name": "اليوم العالمي للطبيب البيطري",
     "isPublic": false,
@@ -5310,14 +4582,6 @@
       "occurrence": -1,
       "description": "Последняя суббота апреля"
     }
-  },
-  {
-    "date": "2033-05-05",
-    "name": "عيد العمال (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2033-05-08",
@@ -5342,14 +4606,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2033-06-09",
-    "name": "المولد النبوي الشريف (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2033-06-10",
@@ -5392,14 +4648,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-06-30",
-    "name": "عيد ثورة ٣٠ يونيو",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-07-06",
     "name": "العيد القومي لمحافظة القاهرة",
     "isPublic": false,
@@ -5411,14 +4659,6 @@
     "date": "2033-07-21",
     "name": "عيد التليفزيون المصري",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-07-23",
-    "name": "عيد ثورة ٢٣ يوليو",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -5531,14 +4771,6 @@
     "date": "2033-10-03",
     "name": "العيد القومي لمحافظة الوادي الجديد",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-06",
-    "name": "عيد القوات المسلحة",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -5664,36 +4896,12 @@
     "isReligious": false
   },
   {
-    "date": "2033-12-23",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2033-12-24",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2034-01-02",
     "name": "عيد البريد المصري",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2034-01-07",
-    "name": "عيد الميلاد المجيد",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2034-01-14",
@@ -5724,14 +4932,6 @@
     "name": "عيد الشرطة المصرية",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-01-26",
-    "name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -5776,14 +4976,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-02-28",
-    "name": "وقفة عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2034-03-01",
     "name": "اليوم العالمي للحماية المدنية",
     "isPublic": false,
@@ -5792,36 +4984,12 @@
     "isReligious": false
   },
   {
-    "date": "2034-03-01",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-03-02",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2034-03-03",
     "name": "العيد القومي لمحافظة قنا",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2034-03-03",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2034-03-03",
@@ -5896,14 +5064,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-03-23",
-    "name": "رأس السنة الهجرية (يوم تعويضي تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2034-03-31",
     "name": "العيد القومي لمحافظة الجيزة",
     "isPublic": false,
@@ -5936,14 +5096,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-04-10",
-    "name": "عيد شم النسيم",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-04-18",
     "name": "العيد القومي لمحافظة أسيوط",
     "isPublic": false,
@@ -5956,14 +5108,6 @@
     "name": "العيد القومي لمحافظة شمال سيناء",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-04-27",
-    "name": "عيد تحرير سيناء (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -5984,14 +5128,6 @@
     }
   },
   {
-    "date": "2034-05-04",
-    "name": "عيد العمال (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-05-08",
     "name": "العيد القومي لمحافظة دمياط",
     "isPublic": false,
@@ -6006,14 +5142,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2034-05-30",
-    "name": "المولد النبوي الشريف (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2034-05-31",
@@ -6064,14 +5192,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-06-30",
-    "name": "عيد ثورة ٣٠ يونيو",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-07-06",
     "name": "العيد القومي لمحافظة القاهرة",
     "isPublic": false,
@@ -6100,14 +5220,6 @@
     "name": "ذكرى تأميم قناة السويس",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-07-27",
-    "name": "عيد ثورة ٢٣ يوليو (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -6208,14 +5320,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-10-06",
-    "name": "عيد القوات المسلحة",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-10-07",
     "name": "العيد القومي لمحافظة الغربية",
     "isPublic": false,
@@ -6304,22 +5408,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-12-12",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2034-12-13",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2034-12-15",
     "name": "العيد القومي لمحافظة مطروح",
     "isPublic": false,
@@ -6360,14 +5448,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-01-07",
-    "name": "عيد الميلاد المجيد",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2035-01-14",
     "name": "عيد الأثريين المصريين",
     "isPublic": false,
@@ -6387,14 +5467,6 @@
     "date": "2035-01-22",
     "name": "العيد القومي لمحافظة البحر الأحمر",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-01-25",
-    "name": "ثورة ٢٥ يناير وعيد الشرطة",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -6438,38 +5510,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2035-02-17",
-    "name": "وقفة عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-02-18",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-02-19",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-02-20",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2035-02-21",
@@ -6526,14 +5566,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2035-03-15",
-    "name": "رأس السنة الهجرية (يوم تعويضي تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2035-03-16",
@@ -6624,14 +5656,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-04-26",
-    "name": "عيد تحرير سيناء (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-04-28",
     "name": "اليوم العالمي للطبيب البيطري",
     "isPublic": false,
@@ -6648,22 +5672,6 @@
     }
   },
   {
-    "date": "2035-04-30",
-    "name": "عيد شم النسيم",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-05-03",
-    "name": "عيد العمال (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-05-08",
     "name": "العيد القومي لمحافظة دمياط",
     "isPublic": false,
@@ -6678,14 +5686,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2035-05-20",
-    "name": "المولد النبوي الشريف (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2035-05-31",
@@ -6736,14 +5736,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-06-30",
-    "name": "عيد ثورة ٣٠ يونيو",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-07-06",
     "name": "العيد القومي لمحافظة القاهرة",
     "isPublic": false,
@@ -6772,14 +5764,6 @@
     "name": "ذكرى تأميم قناة السويس",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-07-26",
-    "name": "عيد ثورة ٢٣ يوليو (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -6880,14 +5864,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-10-06",
-    "name": "عيد القوات المسلحة",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-10-07",
     "name": "العيد القومي لمحافظة الغربية",
     "isPublic": false,
@@ -6976,22 +5952,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-12-01",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2035-12-02",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2035-12-15",
     "name": "العيد القومي لمحافظة مطروح",
     "isPublic": false,
@@ -7032,14 +5992,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-01-07",
-    "name": "عيد الميلاد المجيد",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2036-01-14",
     "name": "عيد الأثريين المصريين",
     "isPublic": false,
@@ -7059,14 +6011,6 @@
     "date": "2036-01-22",
     "name": "العيد القومي لمحافظة البحر الأحمر",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-01-25",
-    "name": "ثورة ٢٥ يناير وعيد الشرطة",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -7096,44 +6040,12 @@
     "isReligious": false
   },
   {
-    "date": "2036-02-06",
-    "name": "وقفة عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-02-07",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2036-02-08",
     "name": "العيد القومي لمحافظة الدقهلية",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2036-02-08",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
-    "date": "2036-02-09",
-    "name": "عيد الأضحى المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2036-02-09",
@@ -7150,14 +6062,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2036-02-28",
-    "name": "رأس السنة الهجرية (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2036-03-01",
@@ -7288,25 +6192,9 @@
     "isReligious": false
   },
   {
-    "date": "2036-04-21",
-    "name": "عيد شم النسيم",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-04-25",
     "name": "العيد القومي لمحافظة شمال سيناء",
     "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-04-25",
-    "name": "عيد تحرير سيناء",
-    "isPublic": true,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
@@ -7328,28 +6216,12 @@
     }
   },
   {
-    "date": "2036-05-01",
-    "name": "عيد العمال",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-05-08",
     "name": "العيد القومي لمحافظة دمياط",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2036-05-08",
-    "name": "المولد النبوي الشريف (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2036-05-12",
@@ -7408,14 +6280,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-07-03",
-    "name": "عيد ثورة ٣٠ يونيو (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-07-06",
     "name": "العيد القومي لمحافظة القاهرة",
     "isPublic": false,
@@ -7428,14 +6292,6 @@
     "name": "عيد التليفزيون المصري",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-07-24",
-    "name": "عيد ثورة ٢٣ يوليو (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
@@ -7560,14 +6416,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-10-09",
-    "name": "عيد القوات المسلحة (يوم تعويضي)",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-10-14",
     "name": "عيد القوات الجوية",
     "isPublic": false,
@@ -7640,28 +6488,12 @@
     "isReligious": false
   },
   {
-    "date": "2036-11-19",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
-  },
-  {
     "date": "2036-11-20",
     "name": "عيد الطفولة",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2036-11-20",
-    "name": "عيد الفطر المبارك (تقديري)",
-    "isPublic": true,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": true
   },
   {
     "date": "2036-12-15",
