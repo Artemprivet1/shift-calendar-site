@@ -8,14 +8,6 @@
     "isReligious": false
   },
   {
-    "date": "2025-01-26",
-    "name": "Dia Internacional da Alfândega",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-01-27",
     "name": "Dia Internacional em Memória das Vítimas do Holocausto",
     "isPublic": false,
@@ -24,32 +16,16 @@
     "isReligious": false
   },
   {
-    "date": "2025-02-11",
-    "name": "Dia Internacional das Mulheres e Meninas na Ciência",
+    "date": "2025-02-01",
+    "name": "Dia do Publicitário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-02-11",
-    "name": "Dia da Internet Segura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2025-02-13",
-    "name": "Dia Mundial do Rádio",
+    "date": "2025-03-06",
+    "name": "Data Magna de Pernambuco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -74,30 +50,6 @@
   {
     "date": "2025-03-15",
     "name": "Dia do Consumidor",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-03-21",
-    "name": "Dia Internacional das Florestas",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-03-22",
-    "name": "Dia Mundial da Água",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-03-27",
-    "name": "Dia Mundial do Teatro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -152,16 +104,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-04-22",
-    "name": "Dia da Terra",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-04-23",
-    "name": "Dia Mundial do Livro",
+    "date": "2025-04-21",
+    "name": "Dia do Metalúrgico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -178,14 +122,6 @@
   {
     "date": "2025-04-30",
     "name": "Dia Nacional da Mulher",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-05-03",
-    "name": "Dia Mundial da Liberdade de Imprensa",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -233,15 +169,15 @@
   },
   {
     "date": "2025-05-15",
-    "name": "Dia Internacional da Família",
+    "name": "Dia do Assistente Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-05-18",
-    "name": "Dia Internacional dos Museus",
+    "date": "2025-05-16",
+    "name": "Dia do Gari",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -250,6 +186,22 @@
   {
     "date": "2025-05-19",
     "name": "Dia Nacional do Físico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-20",
+    "name": "Dia do Pedagogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-20",
+    "name": "Dia do Técnico de Enfermagem",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -328,8 +280,24 @@
     "isReligious": false
   },
   {
+    "date": "2025-07-02",
+    "name": "Independência da Bahia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-07-08",
     "name": "Dia Nacional da Ciência e do Pesquisador Científico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-09",
+    "name": "Revolução Constitucionalista (São Paulo)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -408,8 +376,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-08-12",
-    "name": "Dia Internacional da Juventude",
+    "date": "2025-08-11",
+    "name": "Dia do Garçom",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -418,6 +386,14 @@
   {
     "date": "2025-08-13",
     "name": "Dia do Economista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-15",
+    "name": "Adesão do Grão-Pará à Independência (Pará)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -441,7 +417,39 @@
   },
   {
     "date": "2025-08-27",
+    "name": "Dia do Corretor de Imóveis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-27",
     "name": "Dia do Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-28",
+    "name": "Dia do Bancário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-31",
+    "name": "Dia do Nutricionista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-01",
+    "name": "Dia do Profissional de Educação Física",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -464,28 +472,28 @@
     "isReligious": false
   },
   {
-    "date": "2025-09-09",
-    "name": "Dia do Médico Veterinário",
+    "date": "2025-09-05",
+    "name": "Elevação do Amazonas à Província",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-09-13",
-    "name": "Dia Mundial dos Primeiros Socorros",
+    "date": "2025-09-09",
+    "name": "Dia do Administrador",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-09",
+    "name": "Dia do Médico Veterinário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2025-09-13",
@@ -512,6 +520,14 @@
   {
     "date": "2025-09-19",
     "name": "Dia Nacional do Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-20",
+    "name": "Revolução Farroupilha (Rio Grande do Sul)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -558,8 +574,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-09-27",
-    "name": "Dia Mundial do Turismo",
+    "date": "2025-09-30",
+    "name": "Dia do Secretário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -574,14 +590,6 @@
     "isReligious": false
   },
   {
-    "date": "2025-10-10",
-    "name": "Dia Mundial da Saúde Mental",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-10-12",
     "name": "Dia das Crianças",
     "isPublic": false,
@@ -590,8 +598,16 @@
     "isReligious": false
   },
   {
-    "date": "2025-10-16",
-    "name": "Dia Mundial da Alimentação",
+    "date": "2025-10-13",
+    "name": "Dia do Fisioterapeuta",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-17",
+    "name": "Dia do Eletricista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -606,16 +622,16 @@
     "isReligious": false
   },
   {
-    "date": "2025-10-23",
-    "name": "Dia do Aviador e da Força Aérea Brasileira",
+    "date": "2025-10-19",
+    "name": "Dia do Profissional de TI",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-10-24",
-    "name": "Dia das Nações Unidas",
+    "date": "2025-10-23",
+    "name": "Dia do Aviador e da Força Aérea Brasileira",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -632,6 +648,14 @@
   {
     "date": "2025-10-29",
     "name": "Dia Nacional do Livro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-30",
+    "name": "Dia do Comerciário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -671,22 +695,6 @@
   },
   {
     "date": "2025-11-16",
-    "name": "Dia Mundial em Memória das Vítimas de Trânsito",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2025-11-16",
     "name": "Dia do Policial Federal",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -702,24 +710,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-11-21",
-    "name": "Dia Mundial da Televisão",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-11-25",
-    "name": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-12-01",
-    "name": "Dia Mundial de Luta contra a Aids",
+    "date": "2025-11-20",
+    "name": "Dia do Biomédico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -734,24 +726,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-12-05",
-    "name": "Dia Internacional do Voluntário",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-12-08",
     "name": "Dia da Justiça",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-12-10",
-    "name": "Dia dos Direitos Humanos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -774,8 +750,32 @@
     "isReligious": false
   },
   {
+    "date": "2025-12-13",
+    "name": "Dia do Pedreiro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-12-15",
     "name": "Dia do Arquiteto e Urbanista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-19",
+    "name": "Emancipação Política do Paraná",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-20",
+    "name": "Dia do Mecânico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -790,14 +790,6 @@
     "isReligious": false
   },
   {
-    "date": "2026-01-26",
-    "name": "Dia Internacional da Alfândega",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-01-27",
     "name": "Dia Internacional em Memória das Vítimas do Holocausto",
     "isPublic": false,
@@ -806,32 +798,16 @@
     "isReligious": false
   },
   {
-    "date": "2026-02-10",
-    "name": "Dia da Internet Segura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2026-02-11",
-    "name": "Dia Internacional das Mulheres e Meninas na Ciência",
+    "date": "2026-02-01",
+    "name": "Dia do Publicitário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2026-02-13",
-    "name": "Dia Mundial do Rádio",
+    "date": "2026-03-06",
+    "name": "Data Magna de Pernambuco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -856,30 +832,6 @@
   {
     "date": "2026-03-15",
     "name": "Dia do Consumidor",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-03-21",
-    "name": "Dia Internacional das Florestas",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-03-22",
-    "name": "Dia Mundial da Água",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-03-27",
-    "name": "Dia Mundial do Teatro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -934,16 +886,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-04-22",
-    "name": "Dia da Terra",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-04-23",
-    "name": "Dia Mundial do Livro",
+    "date": "2026-04-21",
+    "name": "Dia do Metalúrgico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -960,14 +904,6 @@
   {
     "date": "2026-04-30",
     "name": "Dia Nacional da Mulher",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-05-03",
-    "name": "Dia Mundial da Liberdade de Imprensa",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1015,15 +951,15 @@
   },
   {
     "date": "2026-05-15",
-    "name": "Dia Internacional da Família",
+    "name": "Dia do Assistente Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2026-05-18",
-    "name": "Dia Internacional dos Museus",
+    "date": "2026-05-16",
+    "name": "Dia do Gari",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1032,6 +968,22 @@
   {
     "date": "2026-05-19",
     "name": "Dia Nacional do Físico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-20",
+    "name": "Dia do Pedagogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-20",
+    "name": "Dia do Técnico de Enfermagem",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1110,8 +1062,24 @@
     "isReligious": false
   },
   {
+    "date": "2026-07-02",
+    "name": "Independência da Bahia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-07-08",
     "name": "Dia Nacional da Ciência e do Pesquisador Científico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-09",
+    "name": "Revolução Constitucionalista (São Paulo)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1190,8 +1158,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-08-12",
-    "name": "Dia Internacional da Juventude",
+    "date": "2026-08-11",
+    "name": "Dia do Garçom",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1200,6 +1168,14 @@
   {
     "date": "2026-08-13",
     "name": "Dia do Economista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-15",
+    "name": "Adesão do Grão-Pará à Independência (Pará)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1223,7 +1199,39 @@
   },
   {
     "date": "2026-08-27",
+    "name": "Dia do Corretor de Imóveis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-27",
     "name": "Dia do Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-28",
+    "name": "Dia do Bancário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-31",
+    "name": "Dia do Nutricionista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-01",
+    "name": "Dia do Profissional de Educação Física",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1246,28 +1254,28 @@
     "isReligious": false
   },
   {
-    "date": "2026-09-09",
-    "name": "Dia do Médico Veterinário",
+    "date": "2026-09-05",
+    "name": "Elevação do Amazonas à Província",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2026-09-12",
-    "name": "Dia Mundial dos Primeiros Socorros",
+    "date": "2026-09-09",
+    "name": "Dia do Administrador",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-09",
+    "name": "Dia do Médico Veterinário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2026-09-13",
@@ -1294,6 +1302,14 @@
   {
     "date": "2026-09-19",
     "name": "Dia Nacional do Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-20",
+    "name": "Revolução Farroupilha (Rio Grande do Sul)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1340,8 +1356,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-09-27",
-    "name": "Dia Mundial do Turismo",
+    "date": "2026-09-30",
+    "name": "Dia do Secretário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1356,14 +1372,6 @@
     "isReligious": false
   },
   {
-    "date": "2026-10-10",
-    "name": "Dia Mundial da Saúde Mental",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-10-12",
     "name": "Dia das Crianças",
     "isPublic": false,
@@ -1372,8 +1380,16 @@
     "isReligious": false
   },
   {
-    "date": "2026-10-16",
-    "name": "Dia Mundial da Alimentação",
+    "date": "2026-10-13",
+    "name": "Dia do Fisioterapeuta",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-17",
+    "name": "Dia do Eletricista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1388,16 +1404,16 @@
     "isReligious": false
   },
   {
-    "date": "2026-10-23",
-    "name": "Dia do Aviador e da Força Aérea Brasileira",
+    "date": "2026-10-19",
+    "name": "Dia do Profissional de TI",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2026-10-24",
-    "name": "Dia das Nações Unidas",
+    "date": "2026-10-23",
+    "name": "Dia do Aviador e da Força Aérea Brasileira",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1414,6 +1430,14 @@
   {
     "date": "2026-10-29",
     "name": "Dia Nacional do Livro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-30",
+    "name": "Dia do Comerciário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1452,22 +1476,6 @@
     "isReligious": false
   },
   {
-    "date": "2026-11-15",
-    "name": "Dia Mundial em Memória das Vítimas de Trânsito",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
     "date": "2026-11-16",
     "name": "Dia do Policial Federal",
     "isPublic": false,
@@ -1484,24 +1492,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-11-21",
-    "name": "Dia Mundial da Televisão",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-11-25",
-    "name": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-12-01",
-    "name": "Dia Mundial de Luta contra a Aids",
+    "date": "2026-11-20",
+    "name": "Dia do Biomédico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1516,24 +1508,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-12-05",
-    "name": "Dia Internacional do Voluntário",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-12-08",
     "name": "Dia da Justiça",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-12-10",
-    "name": "Dia dos Direitos Humanos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1556,8 +1532,32 @@
     "isReligious": false
   },
   {
+    "date": "2026-12-13",
+    "name": "Dia do Pedreiro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-12-15",
     "name": "Dia do Arquiteto e Urbanista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-19",
+    "name": "Emancipação Política do Paraná",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Dia do Mecânico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1572,14 +1572,6 @@
     "isReligious": false
   },
   {
-    "date": "2027-01-26",
-    "name": "Dia Internacional da Alfândega",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-01-27",
     "name": "Dia Internacional em Memória das Vítimas do Holocausto",
     "isPublic": false,
@@ -1588,32 +1580,16 @@
     "isReligious": false
   },
   {
-    "date": "2027-02-09",
-    "name": "Dia da Internet Segura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2027-02-11",
-    "name": "Dia Internacional das Mulheres e Meninas na Ciência",
+    "date": "2027-02-01",
+    "name": "Dia do Publicitário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2027-02-13",
-    "name": "Dia Mundial do Rádio",
+    "date": "2027-03-06",
+    "name": "Data Magna de Pernambuco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1638,30 +1614,6 @@
   {
     "date": "2027-03-15",
     "name": "Dia do Consumidor",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-03-21",
-    "name": "Dia Internacional das Florestas",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-03-22",
-    "name": "Dia Mundial da Água",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-03-27",
-    "name": "Dia Mundial do Teatro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1716,16 +1668,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-04-22",
-    "name": "Dia da Terra",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-04-23",
-    "name": "Dia Mundial do Livro",
+    "date": "2027-04-21",
+    "name": "Dia do Metalúrgico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1742,14 +1686,6 @@
   {
     "date": "2027-04-30",
     "name": "Dia Nacional da Mulher",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-05-03",
-    "name": "Dia Mundial da Liberdade de Imprensa",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1797,15 +1733,15 @@
   },
   {
     "date": "2027-05-15",
-    "name": "Dia Internacional da Família",
+    "name": "Dia do Assistente Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2027-05-18",
-    "name": "Dia Internacional dos Museus",
+    "date": "2027-05-16",
+    "name": "Dia do Gari",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1814,6 +1750,22 @@
   {
     "date": "2027-05-19",
     "name": "Dia Nacional do Físico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-20",
+    "name": "Dia do Pedagogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-20",
+    "name": "Dia do Técnico de Enfermagem",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1892,8 +1844,24 @@
     "isReligious": false
   },
   {
+    "date": "2027-07-02",
+    "name": "Independência da Bahia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-07-08",
     "name": "Dia Nacional da Ciência e do Pesquisador Científico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-09",
+    "name": "Revolução Constitucionalista (São Paulo)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1972,8 +1940,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-08-12",
-    "name": "Dia Internacional da Juventude",
+    "date": "2027-08-11",
+    "name": "Dia do Garçom",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1982,6 +1950,14 @@
   {
     "date": "2027-08-13",
     "name": "Dia do Economista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-15",
+    "name": "Adesão do Grão-Pará à Independência (Pará)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2005,7 +1981,39 @@
   },
   {
     "date": "2027-08-27",
+    "name": "Dia do Corretor de Imóveis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-27",
     "name": "Dia do Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-28",
+    "name": "Dia do Bancário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-31",
+    "name": "Dia do Nutricionista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-01",
+    "name": "Dia do Profissional de Educação Física",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2028,28 +2036,28 @@
     "isReligious": false
   },
   {
-    "date": "2027-09-09",
-    "name": "Dia do Médico Veterinário",
+    "date": "2027-09-05",
+    "name": "Elevação do Amazonas à Província",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2027-09-11",
-    "name": "Dia Mundial dos Primeiros Socorros",
+    "date": "2027-09-09",
+    "name": "Dia do Administrador",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-09",
+    "name": "Dia do Médico Veterinário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2027-09-13",
@@ -2076,6 +2084,14 @@
   {
     "date": "2027-09-19",
     "name": "Dia Nacional do Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-20",
+    "name": "Revolução Farroupilha (Rio Grande do Sul)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2122,8 +2138,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-09-27",
-    "name": "Dia Mundial do Turismo",
+    "date": "2027-09-30",
+    "name": "Dia do Secretário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2138,14 +2154,6 @@
     "isReligious": false
   },
   {
-    "date": "2027-10-10",
-    "name": "Dia Mundial da Saúde Mental",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-10-12",
     "name": "Dia das Crianças",
     "isPublic": false,
@@ -2154,8 +2162,16 @@
     "isReligious": false
   },
   {
-    "date": "2027-10-16",
-    "name": "Dia Mundial da Alimentação",
+    "date": "2027-10-13",
+    "name": "Dia do Fisioterapeuta",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-17",
+    "name": "Dia do Eletricista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2170,16 +2186,16 @@
     "isReligious": false
   },
   {
-    "date": "2027-10-23",
-    "name": "Dia do Aviador e da Força Aérea Brasileira",
+    "date": "2027-10-19",
+    "name": "Dia do Profissional de TI",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2027-10-24",
-    "name": "Dia das Nações Unidas",
+    "date": "2027-10-23",
+    "name": "Dia do Aviador e da Força Aérea Brasileira",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2196,6 +2212,14 @@
   {
     "date": "2027-10-29",
     "name": "Dia Nacional do Livro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-30",
+    "name": "Dia do Comerciário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2250,40 +2274,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-11-21",
-    "name": "Dia Mundial da Televisão",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-11-21",
-    "name": "Dia Mundial em Memória das Vítimas de Trânsito",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2027-11-25",
-    "name": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-12-01",
-    "name": "Dia Mundial de Luta contra a Aids",
+    "date": "2027-11-20",
+    "name": "Dia do Biomédico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2298,24 +2290,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-12-05",
-    "name": "Dia Internacional do Voluntário",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-12-08",
     "name": "Dia da Justiça",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-12-10",
-    "name": "Dia dos Direitos Humanos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2338,8 +2314,32 @@
     "isReligious": false
   },
   {
+    "date": "2027-12-13",
+    "name": "Dia do Pedreiro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-12-15",
     "name": "Dia do Arquiteto e Urbanista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-19",
+    "name": "Emancipação Política do Paraná",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-20",
+    "name": "Dia do Mecânico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2354,14 +2354,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-01-26",
-    "name": "Dia Internacional da Alfândega",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-01-27",
     "name": "Dia Internacional em Memória das Vítimas do Holocausto",
     "isPublic": false,
@@ -2370,32 +2362,16 @@
     "isReligious": false
   },
   {
-    "date": "2028-02-08",
-    "name": "Dia da Internet Segura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2028-02-11",
-    "name": "Dia Internacional das Mulheres e Meninas na Ciência",
+    "date": "2028-02-01",
+    "name": "Dia do Publicitário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2028-02-13",
-    "name": "Dia Mundial do Rádio",
+    "date": "2028-03-06",
+    "name": "Data Magna de Pernambuco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2420,30 +2396,6 @@
   {
     "date": "2028-03-15",
     "name": "Dia do Consumidor",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-03-21",
-    "name": "Dia Internacional das Florestas",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-03-22",
-    "name": "Dia Mundial da Água",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-03-27",
-    "name": "Dia Mundial do Teatro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2498,16 +2450,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-04-22",
-    "name": "Dia da Terra",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-04-23",
-    "name": "Dia Mundial do Livro",
+    "date": "2028-04-21",
+    "name": "Dia do Metalúrgico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2524,14 +2468,6 @@
   {
     "date": "2028-04-30",
     "name": "Dia Nacional da Mulher",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-05-03",
-    "name": "Dia Mundial da Liberdade de Imprensa",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2579,15 +2515,15 @@
   },
   {
     "date": "2028-05-15",
-    "name": "Dia Internacional da Família",
+    "name": "Dia do Assistente Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2028-05-18",
-    "name": "Dia Internacional dos Museus",
+    "date": "2028-05-16",
+    "name": "Dia do Gari",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2596,6 +2532,22 @@
   {
     "date": "2028-05-19",
     "name": "Dia Nacional do Físico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-20",
+    "name": "Dia do Pedagogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-20",
+    "name": "Dia do Técnico de Enfermagem",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2674,8 +2626,24 @@
     "isReligious": false
   },
   {
+    "date": "2028-07-02",
+    "name": "Independência da Bahia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-07-08",
     "name": "Dia Nacional da Ciência e do Pesquisador Científico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-09",
+    "name": "Revolução Constitucionalista (São Paulo)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2754,8 +2722,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-08-12",
-    "name": "Dia Internacional da Juventude",
+    "date": "2028-08-11",
+    "name": "Dia do Garçom",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2764,6 +2732,14 @@
   {
     "date": "2028-08-13",
     "name": "Dia do Economista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-15",
+    "name": "Adesão do Grão-Pará à Independência (Pará)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2787,7 +2763,39 @@
   },
   {
     "date": "2028-08-27",
+    "name": "Dia do Corretor de Imóveis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-27",
     "name": "Dia do Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-28",
+    "name": "Dia do Bancário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-31",
+    "name": "Dia do Nutricionista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-01",
+    "name": "Dia do Profissional de Educação Física",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2810,20 +2818,20 @@
     "isReligious": false
   },
   {
-    "date": "2028-09-09",
-    "name": "Dia Mundial dos Primeiros Socorros",
+    "date": "2028-09-05",
+    "name": "Elevação do Amazonas à Província",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-09",
+    "name": "Dia do Administrador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2028-09-09",
@@ -2858,6 +2866,14 @@
   {
     "date": "2028-09-19",
     "name": "Dia Nacional do Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-20",
+    "name": "Revolução Farroupilha (Rio Grande do Sul)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2904,8 +2920,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-09-27",
-    "name": "Dia Mundial do Turismo",
+    "date": "2028-09-30",
+    "name": "Dia do Secretário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2920,14 +2936,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-10-10",
-    "name": "Dia Mundial da Saúde Mental",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-10-12",
     "name": "Dia das Crianças",
     "isPublic": false,
@@ -2936,8 +2944,16 @@
     "isReligious": false
   },
   {
-    "date": "2028-10-16",
-    "name": "Dia Mundial da Alimentação",
+    "date": "2028-10-13",
+    "name": "Dia do Fisioterapeuta",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-17",
+    "name": "Dia do Eletricista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2952,16 +2968,16 @@
     "isReligious": false
   },
   {
-    "date": "2028-10-23",
-    "name": "Dia do Aviador e da Força Aérea Brasileira",
+    "date": "2028-10-19",
+    "name": "Dia do Profissional de TI",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2028-10-24",
-    "name": "Dia das Nações Unidas",
+    "date": "2028-10-23",
+    "name": "Dia do Aviador e da Força Aérea Brasileira",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2978,6 +2994,14 @@
   {
     "date": "2028-10-29",
     "name": "Dia Nacional do Livro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-30",
+    "name": "Dia do Comerciário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3025,22 +3049,6 @@
   },
   {
     "date": "2028-11-19",
-    "name": "Dia Mundial em Memória das Vítimas de Trânsito",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2028-11-19",
     "name": "Dia da Bandeira",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -3048,24 +3056,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-11-21",
-    "name": "Dia Mundial da Televisão",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-11-25",
-    "name": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-12-01",
-    "name": "Dia Mundial de Luta contra a Aids",
+    "date": "2028-11-20",
+    "name": "Dia do Biomédico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3080,24 +3072,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-12-05",
-    "name": "Dia Internacional do Voluntário",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-12-08",
     "name": "Dia da Justiça",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-12-10",
-    "name": "Dia dos Direitos Humanos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3120,8 +3096,32 @@
     "isReligious": false
   },
   {
+    "date": "2028-12-13",
+    "name": "Dia do Pedreiro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-12-15",
     "name": "Dia do Arquiteto e Urbanista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-19",
+    "name": "Emancipação Política do Paraná",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-20",
+    "name": "Dia do Mecânico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3136,14 +3136,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-01-26",
-    "name": "Dia Internacional da Alfândega",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-01-27",
     "name": "Dia Internacional em Memória das Vítimas do Holocausto",
     "isPublic": false,
@@ -3152,36 +3144,20 @@
     "isReligious": false
   },
   {
-    "date": "2029-02-11",
-    "name": "Dia Internacional das Mulheres e Meninas na Ciência",
+    "date": "2029-02-01",
+    "name": "Dia do Publicitário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2029-02-13",
-    "name": "Dia Mundial do Rádio",
+    "date": "2029-03-06",
+    "name": "Data Magna de Pernambuco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2029-02-13",
-    "name": "Dia da Internet Segura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
   },
   {
     "date": "2029-03-08",
@@ -3202,30 +3178,6 @@
   {
     "date": "2029-03-15",
     "name": "Dia do Consumidor",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-03-21",
-    "name": "Dia Internacional das Florestas",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-03-22",
-    "name": "Dia Mundial da Água",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-03-27",
-    "name": "Dia Mundial do Teatro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3280,16 +3232,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-04-22",
-    "name": "Dia da Terra",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-04-23",
-    "name": "Dia Mundial do Livro",
+    "date": "2029-04-21",
+    "name": "Dia do Metalúrgico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3306,14 +3250,6 @@
   {
     "date": "2029-04-30",
     "name": "Dia Nacional da Mulher",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-05-03",
-    "name": "Dia Mundial da Liberdade de Imprensa",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3361,15 +3297,15 @@
   },
   {
     "date": "2029-05-15",
-    "name": "Dia Internacional da Família",
+    "name": "Dia do Assistente Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2029-05-18",
-    "name": "Dia Internacional dos Museus",
+    "date": "2029-05-16",
+    "name": "Dia do Gari",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3378,6 +3314,22 @@
   {
     "date": "2029-05-19",
     "name": "Dia Nacional do Físico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-20",
+    "name": "Dia do Pedagogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-20",
+    "name": "Dia do Técnico de Enfermagem",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3456,8 +3408,24 @@
     "isReligious": false
   },
   {
+    "date": "2029-07-02",
+    "name": "Independência da Bahia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-07-08",
     "name": "Dia Nacional da Ciência e do Pesquisador Científico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-09",
+    "name": "Revolução Constitucionalista (São Paulo)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3536,8 +3504,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-08-12",
-    "name": "Dia Internacional da Juventude",
+    "date": "2029-08-11",
+    "name": "Dia do Garçom",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3546,6 +3514,14 @@
   {
     "date": "2029-08-13",
     "name": "Dia do Economista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-15",
+    "name": "Adesão do Grão-Pará à Independência (Pará)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3569,7 +3545,39 @@
   },
   {
     "date": "2029-08-27",
+    "name": "Dia do Corretor de Imóveis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-27",
     "name": "Dia do Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-28",
+    "name": "Dia do Bancário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-31",
+    "name": "Dia do Nutricionista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-01",
+    "name": "Dia do Profissional de Educação Física",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3592,20 +3600,20 @@
     "isReligious": false
   },
   {
-    "date": "2029-09-08",
-    "name": "Dia Mundial dos Primeiros Socorros",
+    "date": "2029-09-05",
+    "name": "Elevação do Amazonas à Província",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-09",
+    "name": "Dia do Administrador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2029-09-09",
@@ -3640,6 +3648,14 @@
   {
     "date": "2029-09-19",
     "name": "Dia Nacional do Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-20",
+    "name": "Revolução Farroupilha (Rio Grande do Sul)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3686,8 +3702,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-09-27",
-    "name": "Dia Mundial do Turismo",
+    "date": "2029-09-30",
+    "name": "Dia do Secretário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3702,14 +3718,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-10-10",
-    "name": "Dia Mundial da Saúde Mental",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-10-12",
     "name": "Dia das Crianças",
     "isPublic": false,
@@ -3718,8 +3726,16 @@
     "isReligious": false
   },
   {
-    "date": "2029-10-16",
-    "name": "Dia Mundial da Alimentação",
+    "date": "2029-10-13",
+    "name": "Dia do Fisioterapeuta",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-17",
+    "name": "Dia do Eletricista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3734,16 +3750,16 @@
     "isReligious": false
   },
   {
-    "date": "2029-10-23",
-    "name": "Dia do Aviador e da Força Aérea Brasileira",
+    "date": "2029-10-19",
+    "name": "Dia do Profissional de TI",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2029-10-24",
-    "name": "Dia das Nações Unidas",
+    "date": "2029-10-23",
+    "name": "Dia do Aviador e da Força Aérea Brasileira",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3760,6 +3776,14 @@
   {
     "date": "2029-10-29",
     "name": "Dia Nacional do Livro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-30",
+    "name": "Dia do Comerciário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3806,22 +3830,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-11-18",
-    "name": "Dia Mundial em Memória das Vítimas de Trânsito",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
     "date": "2029-11-19",
     "name": "Dia da Bandeira",
     "isPublic": false,
@@ -3830,24 +3838,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-11-21",
-    "name": "Dia Mundial da Televisão",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-11-25",
-    "name": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-12-01",
-    "name": "Dia Mundial de Luta contra a Aids",
+    "date": "2029-11-20",
+    "name": "Dia do Biomédico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3862,24 +3854,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-12-05",
-    "name": "Dia Internacional do Voluntário",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-12-08",
     "name": "Dia da Justiça",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-12-10",
-    "name": "Dia dos Direitos Humanos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3902,8 +3878,32 @@
     "isReligious": false
   },
   {
+    "date": "2029-12-13",
+    "name": "Dia do Pedreiro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-12-15",
     "name": "Dia do Arquiteto e Urbanista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-19",
+    "name": "Emancipação Política do Paraná",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-20",
+    "name": "Dia do Mecânico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3918,14 +3918,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-01-26",
-    "name": "Dia Internacional da Alfândega",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-01-27",
     "name": "Dia Internacional em Memória das Vítimas do Holocausto",
     "isPublic": false,
@@ -3934,32 +3926,16 @@
     "isReligious": false
   },
   {
-    "date": "2030-02-11",
-    "name": "Dia Internacional das Mulheres e Meninas na Ciência",
+    "date": "2030-02-01",
+    "name": "Dia do Publicitário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-02-12",
-    "name": "Dia da Internet Segura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2030-02-13",
-    "name": "Dia Mundial do Rádio",
+    "date": "2030-03-06",
+    "name": "Data Magna de Pernambuco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3984,30 +3960,6 @@
   {
     "date": "2030-03-15",
     "name": "Dia do Consumidor",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-03-21",
-    "name": "Dia Internacional das Florestas",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-03-22",
-    "name": "Dia Mundial da Água",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-03-27",
-    "name": "Dia Mundial do Teatro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4062,16 +4014,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-04-22",
-    "name": "Dia da Terra",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-04-23",
-    "name": "Dia Mundial do Livro",
+    "date": "2030-04-21",
+    "name": "Dia do Metalúrgico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4088,14 +4032,6 @@
   {
     "date": "2030-04-30",
     "name": "Dia Nacional da Mulher",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-05-03",
-    "name": "Dia Mundial da Liberdade de Imprensa",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4143,15 +4079,15 @@
   },
   {
     "date": "2030-05-15",
-    "name": "Dia Internacional da Família",
+    "name": "Dia do Assistente Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-05-18",
-    "name": "Dia Internacional dos Museus",
+    "date": "2030-05-16",
+    "name": "Dia do Gari",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4160,6 +4096,22 @@
   {
     "date": "2030-05-19",
     "name": "Dia Nacional do Físico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-20",
+    "name": "Dia do Pedagogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-20",
+    "name": "Dia do Técnico de Enfermagem",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4238,8 +4190,24 @@
     "isReligious": false
   },
   {
+    "date": "2030-07-02",
+    "name": "Independência da Bahia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-07-08",
     "name": "Dia Nacional da Ciência e do Pesquisador Científico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-09",
+    "name": "Revolução Constitucionalista (São Paulo)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4318,8 +4286,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-08-12",
-    "name": "Dia Internacional da Juventude",
+    "date": "2030-08-11",
+    "name": "Dia do Garçom",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4328,6 +4296,14 @@
   {
     "date": "2030-08-13",
     "name": "Dia do Economista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-15",
+    "name": "Adesão do Grão-Pará à Independência (Pará)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4351,7 +4327,39 @@
   },
   {
     "date": "2030-08-27",
+    "name": "Dia do Corretor de Imóveis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-27",
     "name": "Dia do Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-28",
+    "name": "Dia do Bancário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-31",
+    "name": "Dia do Nutricionista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-01",
+    "name": "Dia do Profissional de Educação Física",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4368,6 +4376,22 @@
   {
     "date": "2030-09-05",
     "name": "Dia da Amazônia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-05",
+    "name": "Elevação do Amazonas à Província",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-09",
+    "name": "Dia do Administrador",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4396,22 +4420,6 @@
     }
   },
   {
-    "date": "2030-09-14",
-    "name": "Dia Mundial dos Primeiros Socorros",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2030-09-16",
     "name": "Dia Nacional do Caminhoneiro",
     "isPublic": false,
@@ -4422,6 +4430,14 @@
   {
     "date": "2030-09-19",
     "name": "Dia Nacional do Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-20",
+    "name": "Revolução Farroupilha (Rio Grande do Sul)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4468,8 +4484,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-09-27",
-    "name": "Dia Mundial do Turismo",
+    "date": "2030-09-30",
+    "name": "Dia do Secretário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4484,14 +4500,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-10-10",
-    "name": "Dia Mundial da Saúde Mental",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-10-12",
     "name": "Dia das Crianças",
     "isPublic": false,
@@ -4500,8 +4508,16 @@
     "isReligious": false
   },
   {
-    "date": "2030-10-16",
-    "name": "Dia Mundial da Alimentação",
+    "date": "2030-10-13",
+    "name": "Dia do Fisioterapeuta",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-17",
+    "name": "Dia do Eletricista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4516,16 +4532,16 @@
     "isReligious": false
   },
   {
-    "date": "2030-10-23",
-    "name": "Dia do Aviador e da Força Aérea Brasileira",
+    "date": "2030-10-19",
+    "name": "Dia do Profissional de TI",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-10-24",
-    "name": "Dia das Nações Unidas",
+    "date": "2030-10-23",
+    "name": "Dia do Aviador e da Força Aérea Brasileira",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4542,6 +4558,14 @@
   {
     "date": "2030-10-29",
     "name": "Dia Nacional do Livro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-30",
+    "name": "Dia do Comerciário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4588,22 +4612,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-11-17",
-    "name": "Dia Mundial em Memória das Vítimas de Trânsito",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
     "date": "2030-11-19",
     "name": "Dia da Bandeira",
     "isPublic": false,
@@ -4612,24 +4620,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-11-21",
-    "name": "Dia Mundial da Televisão",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-11-25",
-    "name": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-12-01",
-    "name": "Dia Mundial de Luta contra a Aids",
+    "date": "2030-11-20",
+    "name": "Dia do Biomédico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4644,24 +4636,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-12-05",
-    "name": "Dia Internacional do Voluntário",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-12-08",
     "name": "Dia da Justiça",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-12-10",
-    "name": "Dia dos Direitos Humanos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4684,8 +4660,32 @@
     "isReligious": false
   },
   {
+    "date": "2030-12-13",
+    "name": "Dia do Pedreiro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-12-15",
     "name": "Dia do Arquiteto e Urbanista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-19",
+    "name": "Emancipação Política do Paraná",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-20",
+    "name": "Dia do Mecânico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4700,14 +4700,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-01-26",
-    "name": "Dia Internacional da Alfândega",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-01-27",
     "name": "Dia Internacional em Memória das Vítimas do Holocausto",
     "isPublic": false,
@@ -4716,32 +4708,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-02-11",
-    "name": "Dia Internacional das Mulheres e Meninas na Ciência",
+    "date": "2031-02-01",
+    "name": "Dia do Publicitário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2031-02-11",
-    "name": "Dia da Internet Segura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2031-02-13",
-    "name": "Dia Mundial do Rádio",
+    "date": "2031-03-06",
+    "name": "Data Magna de Pernambuco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4766,30 +4742,6 @@
   {
     "date": "2031-03-15",
     "name": "Dia do Consumidor",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-03-21",
-    "name": "Dia Internacional das Florestas",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-03-22",
-    "name": "Dia Mundial da Água",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-03-27",
-    "name": "Dia Mundial do Teatro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4844,16 +4796,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-04-22",
-    "name": "Dia da Terra",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-04-23",
-    "name": "Dia Mundial do Livro",
+    "date": "2031-04-21",
+    "name": "Dia do Metalúrgico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4870,14 +4814,6 @@
   {
     "date": "2031-04-30",
     "name": "Dia Nacional da Mulher",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-05-03",
-    "name": "Dia Mundial da Liberdade de Imprensa",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4925,15 +4861,15 @@
   },
   {
     "date": "2031-05-15",
-    "name": "Dia Internacional da Família",
+    "name": "Dia do Assistente Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2031-05-18",
-    "name": "Dia Internacional dos Museus",
+    "date": "2031-05-16",
+    "name": "Dia do Gari",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4942,6 +4878,22 @@
   {
     "date": "2031-05-19",
     "name": "Dia Nacional do Físico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-20",
+    "name": "Dia do Pedagogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-20",
+    "name": "Dia do Técnico de Enfermagem",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5020,8 +4972,24 @@
     "isReligious": false
   },
   {
+    "date": "2031-07-02",
+    "name": "Independência da Bahia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-07-08",
     "name": "Dia Nacional da Ciência e do Pesquisador Científico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-09",
+    "name": "Revolução Constitucionalista (São Paulo)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5100,8 +5068,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-08-12",
-    "name": "Dia Internacional da Juventude",
+    "date": "2031-08-11",
+    "name": "Dia do Garçom",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5110,6 +5078,14 @@
   {
     "date": "2031-08-13",
     "name": "Dia do Economista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-15",
+    "name": "Adesão do Grão-Pará à Independência (Pará)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5133,7 +5109,39 @@
   },
   {
     "date": "2031-08-27",
+    "name": "Dia do Corretor de Imóveis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-27",
     "name": "Dia do Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-28",
+    "name": "Dia do Bancário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-31",
+    "name": "Dia do Nutricionista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-01",
+    "name": "Dia do Profissional de Educação Física",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5156,28 +5164,28 @@
     "isReligious": false
   },
   {
-    "date": "2031-09-09",
-    "name": "Dia do Médico Veterinário",
+    "date": "2031-09-05",
+    "name": "Elevação do Amazonas à Província",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2031-09-13",
-    "name": "Dia Mundial dos Primeiros Socorros",
+    "date": "2031-09-09",
+    "name": "Dia do Administrador",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-09",
+    "name": "Dia do Médico Veterinário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2031-09-13",
@@ -5204,6 +5212,14 @@
   {
     "date": "2031-09-19",
     "name": "Dia Nacional do Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-20",
+    "name": "Revolução Farroupilha (Rio Grande do Sul)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5250,8 +5266,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-09-27",
-    "name": "Dia Mundial do Turismo",
+    "date": "2031-09-30",
+    "name": "Dia do Secretário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5266,14 +5282,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-10-10",
-    "name": "Dia Mundial da Saúde Mental",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-10-12",
     "name": "Dia das Crianças",
     "isPublic": false,
@@ -5282,8 +5290,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-10-16",
-    "name": "Dia Mundial da Alimentação",
+    "date": "2031-10-13",
+    "name": "Dia do Fisioterapeuta",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-17",
+    "name": "Dia do Eletricista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5298,16 +5314,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-10-23",
-    "name": "Dia do Aviador e da Força Aérea Brasileira",
+    "date": "2031-10-19",
+    "name": "Dia do Profissional de TI",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2031-10-24",
-    "name": "Dia das Nações Unidas",
+    "date": "2031-10-23",
+    "name": "Dia do Aviador e da Força Aérea Brasileira",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5324,6 +5340,14 @@
   {
     "date": "2031-10-29",
     "name": "Dia Nacional do Livro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-30",
+    "name": "Dia do Comerciário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5363,22 +5387,6 @@
   },
   {
     "date": "2031-11-16",
-    "name": "Dia Mundial em Memória das Vítimas de Trânsito",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2031-11-16",
     "name": "Dia do Policial Federal",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -5394,24 +5402,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-11-21",
-    "name": "Dia Mundial da Televisão",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-11-25",
-    "name": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-12-01",
-    "name": "Dia Mundial de Luta contra a Aids",
+    "date": "2031-11-20",
+    "name": "Dia do Biomédico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5426,24 +5418,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-12-05",
-    "name": "Dia Internacional do Voluntário",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-12-08",
     "name": "Dia da Justiça",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-12-10",
-    "name": "Dia dos Direitos Humanos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5466,8 +5442,32 @@
     "isReligious": false
   },
   {
+    "date": "2031-12-13",
+    "name": "Dia do Pedreiro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-12-15",
     "name": "Dia do Arquiteto e Urbanista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-19",
+    "name": "Emancipação Política do Paraná",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-20",
+    "name": "Dia do Mecânico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5482,14 +5482,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-01-26",
-    "name": "Dia Internacional da Alfândega",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-01-27",
     "name": "Dia Internacional em Memória das Vítimas do Holocausto",
     "isPublic": false,
@@ -5498,32 +5490,16 @@
     "isReligious": false
   },
   {
-    "date": "2032-02-10",
-    "name": "Dia da Internet Segura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2032-02-11",
-    "name": "Dia Internacional das Mulheres e Meninas na Ciência",
+    "date": "2032-02-01",
+    "name": "Dia do Publicitário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2032-02-13",
-    "name": "Dia Mundial do Rádio",
+    "date": "2032-03-06",
+    "name": "Data Magna de Pernambuco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5548,30 +5524,6 @@
   {
     "date": "2032-03-15",
     "name": "Dia do Consumidor",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-03-21",
-    "name": "Dia Internacional das Florestas",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-03-22",
-    "name": "Dia Mundial da Água",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-03-27",
-    "name": "Dia Mundial do Teatro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5626,16 +5578,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-04-22",
-    "name": "Dia da Terra",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-04-23",
-    "name": "Dia Mundial do Livro",
+    "date": "2032-04-21",
+    "name": "Dia do Metalúrgico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5652,14 +5596,6 @@
   {
     "date": "2032-04-30",
     "name": "Dia Nacional da Mulher",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-03",
-    "name": "Dia Mundial da Liberdade de Imprensa",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5707,15 +5643,15 @@
   },
   {
     "date": "2032-05-15",
-    "name": "Dia Internacional da Família",
+    "name": "Dia do Assistente Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2032-05-18",
-    "name": "Dia Internacional dos Museus",
+    "date": "2032-05-16",
+    "name": "Dia do Gari",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5724,6 +5660,22 @@
   {
     "date": "2032-05-19",
     "name": "Dia Nacional do Físico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-20",
+    "name": "Dia do Pedagogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-20",
+    "name": "Dia do Técnico de Enfermagem",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5802,8 +5754,24 @@
     "isReligious": false
   },
   {
+    "date": "2032-07-02",
+    "name": "Independência da Bahia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-07-08",
     "name": "Dia Nacional da Ciência e do Pesquisador Científico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-09",
+    "name": "Revolução Constitucionalista (São Paulo)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5882,8 +5850,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-08-12",
-    "name": "Dia Internacional da Juventude",
+    "date": "2032-08-11",
+    "name": "Dia do Garçom",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5892,6 +5860,14 @@
   {
     "date": "2032-08-13",
     "name": "Dia do Economista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-15",
+    "name": "Adesão do Grão-Pará à Independência (Pará)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5915,7 +5891,39 @@
   },
   {
     "date": "2032-08-27",
+    "name": "Dia do Corretor de Imóveis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-27",
     "name": "Dia do Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-28",
+    "name": "Dia do Bancário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-31",
+    "name": "Dia do Nutricionista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-01",
+    "name": "Dia do Profissional de Educação Física",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5938,28 +5946,28 @@
     "isReligious": false
   },
   {
-    "date": "2032-09-09",
-    "name": "Dia do Médico Veterinário",
+    "date": "2032-09-05",
+    "name": "Elevação do Amazonas à Província",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2032-09-11",
-    "name": "Dia Mundial dos Primeiros Socorros",
+    "date": "2032-09-09",
+    "name": "Dia do Administrador",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-09",
+    "name": "Dia do Médico Veterinário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2032-09-12",
@@ -5986,6 +5994,14 @@
   {
     "date": "2032-09-19",
     "name": "Dia Nacional do Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-20",
+    "name": "Revolução Farroupilha (Rio Grande do Sul)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6032,8 +6048,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-09-27",
-    "name": "Dia Mundial do Turismo",
+    "date": "2032-09-30",
+    "name": "Dia do Secretário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6048,14 +6064,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-10-10",
-    "name": "Dia Mundial da Saúde Mental",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-10-12",
     "name": "Dia das Crianças",
     "isPublic": false,
@@ -6064,8 +6072,16 @@
     "isReligious": false
   },
   {
-    "date": "2032-10-16",
-    "name": "Dia Mundial da Alimentação",
+    "date": "2032-10-13",
+    "name": "Dia do Fisioterapeuta",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-17",
+    "name": "Dia do Eletricista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6080,16 +6096,16 @@
     "isReligious": false
   },
   {
-    "date": "2032-10-23",
-    "name": "Dia do Aviador e da Força Aérea Brasileira",
+    "date": "2032-10-19",
+    "name": "Dia do Profissional de TI",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2032-10-24",
-    "name": "Dia das Nações Unidas",
+    "date": "2032-10-23",
+    "name": "Dia do Aviador e da Força Aérea Brasileira",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6106,6 +6122,14 @@
   {
     "date": "2032-10-29",
     "name": "Dia Nacional do Livro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-30",
+    "name": "Dia do Comerciário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6160,40 +6184,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-11-21",
-    "name": "Dia Mundial da Televisão",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-11-21",
-    "name": "Dia Mundial em Memória das Vítimas de Trânsito",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2032-11-25",
-    "name": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-12-01",
-    "name": "Dia Mundial de Luta contra a Aids",
+    "date": "2032-11-20",
+    "name": "Dia do Biomédico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6208,24 +6200,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-12-05",
-    "name": "Dia Internacional do Voluntário",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-12-08",
     "name": "Dia da Justiça",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-12-10",
-    "name": "Dia dos Direitos Humanos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6248,8 +6224,32 @@
     "isReligious": false
   },
   {
+    "date": "2032-12-13",
+    "name": "Dia do Pedreiro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-12-15",
     "name": "Dia do Arquiteto e Urbanista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-19",
+    "name": "Emancipação Política do Paraná",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-20",
+    "name": "Dia do Mecânico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6264,14 +6264,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-01-26",
-    "name": "Dia Internacional da Alfândega",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-01-27",
     "name": "Dia Internacional em Memória das Vítimas do Holocausto",
     "isPublic": false,
@@ -6280,32 +6272,16 @@
     "isReligious": false
   },
   {
-    "date": "2033-02-08",
-    "name": "Dia da Internet Segura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2033-02-11",
-    "name": "Dia Internacional das Mulheres e Meninas na Ciência",
+    "date": "2033-02-01",
+    "name": "Dia do Publicitário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2033-02-13",
-    "name": "Dia Mundial do Rádio",
+    "date": "2033-03-06",
+    "name": "Data Magna de Pernambuco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6330,30 +6306,6 @@
   {
     "date": "2033-03-15",
     "name": "Dia do Consumidor",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-03-21",
-    "name": "Dia Internacional das Florestas",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-03-22",
-    "name": "Dia Mundial da Água",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-03-27",
-    "name": "Dia Mundial do Teatro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6408,16 +6360,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-04-22",
-    "name": "Dia da Terra",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-04-23",
-    "name": "Dia Mundial do Livro",
+    "date": "2033-04-21",
+    "name": "Dia do Metalúrgico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6434,14 +6378,6 @@
   {
     "date": "2033-04-30",
     "name": "Dia Nacional da Mulher",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-05-03",
-    "name": "Dia Mundial da Liberdade de Imprensa",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6489,15 +6425,15 @@
   },
   {
     "date": "2033-05-15",
-    "name": "Dia Internacional da Família",
+    "name": "Dia do Assistente Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2033-05-18",
-    "name": "Dia Internacional dos Museus",
+    "date": "2033-05-16",
+    "name": "Dia do Gari",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6506,6 +6442,22 @@
   {
     "date": "2033-05-19",
     "name": "Dia Nacional do Físico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-20",
+    "name": "Dia do Pedagogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-20",
+    "name": "Dia do Técnico de Enfermagem",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6584,8 +6536,24 @@
     "isReligious": false
   },
   {
+    "date": "2033-07-02",
+    "name": "Independência da Bahia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-07-08",
     "name": "Dia Nacional da Ciência e do Pesquisador Científico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-09",
+    "name": "Revolução Constitucionalista (São Paulo)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6664,8 +6632,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-08-12",
-    "name": "Dia Internacional da Juventude",
+    "date": "2033-08-11",
+    "name": "Dia do Garçom",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6674,6 +6642,14 @@
   {
     "date": "2033-08-13",
     "name": "Dia do Economista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-15",
+    "name": "Adesão do Grão-Pará à Independência (Pará)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6697,7 +6673,39 @@
   },
   {
     "date": "2033-08-27",
+    "name": "Dia do Corretor de Imóveis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-27",
     "name": "Dia do Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-28",
+    "name": "Dia do Bancário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-31",
+    "name": "Dia do Nutricionista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-01",
+    "name": "Dia do Profissional de Educação Física",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6720,28 +6728,28 @@
     "isReligious": false
   },
   {
-    "date": "2033-09-09",
-    "name": "Dia do Médico Veterinário",
+    "date": "2033-09-05",
+    "name": "Elevação do Amazonas à Província",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2033-09-10",
-    "name": "Dia Mundial dos Primeiros Socorros",
+    "date": "2033-09-09",
+    "name": "Dia do Administrador",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-09",
+    "name": "Dia do Médico Veterinário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2033-09-13",
@@ -6768,6 +6776,14 @@
   {
     "date": "2033-09-19",
     "name": "Dia Nacional do Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-20",
+    "name": "Revolução Farroupilha (Rio Grande do Sul)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6814,8 +6830,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-09-27",
-    "name": "Dia Mundial do Turismo",
+    "date": "2033-09-30",
+    "name": "Dia do Secretário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6830,14 +6846,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-10-10",
-    "name": "Dia Mundial da Saúde Mental",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-10-12",
     "name": "Dia das Crianças",
     "isPublic": false,
@@ -6846,8 +6854,16 @@
     "isReligious": false
   },
   {
-    "date": "2033-10-16",
-    "name": "Dia Mundial da Alimentação",
+    "date": "2033-10-13",
+    "name": "Dia do Fisioterapeuta",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-17",
+    "name": "Dia do Eletricista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6862,16 +6878,16 @@
     "isReligious": false
   },
   {
-    "date": "2033-10-23",
-    "name": "Dia do Aviador e da Força Aérea Brasileira",
+    "date": "2033-10-19",
+    "name": "Dia do Profissional de TI",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2033-10-24",
-    "name": "Dia das Nações Unidas",
+    "date": "2033-10-23",
+    "name": "Dia do Aviador e da Força Aérea Brasileira",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6888,6 +6904,14 @@
   {
     "date": "2033-10-29",
     "name": "Dia Nacional do Livro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-30",
+    "name": "Dia do Comerciário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6943,39 +6967,7 @@
   },
   {
     "date": "2033-11-20",
-    "name": "Dia Mundial em Memória das Vítimas de Trânsito",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2033-11-21",
-    "name": "Dia Mundial da Televisão",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-11-25",
-    "name": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-01",
-    "name": "Dia Mundial de Luta contra a Aids",
+    "name": "Dia do Biomédico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6990,24 +6982,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-12-05",
-    "name": "Dia Internacional do Voluntário",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-12-08",
     "name": "Dia da Justiça",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-10",
-    "name": "Dia dos Direitos Humanos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7030,8 +7006,32 @@
     "isReligious": false
   },
   {
+    "date": "2033-12-13",
+    "name": "Dia do Pedreiro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-12-15",
     "name": "Dia do Arquiteto e Urbanista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-19",
+    "name": "Emancipação Política do Paraná",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-20",
+    "name": "Dia do Mecânico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7046,14 +7046,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-01-26",
-    "name": "Dia Internacional da Alfândega",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-01-27",
     "name": "Dia Internacional em Memória das Vítimas do Holocausto",
     "isPublic": false,
@@ -7062,36 +7054,20 @@
     "isReligious": false
   },
   {
-    "date": "2034-02-11",
-    "name": "Dia Internacional das Mulheres e Meninas na Ciência",
+    "date": "2034-02-01",
+    "name": "Dia do Publicitário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2034-02-13",
-    "name": "Dia Mundial do Rádio",
+    "date": "2034-03-06",
+    "name": "Data Magna de Pernambuco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2034-02-14",
-    "name": "Dia da Internet Segura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
   },
   {
     "date": "2034-03-08",
@@ -7112,30 +7088,6 @@
   {
     "date": "2034-03-15",
     "name": "Dia do Consumidor",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-03-21",
-    "name": "Dia Internacional das Florestas",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-03-22",
-    "name": "Dia Mundial da Água",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-03-27",
-    "name": "Dia Mundial do Teatro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7190,16 +7142,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-04-22",
-    "name": "Dia da Terra",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-04-23",
-    "name": "Dia Mundial do Livro",
+    "date": "2034-04-21",
+    "name": "Dia do Metalúrgico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7216,14 +7160,6 @@
   {
     "date": "2034-04-30",
     "name": "Dia Nacional da Mulher",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-05-03",
-    "name": "Dia Mundial da Liberdade de Imprensa",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7271,15 +7207,15 @@
   },
   {
     "date": "2034-05-15",
-    "name": "Dia Internacional da Família",
+    "name": "Dia do Assistente Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2034-05-18",
-    "name": "Dia Internacional dos Museus",
+    "date": "2034-05-16",
+    "name": "Dia do Gari",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7288,6 +7224,22 @@
   {
     "date": "2034-05-19",
     "name": "Dia Nacional do Físico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-20",
+    "name": "Dia do Pedagogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-20",
+    "name": "Dia do Técnico de Enfermagem",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7366,8 +7318,24 @@
     "isReligious": false
   },
   {
+    "date": "2034-07-02",
+    "name": "Independência da Bahia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-07-08",
     "name": "Dia Nacional da Ciência e do Pesquisador Científico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-09",
+    "name": "Revolução Constitucionalista (São Paulo)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7446,8 +7414,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-08-12",
-    "name": "Dia Internacional da Juventude",
+    "date": "2034-08-11",
+    "name": "Dia do Garçom",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7456,6 +7424,14 @@
   {
     "date": "2034-08-13",
     "name": "Dia do Economista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-15",
+    "name": "Adesão do Grão-Pará à Independência (Pará)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7479,7 +7455,39 @@
   },
   {
     "date": "2034-08-27",
+    "name": "Dia do Corretor de Imóveis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-27",
     "name": "Dia do Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-28",
+    "name": "Dia do Bancário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-31",
+    "name": "Dia do Nutricionista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-01",
+    "name": "Dia do Profissional de Educação Física",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7502,20 +7510,20 @@
     "isReligious": false
   },
   {
-    "date": "2034-09-09",
-    "name": "Dia Mundial dos Primeiros Socorros",
+    "date": "2034-09-05",
+    "name": "Elevação do Amazonas à Província",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-09",
+    "name": "Dia do Administrador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2034-09-09",
@@ -7550,6 +7558,14 @@
   {
     "date": "2034-09-19",
     "name": "Dia Nacional do Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-20",
+    "name": "Revolução Farroupilha (Rio Grande do Sul)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7596,8 +7612,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-09-27",
-    "name": "Dia Mundial do Turismo",
+    "date": "2034-09-30",
+    "name": "Dia do Secretário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7612,14 +7628,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-10-10",
-    "name": "Dia Mundial da Saúde Mental",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-10-12",
     "name": "Dia das Crianças",
     "isPublic": false,
@@ -7628,8 +7636,16 @@
     "isReligious": false
   },
   {
-    "date": "2034-10-16",
-    "name": "Dia Mundial da Alimentação",
+    "date": "2034-10-13",
+    "name": "Dia do Fisioterapeuta",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-17",
+    "name": "Dia do Eletricista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7644,16 +7660,16 @@
     "isReligious": false
   },
   {
-    "date": "2034-10-23",
-    "name": "Dia do Aviador e da Força Aérea Brasileira",
+    "date": "2034-10-19",
+    "name": "Dia do Profissional de TI",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2034-10-24",
-    "name": "Dia das Nações Unidas",
+    "date": "2034-10-23",
+    "name": "Dia do Aviador e da Força Aérea Brasileira",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7670,6 +7686,14 @@
   {
     "date": "2034-10-29",
     "name": "Dia Nacional do Livro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-30",
+    "name": "Dia do Comerciário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7717,22 +7741,6 @@
   },
   {
     "date": "2034-11-19",
-    "name": "Dia Mundial em Memória das Vítimas de Trânsito",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2034-11-19",
     "name": "Dia da Bandeira",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -7740,24 +7748,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-11-21",
-    "name": "Dia Mundial da Televisão",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-11-25",
-    "name": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-12-01",
-    "name": "Dia Mundial de Luta contra a Aids",
+    "date": "2034-11-20",
+    "name": "Dia do Biomédico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7772,24 +7764,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-12-05",
-    "name": "Dia Internacional do Voluntário",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-12-08",
     "name": "Dia da Justiça",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-12-10",
-    "name": "Dia dos Direitos Humanos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7812,8 +7788,32 @@
     "isReligious": false
   },
   {
+    "date": "2034-12-13",
+    "name": "Dia do Pedreiro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-12-15",
     "name": "Dia do Arquiteto e Urbanista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-19",
+    "name": "Emancipação Política do Paraná",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-20",
+    "name": "Dia do Mecânico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7828,14 +7828,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-01-26",
-    "name": "Dia Internacional da Alfândega",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-01-27",
     "name": "Dia Internacional em Memória das Vítimas do Holocausto",
     "isPublic": false,
@@ -7844,36 +7836,20 @@
     "isReligious": false
   },
   {
-    "date": "2035-02-11",
-    "name": "Dia Internacional das Mulheres e Meninas na Ciência",
+    "date": "2035-02-01",
+    "name": "Dia do Publicitário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2035-02-13",
-    "name": "Dia Mundial do Rádio",
+    "date": "2035-03-06",
+    "name": "Data Magna de Pernambuco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2035-02-13",
-    "name": "Dia da Internet Segura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
   },
   {
     "date": "2035-03-08",
@@ -7894,30 +7870,6 @@
   {
     "date": "2035-03-15",
     "name": "Dia do Consumidor",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-03-21",
-    "name": "Dia Internacional das Florestas",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-03-22",
-    "name": "Dia Mundial da Água",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-03-27",
-    "name": "Dia Mundial do Teatro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7972,16 +7924,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-04-22",
-    "name": "Dia da Terra",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-04-23",
-    "name": "Dia Mundial do Livro",
+    "date": "2035-04-21",
+    "name": "Dia do Metalúrgico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7998,14 +7942,6 @@
   {
     "date": "2035-04-30",
     "name": "Dia Nacional da Mulher",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-05-03",
-    "name": "Dia Mundial da Liberdade de Imprensa",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8053,15 +7989,15 @@
   },
   {
     "date": "2035-05-15",
-    "name": "Dia Internacional da Família",
+    "name": "Dia do Assistente Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2035-05-18",
-    "name": "Dia Internacional dos Museus",
+    "date": "2035-05-16",
+    "name": "Dia do Gari",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8070,6 +8006,22 @@
   {
     "date": "2035-05-19",
     "name": "Dia Nacional do Físico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-20",
+    "name": "Dia do Pedagogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-20",
+    "name": "Dia do Técnico de Enfermagem",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8148,8 +8100,24 @@
     "isReligious": false
   },
   {
+    "date": "2035-07-02",
+    "name": "Independência da Bahia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-07-08",
     "name": "Dia Nacional da Ciência e do Pesquisador Científico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-09",
+    "name": "Revolução Constitucionalista (São Paulo)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8228,8 +8196,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-08-12",
-    "name": "Dia Internacional da Juventude",
+    "date": "2035-08-11",
+    "name": "Dia do Garçom",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8238,6 +8206,14 @@
   {
     "date": "2035-08-13",
     "name": "Dia do Economista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-15",
+    "name": "Adesão do Grão-Pará à Independência (Pará)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8261,7 +8237,39 @@
   },
   {
     "date": "2035-08-27",
+    "name": "Dia do Corretor de Imóveis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-27",
     "name": "Dia do Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-28",
+    "name": "Dia do Bancário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-31",
+    "name": "Dia do Nutricionista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-01",
+    "name": "Dia do Profissional de Educação Física",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8284,20 +8292,20 @@
     "isReligious": false
   },
   {
-    "date": "2035-09-08",
-    "name": "Dia Mundial dos Primeiros Socorros",
+    "date": "2035-09-05",
+    "name": "Elevação do Amazonas à Província",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-09",
+    "name": "Dia do Administrador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2035-09-09",
@@ -8332,6 +8340,14 @@
   {
     "date": "2035-09-19",
     "name": "Dia Nacional do Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-20",
+    "name": "Revolução Farroupilha (Rio Grande do Sul)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8378,8 +8394,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-09-27",
-    "name": "Dia Mundial do Turismo",
+    "date": "2035-09-30",
+    "name": "Dia do Secretário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8394,14 +8410,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-10-10",
-    "name": "Dia Mundial da Saúde Mental",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-10-12",
     "name": "Dia das Crianças",
     "isPublic": false,
@@ -8410,8 +8418,16 @@
     "isReligious": false
   },
   {
-    "date": "2035-10-16",
-    "name": "Dia Mundial da Alimentação",
+    "date": "2035-10-13",
+    "name": "Dia do Fisioterapeuta",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-17",
+    "name": "Dia do Eletricista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8426,16 +8442,16 @@
     "isReligious": false
   },
   {
-    "date": "2035-10-23",
-    "name": "Dia do Aviador e da Força Aérea Brasileira",
+    "date": "2035-10-19",
+    "name": "Dia do Profissional de TI",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2035-10-24",
-    "name": "Dia das Nações Unidas",
+    "date": "2035-10-23",
+    "name": "Dia do Aviador e da Força Aérea Brasileira",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8452,6 +8468,14 @@
   {
     "date": "2035-10-29",
     "name": "Dia Nacional do Livro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-30",
+    "name": "Dia do Comerciário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8498,22 +8522,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-11-18",
-    "name": "Dia Mundial em Memória das Vítimas de Trânsito",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
     "date": "2035-11-19",
     "name": "Dia da Bandeira",
     "isPublic": false,
@@ -8522,24 +8530,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-11-21",
-    "name": "Dia Mundial da Televisão",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-11-25",
-    "name": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-12-01",
-    "name": "Dia Mundial de Luta contra a Aids",
+    "date": "2035-11-20",
+    "name": "Dia do Biomédico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8554,24 +8546,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-12-05",
-    "name": "Dia Internacional do Voluntário",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-12-08",
     "name": "Dia da Justiça",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-12-10",
-    "name": "Dia dos Direitos Humanos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8594,8 +8570,32 @@
     "isReligious": false
   },
   {
+    "date": "2035-12-13",
+    "name": "Dia do Pedreiro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-12-15",
     "name": "Dia do Arquiteto e Urbanista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-19",
+    "name": "Emancipação Política do Paraná",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-20",
+    "name": "Dia do Mecânico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8610,14 +8610,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-01-26",
-    "name": "Dia Internacional da Alfândega",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-01-27",
     "name": "Dia Internacional em Memória das Vítimas do Holocausto",
     "isPublic": false,
@@ -8626,32 +8618,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-02-11",
-    "name": "Dia Internacional das Mulheres e Meninas na Ciência",
+    "date": "2036-02-01",
+    "name": "Dia do Publicitário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2036-02-12",
-    "name": "Dia da Internet Segura",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2036-02-13",
-    "name": "Dia Mundial do Rádio",
+    "date": "2036-03-06",
+    "name": "Data Magna de Pernambuco",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8676,30 +8652,6 @@
   {
     "date": "2036-03-15",
     "name": "Dia do Consumidor",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-03-21",
-    "name": "Dia Internacional das Florestas",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-03-22",
-    "name": "Dia Mundial da Água",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-03-27",
-    "name": "Dia Mundial do Teatro",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8754,16 +8706,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-04-22",
-    "name": "Dia da Terra",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-04-23",
-    "name": "Dia Mundial do Livro",
+    "date": "2036-04-21",
+    "name": "Dia do Metalúrgico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8780,14 +8724,6 @@
   {
     "date": "2036-04-30",
     "name": "Dia Nacional da Mulher",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-05-03",
-    "name": "Dia Mundial da Liberdade de Imprensa",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8835,15 +8771,15 @@
   },
   {
     "date": "2036-05-15",
-    "name": "Dia Internacional da Família",
+    "name": "Dia do Assistente Social",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2036-05-18",
-    "name": "Dia Internacional dos Museus",
+    "date": "2036-05-16",
+    "name": "Dia do Gari",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8852,6 +8788,22 @@
   {
     "date": "2036-05-19",
     "name": "Dia Nacional do Físico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-20",
+    "name": "Dia do Pedagogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-20",
+    "name": "Dia do Técnico de Enfermagem",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8930,8 +8882,24 @@
     "isReligious": false
   },
   {
+    "date": "2036-07-02",
+    "name": "Independência da Bahia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-07-08",
     "name": "Dia Nacional da Ciência e do Pesquisador Científico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-09",
+    "name": "Revolução Constitucionalista (São Paulo)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9010,8 +8978,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-08-12",
-    "name": "Dia Internacional da Juventude",
+    "date": "2036-08-11",
+    "name": "Dia do Garçom",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9020,6 +8988,14 @@
   {
     "date": "2036-08-13",
     "name": "Dia do Economista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-15",
+    "name": "Adesão do Grão-Pará à Independência (Pará)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9043,7 +9019,39 @@
   },
   {
     "date": "2036-08-27",
+    "name": "Dia do Corretor de Imóveis",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-27",
     "name": "Dia do Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-28",
+    "name": "Dia do Bancário",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-31",
+    "name": "Dia do Nutricionista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-01",
+    "name": "Dia do Profissional de Educação Física",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9060,6 +9068,22 @@
   {
     "date": "2036-09-05",
     "name": "Dia da Amazônia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-05",
+    "name": "Elevação do Amazonas à Província",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-09",
+    "name": "Dia do Administrador",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9088,22 +9112,6 @@
     }
   },
   {
-    "date": "2036-09-13",
-    "name": "Dia Mundial dos Primeiros Socorros",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2036-09-16",
     "name": "Dia Nacional do Caminhoneiro",
     "isPublic": false,
@@ -9114,6 +9122,14 @@
   {
     "date": "2036-09-19",
     "name": "Dia Nacional do Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-20",
+    "name": "Revolução Farroupilha (Rio Grande do Sul)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9160,8 +9176,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-09-27",
-    "name": "Dia Mundial do Turismo",
+    "date": "2036-09-30",
+    "name": "Dia do Secretário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9176,14 +9192,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-10-10",
-    "name": "Dia Mundial da Saúde Mental",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-10-12",
     "name": "Dia das Crianças",
     "isPublic": false,
@@ -9192,8 +9200,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-10-16",
-    "name": "Dia Mundial da Alimentação",
+    "date": "2036-10-13",
+    "name": "Dia do Fisioterapeuta",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-17",
+    "name": "Dia do Eletricista",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9208,16 +9224,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-10-23",
-    "name": "Dia do Aviador e da Força Aérea Brasileira",
+    "date": "2036-10-19",
+    "name": "Dia do Profissional de TI",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2036-10-24",
-    "name": "Dia das Nações Unidas",
+    "date": "2036-10-23",
+    "name": "Dia do Aviador e da Força Aérea Brasileira",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9234,6 +9250,14 @@
   {
     "date": "2036-10-29",
     "name": "Dia Nacional do Livro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-30",
+    "name": "Dia do Comerciário",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9273,22 +9297,6 @@
   },
   {
     "date": "2036-11-16",
-    "name": "Dia Mundial em Memória das Vítimas de Trânsito",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2036-11-16",
     "name": "Dia do Policial Federal",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -9304,24 +9312,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-11-21",
-    "name": "Dia Mundial da Televisão",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-11-25",
-    "name": "Dia Internacional para a Eliminação da Violência contra as Mulheres",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-12-01",
-    "name": "Dia Mundial de Luta contra a Aids",
+    "date": "2036-11-20",
+    "name": "Dia do Biomédico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9336,24 +9328,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-12-05",
-    "name": "Dia Internacional do Voluntário",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-12-08",
     "name": "Dia da Justiça",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-12-10",
-    "name": "Dia dos Direitos Humanos",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -9376,8 +9352,32 @@
     "isReligious": false
   },
   {
+    "date": "2036-12-13",
+    "name": "Dia do Pedreiro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-12-15",
     "name": "Dia do Arquiteto e Urbanista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-19",
+    "name": "Emancipação Política do Paraná",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-20",
+    "name": "Dia do Mecânico",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
