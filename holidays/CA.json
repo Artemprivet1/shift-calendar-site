@@ -1,5 +1,13 @@
 [
   {
+    "date": "2025-01-04",
+    "name": "National Ribbon Skirt Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-01-08",
     "name": "National Day of Remembrance for Victims of Air Disasters",
     "isPublic": false,
@@ -24,8 +32,16 @@
     "isReligious": false
   },
   {
+    "date": "2025-01-21",
+    "name": "Lincoln Alexander Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-01-26",
-    "name": "International Customs Day",
+    "name": "Canadian Coast Guard Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -49,15 +65,7 @@
   },
   {
     "date": "2025-02-11",
-    "name": "International Day of Women and Girls in Science",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-02-11",
-    "name": "Safer Internet Day",
+    "name": "Canadian Agriculture Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -81,7 +89,7 @@
   },
   {
     "date": "2025-02-17",
-    "name": "Family Day (Provincial)",
+    "name": "Family Day (AB/BC/NB/ON/SK)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -92,8 +100,64 @@
       "month": 2,
       "weekday": 0,
       "occurrence": 3,
-      "description": "Третий понедельник февраля (BC, AB, SK, ON, NB; также MB/PE/NS)"
+      "description": "Третий понедельник февраля"
     }
+  },
+  {
+    "date": "2025-02-17",
+    "name": "Heritage Day (Nova Scotia)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2025-02-17",
+    "name": "Islander Day (PEI)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2025-02-17",
+    "name": "Louis Riel Day (Manitoba)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2025-02-21",
+    "name": "International Mother Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2025-02-23",
@@ -106,6 +170,22 @@
   {
     "date": "2025-03-08",
     "name": "International Women's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-11",
+    "name": "National Day of Observance for COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-15",
+    "name": "International Day to Combat Islamophobia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -128,8 +208,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-03-22",
-    "name": "World Water Day",
+    "date": "2025-03-31",
+    "name": "National Indigenous Languages Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -144,12 +224,28 @@
     "isReligious": false
   },
   {
-    "date": "2025-04-07",
-    "name": "World Health Day",
+    "date": "2025-04-01",
+    "name": "Royal Canadian Air Force Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2025-04-09",
+    "name": "International Day of Pink",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 2,
+      "description": "Вторая среда апреля"
+    }
   },
   {
     "date": "2025-04-22",
@@ -160,8 +256,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-04-23",
-    "name": "World Book and Copyright Day",
+    "date": "2025-04-24",
+    "name": "Armenian Genocide Remembrance Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -184,8 +280,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-05-03",
-    "name": "World Press Freedom Day",
+    "date": "2025-05-01",
+    "name": "National Physicians' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -216,6 +312,30 @@
     "isReligious": false
   },
   {
+    "date": "2025-05-04",
+    "name": "Royal Canadian Navy Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-05",
+    "name": "Correctional Services Staff Recognition Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": 1,
+      "description": "Первый понедельник мая"
+    }
+  },
+  {
     "date": "2025-05-05",
     "name": "Dutch Heritage Day",
     "isPublic": false,
@@ -232,6 +352,14 @@
     "isReligious": false
   },
   {
+    "date": "2025-05-09",
+    "name": "National Day of Honour",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-05-12",
     "name": "International Nurses Day",
     "isPublic": false,
@@ -240,20 +368,33 @@
     "isReligious": false
   },
   {
-    "date": "2025-05-15",
-    "name": "International Day of Families",
+    "date": "2025-05-12",
+    "name": "National Nursing Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник недели, включающей 12 мая"
+    }
   },
   {
-    "date": "2025-05-18",
-    "name": "International Museum Day",
+    "date": "2025-05-25",
+    "name": "National Accessibility Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
   },
   {
     "date": "2025-06-01",
@@ -272,14 +413,6 @@
     }
   },
   {
-    "date": "2025-06-05",
-    "name": "World Environment Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-06-06",
     "name": "D-Day Anniversary",
     "isPublic": false,
@@ -288,12 +421,17 @@
     "isReligious": false
   },
   {
-    "date": "2025-06-14",
-    "name": "World Blood Donor Day",
+    "date": "2025-06-15",
+    "name": "National Public Service Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели, заканчивающейся 3-й субботой июня"
+    }
   },
   {
     "date": "2025-06-23",
@@ -322,6 +460,14 @@
   {
     "date": "2025-07-01",
     "name": "Memorial Day (Newfoundland and Labrador)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-01",
+    "name": "National Postal Worker Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -360,16 +506,24 @@
     "isReligious": false
   },
   {
-    "date": "2025-08-09",
-    "name": "National Peacekeepers' Day",
+    "date": "2025-08-06",
+    "name": "Regatta Day (St. John's, NL)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда августа"
+    }
   },
   {
-    "date": "2025-08-12",
-    "name": "International Youth Day",
+    "date": "2025-08-09",
+    "name": "National Peacekeepers' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -416,19 +570,16 @@
     "isReligious": false
   },
   {
-    "date": "2025-09-13",
-    "name": "World First Aid Day",
+    "date": "2025-09-07",
+    "name": "National Trucking Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "Воскресенье сразу после недели Дня труда"
     }
   },
   {
@@ -457,7 +608,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Второе воскресенье после Дня труда (первый понедельник сентября + 13 дней)"
+      "description": "Второе воскресенье после Дня труда"
     }
   },
   {
@@ -477,16 +628,16 @@
     }
   },
   {
-    "date": "2025-09-21",
-    "name": "International Day of Peace",
+    "date": "2025-09-25",
+    "name": "Franco-Ontarian Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-09-25",
-    "name": "Franco-Ontarian Day",
+    "date": "2025-09-28",
+    "name": "British Home Child Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -518,23 +669,20 @@
   },
   {
     "date": "2025-10-05",
+    "name": "Fire Prevention Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели (вс–сб), включающей 9 октября"
+    }
+  },
+  {
+    "date": "2025-10-05",
     "name": "World Teachers' Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-10-10",
-    "name": "World Mental Health Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-10-16",
-    "name": "World Food Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -549,32 +697,16 @@
     "isReligious": false
   },
   {
-    "date": "2025-11-08",
-    "name": "Indigenous Veterans Day",
+    "date": "2025-11-05",
+    "name": "Veterans' Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-11-16",
-    "name": "World Day of Remembrance for Road Traffic Victims",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2025-11-19",
-    "name": "International Men's Day",
+    "date": "2025-11-08",
+    "name": "Indigenous Veterans Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -613,30 +745,6 @@
     "isReligious": false
   },
   {
-    "date": "2025-12-01",
-    "name": "World AIDS Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-12-03",
-    "name": "International Day of Persons with Disabilities",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-12-05",
-    "name": "International Volunteer Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-12-06",
     "name": "National Day of Remembrance and Action on Violence Against Women",
     "isPublic": false,
@@ -645,8 +753,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-12-10",
-    "name": "Human Rights Day",
+    "date": "2026-01-04",
+    "name": "National Ribbon Skirt Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -677,8 +785,16 @@
     "isReligious": false
   },
   {
+    "date": "2026-01-21",
+    "name": "Lincoln Alexander Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-01-26",
-    "name": "International Customs Day",
+    "name": "Canadian Coast Guard Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -702,7 +818,7 @@
   },
   {
     "date": "2026-02-10",
-    "name": "Safer Internet Day",
+    "name": "Canadian Agriculture Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -717,14 +833,6 @@
     }
   },
   {
-    "date": "2026-02-11",
-    "name": "International Day of Women and Girls in Science",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-02-15",
     "name": "National Flag of Canada Day",
     "isPublic": false,
@@ -734,7 +842,7 @@
   },
   {
     "date": "2026-02-16",
-    "name": "Family Day (Provincial)",
+    "name": "Family Day (AB/BC/NB/ON/SK)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -745,8 +853,64 @@
       "month": 2,
       "weekday": 0,
       "occurrence": 3,
-      "description": "Третий понедельник февраля (BC, AB, SK, ON, NB; также MB/PE/NS)"
+      "description": "Третий понедельник февраля"
     }
+  },
+  {
+    "date": "2026-02-16",
+    "name": "Heritage Day (Nova Scotia)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2026-02-16",
+    "name": "Islander Day (PEI)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2026-02-16",
+    "name": "Louis Riel Day (Manitoba)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2026-02-21",
+    "name": "International Mother Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2026-02-23",
@@ -759,6 +923,22 @@
   {
     "date": "2026-03-08",
     "name": "International Women's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-11",
+    "name": "National Day of Observance for COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-15",
+    "name": "International Day to Combat Islamophobia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -781,8 +961,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-03-22",
-    "name": "World Water Day",
+    "date": "2026-03-31",
+    "name": "National Indigenous Languages Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -797,12 +977,28 @@
     "isReligious": false
   },
   {
-    "date": "2026-04-07",
-    "name": "World Health Day",
+    "date": "2026-04-01",
+    "name": "Royal Canadian Air Force Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2026-04-08",
+    "name": "International Day of Pink",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 2,
+      "description": "Вторая среда апреля"
+    }
   },
   {
     "date": "2026-04-22",
@@ -813,8 +1009,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-04-23",
-    "name": "World Book and Copyright Day",
+    "date": "2026-04-24",
+    "name": "Armenian Genocide Remembrance Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -837,6 +1033,14 @@
     "isReligious": false
   },
   {
+    "date": "2026-05-01",
+    "name": "National Physicians' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-05-03",
     "name": "Battle of the Atlantic Sunday",
     "isPublic": false,
@@ -853,8 +1057,24 @@
     }
   },
   {
-    "date": "2026-05-03",
-    "name": "World Press Freedom Day",
+    "date": "2026-05-04",
+    "name": "Correctional Services Staff Recognition Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": 1,
+      "description": "Первый понедельник мая"
+    }
+  },
+  {
+    "date": "2026-05-04",
+    "name": "International Firefighters' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -862,7 +1082,7 @@
   },
   {
     "date": "2026-05-04",
-    "name": "International Firefighters' Day",
+    "name": "Royal Canadian Navy Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -885,6 +1105,27 @@
     "isReligious": false
   },
   {
+    "date": "2026-05-09",
+    "name": "National Day of Honour",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-11",
+    "name": "National Nursing Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник недели, включающей 12 мая"
+    }
+  },
+  {
     "date": "2026-05-12",
     "name": "International Nurses Day",
     "isPublic": false,
@@ -893,28 +1134,20 @@
     "isReligious": false
   },
   {
-    "date": "2026-05-15",
-    "name": "International Day of Families",
+    "date": "2026-05-31",
+    "name": "National Accessibility Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-05-18",
-    "name": "International Museum Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-06-05",
-    "name": "World Environment Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
   },
   {
     "date": "2026-06-06",
@@ -942,11 +1175,16 @@
   },
   {
     "date": "2026-06-14",
-    "name": "World Blood Donor Day",
+    "name": "National Public Service Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели, заканчивающейся 3-й субботой июня"
+    }
   },
   {
     "date": "2026-06-23",
@@ -975,6 +1213,14 @@
   {
     "date": "2026-07-01",
     "name": "Memorial Day (Newfoundland and Labrador)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-01",
+    "name": "National Postal Worker Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1013,16 +1259,24 @@
     "isReligious": false
   },
   {
-    "date": "2026-08-09",
-    "name": "National Peacekeepers' Day",
+    "date": "2026-08-05",
+    "name": "Regatta Day (St. John's, NL)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда августа"
+    }
   },
   {
-    "date": "2026-08-12",
-    "name": "International Youth Day",
+    "date": "2026-08-09",
+    "name": "National Peacekeepers' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1069,22 +1323,6 @@
     "isReligious": false
   },
   {
-    "date": "2026-09-12",
-    "name": "World First Aid Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2026-09-13",
     "name": "Firefighters' National Memorial Day",
     "isPublic": false,
@@ -1098,6 +1336,19 @@
       "weekday": 6,
       "occurrence": 2,
       "description": "Второе воскресенье сентября"
+    }
+  },
+  {
+    "date": "2026-09-13",
+    "name": "National Trucking Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье сразу после недели Дня труда"
     }
   },
   {
@@ -1126,16 +1377,8 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Второе воскресенье после Дня труда (первый понедельник сентября + 13 дней)"
+      "description": "Второе воскресенье после Дня труда"
     }
-  },
-  {
-    "date": "2026-09-21",
-    "name": "International Day of Peace",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2026-09-25",
@@ -1162,6 +1405,14 @@
     }
   },
   {
+    "date": "2026-09-28",
+    "name": "British Home Child Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-10-01",
     "name": "National Seniors Day",
     "isPublic": false,
@@ -1170,24 +1421,21 @@
     "isReligious": false
   },
   {
+    "date": "2026-10-04",
+    "name": "Fire Prevention Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели (вс–сб), включающей 9 октября"
+    }
+  },
+  {
     "date": "2026-10-05",
     "name": "World Teachers' Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-10-10",
-    "name": "World Mental Health Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-10-16",
-    "name": "World Food Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1202,32 +1450,16 @@
     "isReligious": false
   },
   {
-    "date": "2026-11-08",
-    "name": "Indigenous Veterans Day",
+    "date": "2026-11-05",
+    "name": "Veterans' Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2026-11-15",
-    "name": "World Day of Remembrance for Road Traffic Victims",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2026-11-19",
-    "name": "International Men's Day",
+    "date": "2026-11-08",
+    "name": "Indigenous Veterans Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1266,30 +1498,6 @@
     }
   },
   {
-    "date": "2026-12-01",
-    "name": "World AIDS Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-12-03",
-    "name": "International Day of Persons with Disabilities",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-12-05",
-    "name": "International Volunteer Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-12-06",
     "name": "National Day of Remembrance and Action on Violence Against Women",
     "isPublic": false,
@@ -1298,8 +1506,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-12-10",
-    "name": "Human Rights Day",
+    "date": "2027-01-04",
+    "name": "National Ribbon Skirt Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1330,8 +1538,16 @@
     "isReligious": false
   },
   {
+    "date": "2027-01-21",
+    "name": "Lincoln Alexander Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-01-26",
-    "name": "International Customs Day",
+    "name": "Canadian Coast Guard Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1355,7 +1571,7 @@
   },
   {
     "date": "2027-02-09",
-    "name": "Safer Internet Day",
+    "name": "Canadian Agriculture Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1370,16 +1586,8 @@
     }
   },
   {
-    "date": "2027-02-11",
-    "name": "International Day of Women and Girls in Science",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-02-15",
-    "name": "Family Day (Provincial)",
+    "name": "Family Day (AB/BC/NB/ON/SK)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1390,12 +1598,68 @@
       "month": 2,
       "weekday": 0,
       "occurrence": 3,
-      "description": "Третий понедельник февраля (BC, AB, SK, ON, NB; также MB/PE/NS)"
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2027-02-15",
+    "name": "Heritage Day (Nova Scotia)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2027-02-15",
+    "name": "Islander Day (PEI)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2027-02-15",
+    "name": "Louis Riel Day (Manitoba)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
     }
   },
   {
     "date": "2027-02-15",
     "name": "National Flag of Canada Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-21",
+    "name": "International Mother Language Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1418,6 +1682,22 @@
     "isReligious": false
   },
   {
+    "date": "2027-03-11",
+    "name": "National Day of Observance for COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-15",
+    "name": "International Day to Combat Islamophobia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-03-20",
     "name": "International Day of La Francophonie",
     "isPublic": false,
@@ -1434,8 +1714,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-03-22",
-    "name": "World Water Day",
+    "date": "2027-03-31",
+    "name": "National Indigenous Languages Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1450,12 +1730,28 @@
     "isReligious": false
   },
   {
-    "date": "2027-04-07",
-    "name": "World Health Day",
+    "date": "2027-04-01",
+    "name": "Royal Canadian Air Force Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2027-04-14",
+    "name": "International Day of Pink",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 2,
+      "description": "Вторая среда апреля"
+    }
   },
   {
     "date": "2027-04-22",
@@ -1466,8 +1762,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-04-23",
-    "name": "World Book and Copyright Day",
+    "date": "2027-04-24",
+    "name": "Armenian Genocide Remembrance Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1484,6 +1780,14 @@
   {
     "date": "2027-05-01",
     "name": "First Responders Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-01",
+    "name": "National Physicians' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1507,7 +1811,23 @@
   },
   {
     "date": "2027-05-03",
-    "name": "World Press Freedom Day",
+    "name": "Correctional Services Staff Recognition Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": 1,
+      "description": "Первый понедельник мая"
+    }
+  },
+  {
+    "date": "2027-05-04",
+    "name": "International Firefighters' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1515,7 +1835,7 @@
   },
   {
     "date": "2027-05-04",
-    "name": "International Firefighters' Day",
+    "name": "Royal Canadian Navy Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1538,6 +1858,27 @@
     "isReligious": false
   },
   {
+    "date": "2027-05-09",
+    "name": "National Day of Honour",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-10",
+    "name": "National Nursing Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник недели, включающей 12 мая"
+    }
+  },
+  {
     "date": "2027-05-12",
     "name": "International Nurses Day",
     "isPublic": false,
@@ -1546,28 +1887,20 @@
     "isReligious": false
   },
   {
-    "date": "2027-05-15",
-    "name": "International Day of Families",
+    "date": "2027-05-30",
+    "name": "National Accessibility Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-05-18",
-    "name": "International Museum Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-06-05",
-    "name": "World Environment Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
   },
   {
     "date": "2027-06-06",
@@ -1594,12 +1927,17 @@
     "isReligious": false
   },
   {
-    "date": "2027-06-14",
-    "name": "World Blood Donor Day",
+    "date": "2027-06-13",
+    "name": "National Public Service Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели, заканчивающейся 3-й субботой июня"
+    }
   },
   {
     "date": "2027-06-23",
@@ -1628,6 +1966,14 @@
   {
     "date": "2027-07-01",
     "name": "Memorial Day (Newfoundland and Labrador)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-01",
+    "name": "National Postal Worker Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1666,16 +2012,24 @@
     "isReligious": false
   },
   {
-    "date": "2027-08-09",
-    "name": "National Peacekeepers' Day",
+    "date": "2027-08-04",
+    "name": "Regatta Day (St. John's, NL)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда августа"
+    }
   },
   {
-    "date": "2027-08-12",
-    "name": "International Youth Day",
+    "date": "2027-08-09",
+    "name": "National Peacekeepers' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1722,22 +2076,6 @@
     "isReligious": false
   },
   {
-    "date": "2027-09-11",
-    "name": "World First Aid Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2027-09-12",
     "name": "Firefighters' National Memorial Day",
     "isPublic": false,
@@ -1751,6 +2089,19 @@
       "weekday": 6,
       "occurrence": 2,
       "description": "Второе воскресенье сентября"
+    }
+  },
+  {
+    "date": "2027-09-12",
+    "name": "National Trucking Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье сразу после недели Дня труда"
     }
   },
   {
@@ -1779,16 +2130,8 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Второе воскресенье после Дня труда (первый понедельник сентября + 13 дней)"
+      "description": "Второе воскресенье после Дня труда"
     }
-  },
-  {
-    "date": "2027-09-21",
-    "name": "International Day of Peace",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2027-09-25",
@@ -1815,6 +2158,14 @@
     }
   },
   {
+    "date": "2027-09-28",
+    "name": "British Home Child Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-10-01",
     "name": "National Seniors Day",
     "isPublic": false,
@@ -1823,24 +2174,21 @@
     "isReligious": false
   },
   {
+    "date": "2027-10-03",
+    "name": "Fire Prevention Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели (вс–сб), включающей 9 октября"
+    }
+  },
+  {
     "date": "2027-10-05",
     "name": "World Teachers' Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-10-10",
-    "name": "World Mental Health Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-10-16",
-    "name": "World Food Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1855,16 +2203,16 @@
     "isReligious": false
   },
   {
-    "date": "2027-11-08",
-    "name": "Indigenous Veterans Day",
+    "date": "2027-11-05",
+    "name": "Veterans' Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2027-11-19",
-    "name": "International Men's Day",
+    "date": "2027-11-08",
+    "name": "Indigenous Veterans Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1877,22 +2225,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2027-11-21",
-    "name": "World Day of Remembrance for Road Traffic Victims",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
   },
   {
     "date": "2027-11-25",
@@ -1919,40 +2251,8 @@
     }
   },
   {
-    "date": "2027-12-01",
-    "name": "World AIDS Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-12-03",
-    "name": "International Day of Persons with Disabilities",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-12-05",
-    "name": "International Volunteer Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-12-06",
     "name": "National Day of Remembrance and Action on Violence Against Women",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-12-10",
-    "name": "Human Rights Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1963,6 +2263,14 @@
     "name": "New Year's Day (observed)",
     "isPublic": true,
     "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-01-04",
+    "name": "National Ribbon Skirt Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
@@ -1991,8 +2299,16 @@
     "isReligious": false
   },
   {
+    "date": "2028-01-21",
+    "name": "Lincoln Alexander Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-01-26",
-    "name": "International Customs Day",
+    "name": "Canadian Coast Guard Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2016,7 +2332,7 @@
   },
   {
     "date": "2028-02-08",
-    "name": "Safer Internet Day",
+    "name": "Canadian Agriculture Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2031,14 +2347,6 @@
     }
   },
   {
-    "date": "2028-02-11",
-    "name": "International Day of Women and Girls in Science",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-02-15",
     "name": "National Flag of Canada Day",
     "isPublic": false,
@@ -2048,7 +2356,7 @@
   },
   {
     "date": "2028-02-21",
-    "name": "Family Day (Provincial)",
+    "name": "Family Day (AB/BC/NB/ON/SK)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2059,7 +2367,63 @@
       "month": 2,
       "weekday": 0,
       "occurrence": 3,
-      "description": "Третий понедельник февраля (BC, AB, SK, ON, NB; также MB/PE/NS)"
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2028-02-21",
+    "name": "Heritage Day (Nova Scotia)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2028-02-21",
+    "name": "International Mother Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-21",
+    "name": "Islander Day (PEI)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2028-02-21",
+    "name": "Louis Riel Day (Manitoba)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
     }
   },
   {
@@ -2073,6 +2437,22 @@
   {
     "date": "2028-03-08",
     "name": "International Women's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-11",
+    "name": "National Day of Observance for COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-15",
+    "name": "International Day to Combat Islamophobia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2095,8 +2475,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-03-22",
-    "name": "World Water Day",
+    "date": "2028-03-31",
+    "name": "National Indigenous Languages Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2111,12 +2491,28 @@
     "isReligious": false
   },
   {
-    "date": "2028-04-07",
-    "name": "World Health Day",
+    "date": "2028-04-01",
+    "name": "Royal Canadian Air Force Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2028-04-12",
+    "name": "International Day of Pink",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 2,
+      "description": "Вторая среда апреля"
+    }
   },
   {
     "date": "2028-04-22",
@@ -2127,8 +2523,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-04-23",
-    "name": "World Book and Copyright Day",
+    "date": "2028-04-24",
+    "name": "Armenian Genocide Remembrance Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2144,6 +2540,22 @@
   },
   {
     "date": "2028-05-01",
+    "name": "Correctional Services Staff Recognition Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": 1,
+      "description": "Первый понедельник мая"
+    }
+  },
+  {
+    "date": "2028-05-01",
     "name": "First Responders Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -2151,8 +2563,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-05-03",
-    "name": "World Press Freedom Day",
+    "date": "2028-05-01",
+    "name": "National Physicians' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2161,6 +2573,14 @@
   {
     "date": "2028-05-04",
     "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-04",
+    "name": "Royal Canadian Navy Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2199,6 +2619,27 @@
     }
   },
   {
+    "date": "2028-05-08",
+    "name": "National Nursing Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник недели, включающей 12 мая"
+    }
+  },
+  {
+    "date": "2028-05-09",
+    "name": "National Day of Honour",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-05-12",
     "name": "International Nurses Day",
     "isPublic": false,
@@ -2207,20 +2648,20 @@
     "isReligious": false
   },
   {
-    "date": "2028-05-15",
-    "name": "International Day of Families",
+    "date": "2028-05-28",
+    "name": "National Accessibility Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-05-18",
-    "name": "International Museum Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
   },
   {
     "date": "2028-06-04",
@@ -2239,14 +2680,6 @@
     }
   },
   {
-    "date": "2028-06-05",
-    "name": "World Environment Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-06-06",
     "name": "D-Day Anniversary",
     "isPublic": false,
@@ -2255,12 +2688,17 @@
     "isReligious": false
   },
   {
-    "date": "2028-06-14",
-    "name": "World Blood Donor Day",
+    "date": "2028-06-11",
+    "name": "National Public Service Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели, заканчивающейся 3-й субботой июня"
+    }
   },
   {
     "date": "2028-06-23",
@@ -2289,6 +2727,14 @@
   {
     "date": "2028-07-01",
     "name": "Memorial Day (Newfoundland and Labrador)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-01",
+    "name": "National Postal Worker Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2335,16 +2781,24 @@
     "isReligious": false
   },
   {
-    "date": "2028-08-09",
-    "name": "National Peacekeepers' Day",
+    "date": "2028-08-02",
+    "name": "Regatta Day (St. John's, NL)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда августа"
+    }
   },
   {
-    "date": "2028-08-12",
-    "name": "International Youth Day",
+    "date": "2028-08-09",
+    "name": "National Peacekeepers' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2391,22 +2845,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-09-09",
-    "name": "World First Aid Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2028-09-10",
     "name": "Firefighters' National Memorial Day",
     "isPublic": false,
@@ -2420,6 +2858,19 @@
       "weekday": 6,
       "occurrence": 2,
       "description": "Второе воскресенье сентября"
+    }
+  },
+  {
+    "date": "2028-09-10",
+    "name": "National Trucking Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье сразу после недели Дня труда"
     }
   },
   {
@@ -2448,16 +2899,8 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Второе воскресенье после Дня труда (первый понедельник сентября + 13 дней)"
+      "description": "Второе воскресенье после Дня труда"
     }
-  },
-  {
-    "date": "2028-09-21",
-    "name": "International Day of Peace",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2028-09-24",
@@ -2478,6 +2921,14 @@
   {
     "date": "2028-09-25",
     "name": "Franco-Ontarian Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-28",
+    "name": "British Home Child Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2508,24 +2959,29 @@
     "isReligious": false
   },
   {
-    "date": "2028-10-10",
-    "name": "World Mental Health Day",
+    "date": "2028-10-08",
+    "name": "Fire Prevention Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-10-16",
-    "name": "World Food Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели (вс–сб), включающей 9 октября"
+    }
   },
   {
     "date": "2028-10-18",
     "name": "Persons Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-05",
+    "name": "Veterans' Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2546,30 +3002,6 @@
     "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2028-11-19",
-    "name": "International Men's Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-11-19",
-    "name": "World Day of Remembrance for Road Traffic Victims",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
   },
   {
     "date": "2028-11-20",
@@ -2604,30 +3036,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-12-01",
-    "name": "World AIDS Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-12-03",
-    "name": "International Day of Persons with Disabilities",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-12-05",
-    "name": "International Volunteer Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-12-06",
     "name": "National Day of Remembrance and Action on Violence Against Women",
     "isPublic": false,
@@ -2636,8 +3044,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-12-10",
-    "name": "Human Rights Day",
+    "date": "2029-01-04",
+    "name": "National Ribbon Skirt Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2668,8 +3076,16 @@
     "isReligious": false
   },
   {
+    "date": "2029-01-21",
+    "name": "Lincoln Alexander Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-01-26",
-    "name": "International Customs Day",
+    "name": "Canadian Coast Guard Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2692,16 +3108,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-02-11",
-    "name": "International Day of Women and Girls in Science",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-02-13",
-    "name": "Safer Internet Day",
+    "name": "Canadian Agriculture Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2725,7 +3133,7 @@
   },
   {
     "date": "2029-02-19",
-    "name": "Family Day (Provincial)",
+    "name": "Family Day (AB/BC/NB/ON/SK)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2736,8 +3144,64 @@
       "month": 2,
       "weekday": 0,
       "occurrence": 3,
-      "description": "Третий понедельник февраля (BC, AB, SK, ON, NB; также MB/PE/NS)"
+      "description": "Третий понедельник февраля"
     }
+  },
+  {
+    "date": "2029-02-19",
+    "name": "Heritage Day (Nova Scotia)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2029-02-19",
+    "name": "Islander Day (PEI)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2029-02-19",
+    "name": "Louis Riel Day (Manitoba)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2029-02-21",
+    "name": "International Mother Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2029-02-23",
@@ -2750,6 +3214,22 @@
   {
     "date": "2029-03-08",
     "name": "International Women's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-11",
+    "name": "National Day of Observance for COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-15",
+    "name": "International Day to Combat Islamophobia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2772,8 +3252,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-03-22",
-    "name": "World Water Day",
+    "date": "2029-03-31",
+    "name": "National Indigenous Languages Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2788,12 +3268,28 @@
     "isReligious": false
   },
   {
-    "date": "2029-04-07",
-    "name": "World Health Day",
+    "date": "2029-04-01",
+    "name": "Royal Canadian Air Force Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2029-04-11",
+    "name": "International Day of Pink",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 2,
+      "description": "Вторая среда апреля"
+    }
   },
   {
     "date": "2029-04-22",
@@ -2804,8 +3300,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-04-23",
-    "name": "World Book and Copyright Day",
+    "date": "2029-04-24",
+    "name": "Armenian Genocide Remembrance Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2828,8 +3324,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-05-03",
-    "name": "World Press Freedom Day",
+    "date": "2029-05-01",
+    "name": "National Physicians' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2838,6 +3334,14 @@
   {
     "date": "2029-05-04",
     "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-04",
+    "name": "Royal Canadian Navy Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2876,6 +3380,43 @@
     }
   },
   {
+    "date": "2029-05-07",
+    "name": "Correctional Services Staff Recognition Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": 1,
+      "description": "Первый понедельник мая"
+    }
+  },
+  {
+    "date": "2029-05-07",
+    "name": "National Nursing Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник недели, включающей 12 мая"
+    }
+  },
+  {
+    "date": "2029-05-09",
+    "name": "National Day of Honour",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-05-12",
     "name": "International Nurses Day",
     "isPublic": false,
@@ -2884,20 +3425,20 @@
     "isReligious": false
   },
   {
-    "date": "2029-05-15",
-    "name": "International Day of Families",
+    "date": "2029-05-27",
+    "name": "National Accessibility Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-05-18",
-    "name": "International Museum Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
   },
   {
     "date": "2029-06-03",
@@ -2916,14 +3457,6 @@
     }
   },
   {
-    "date": "2029-06-05",
-    "name": "World Environment Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-06-06",
     "name": "D-Day Anniversary",
     "isPublic": false,
@@ -2932,12 +3465,17 @@
     "isReligious": false
   },
   {
-    "date": "2029-06-14",
-    "name": "World Blood Donor Day",
+    "date": "2029-06-10",
+    "name": "National Public Service Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели, заканчивающейся 3-й субботой июня"
+    }
   },
   {
     "date": "2029-06-23",
@@ -2966,6 +3504,14 @@
   {
     "date": "2029-07-01",
     "name": "Memorial Day (Newfoundland and Labrador)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-01",
+    "name": "National Postal Worker Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3012,16 +3558,24 @@
     "isReligious": false
   },
   {
-    "date": "2029-08-09",
-    "name": "National Peacekeepers' Day",
+    "date": "2029-08-01",
+    "name": "Regatta Day (St. John's, NL)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда августа"
+    }
   },
   {
-    "date": "2029-08-12",
-    "name": "International Youth Day",
+    "date": "2029-08-09",
+    "name": "National Peacekeepers' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3068,22 +3622,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-09-08",
-    "name": "World First Aid Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2029-09-09",
     "name": "Firefighters' National Memorial Day",
     "isPublic": false,
@@ -3097,6 +3635,19 @@
       "weekday": 6,
       "occurrence": 2,
       "description": "Второе воскресенье сентября"
+    }
+  },
+  {
+    "date": "2029-09-09",
+    "name": "National Trucking Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье сразу после недели Дня труда"
     }
   },
   {
@@ -3125,20 +3676,20 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Второе воскресенье после Дня труда (первый понедельник сентября + 13 дней)"
+      "description": "Второе воскресенье после Дня труда"
     }
   },
   {
-    "date": "2029-09-21",
-    "name": "International Day of Peace",
+    "date": "2029-09-25",
+    "name": "Franco-Ontarian Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2029-09-25",
-    "name": "Franco-Ontarian Day",
+    "date": "2029-09-28",
+    "name": "British Home Child Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3185,24 +3736,29 @@
     "isReligious": false
   },
   {
-    "date": "2029-10-10",
-    "name": "World Mental Health Day",
+    "date": "2029-10-07",
+    "name": "Fire Prevention Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-16",
-    "name": "World Food Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели (вс–сб), включающей 9 октября"
+    }
   },
   {
     "date": "2029-10-18",
     "name": "Persons Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-05",
+    "name": "Veterans' Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3221,30 +3777,6 @@
     "name": "Remembrance Day (observed)",
     "isPublic": true,
     "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-11-18",
-    "name": "World Day of Remembrance for Road Traffic Victims",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2029-11-19",
-    "name": "International Men's Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
@@ -3281,30 +3813,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-12-01",
-    "name": "World AIDS Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-12-03",
-    "name": "International Day of Persons with Disabilities",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-12-05",
-    "name": "International Volunteer Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-12-06",
     "name": "National Day of Remembrance and Action on Violence Against Women",
     "isPublic": false,
@@ -3313,8 +3821,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-12-10",
-    "name": "Human Rights Day",
+    "date": "2030-01-04",
+    "name": "National Ribbon Skirt Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3345,8 +3853,16 @@
     "isReligious": false
   },
   {
+    "date": "2030-01-21",
+    "name": "Lincoln Alexander Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-01-26",
-    "name": "International Customs Day",
+    "name": "Canadian Coast Guard Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3369,16 +3885,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-02-11",
-    "name": "International Day of Women and Girls in Science",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-02-12",
-    "name": "Safer Internet Day",
+    "name": "Canadian Agriculture Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3402,7 +3910,7 @@
   },
   {
     "date": "2030-02-18",
-    "name": "Family Day (Provincial)",
+    "name": "Family Day (AB/BC/NB/ON/SK)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3413,8 +3921,64 @@
       "month": 2,
       "weekday": 0,
       "occurrence": 3,
-      "description": "Третий понедельник февраля (BC, AB, SK, ON, NB; также MB/PE/NS)"
+      "description": "Третий понедельник февраля"
     }
+  },
+  {
+    "date": "2030-02-18",
+    "name": "Heritage Day (Nova Scotia)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2030-02-18",
+    "name": "Islander Day (PEI)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2030-02-18",
+    "name": "Louis Riel Day (Manitoba)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2030-02-21",
+    "name": "International Mother Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2030-02-23",
@@ -3427,6 +3991,22 @@
   {
     "date": "2030-03-08",
     "name": "International Women's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-11",
+    "name": "National Day of Observance for COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-15",
+    "name": "International Day to Combat Islamophobia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3449,8 +4029,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-03-22",
-    "name": "World Water Day",
+    "date": "2030-03-31",
+    "name": "National Indigenous Languages Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3465,12 +4045,28 @@
     "isReligious": false
   },
   {
-    "date": "2030-04-07",
-    "name": "World Health Day",
+    "date": "2030-04-01",
+    "name": "Royal Canadian Air Force Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2030-04-10",
+    "name": "International Day of Pink",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 2,
+      "description": "Вторая среда апреля"
+    }
   },
   {
     "date": "2030-04-22",
@@ -3481,8 +4077,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-04-23",
-    "name": "World Book and Copyright Day",
+    "date": "2030-04-24",
+    "name": "Armenian Genocide Remembrance Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3505,8 +4101,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-05-03",
-    "name": "World Press Freedom Day",
+    "date": "2030-05-01",
+    "name": "National Physicians' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3515,6 +4111,14 @@
   {
     "date": "2030-05-04",
     "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-04",
+    "name": "Royal Canadian Navy Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3553,6 +4157,43 @@
     "isReligious": false
   },
   {
+    "date": "2030-05-06",
+    "name": "Correctional Services Staff Recognition Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": 1,
+      "description": "Первый понедельник мая"
+    }
+  },
+  {
+    "date": "2030-05-06",
+    "name": "National Nursing Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник недели, включающей 12 мая"
+    }
+  },
+  {
+    "date": "2030-05-09",
+    "name": "National Day of Honour",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-05-12",
     "name": "International Nurses Day",
     "isPublic": false,
@@ -3561,20 +4202,20 @@
     "isReligious": false
   },
   {
-    "date": "2030-05-15",
-    "name": "International Day of Families",
+    "date": "2030-05-26",
+    "name": "National Accessibility Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-05-18",
-    "name": "International Museum Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
   },
   {
     "date": "2030-06-02",
@@ -3593,14 +4234,6 @@
     }
   },
   {
-    "date": "2030-06-05",
-    "name": "World Environment Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-06-06",
     "name": "D-Day Anniversary",
     "isPublic": false,
@@ -3609,12 +4242,17 @@
     "isReligious": false
   },
   {
-    "date": "2030-06-14",
-    "name": "World Blood Donor Day",
+    "date": "2030-06-09",
+    "name": "National Public Service Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели, заканчивающейся 3-й субботой июня"
+    }
   },
   {
     "date": "2030-06-23",
@@ -3643,6 +4281,14 @@
   {
     "date": "2030-07-01",
     "name": "Memorial Day (Newfoundland and Labrador)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-01",
+    "name": "National Postal Worker Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3681,16 +4327,24 @@
     "isReligious": false
   },
   {
-    "date": "2030-08-09",
-    "name": "National Peacekeepers' Day",
+    "date": "2030-08-07",
+    "name": "Regatta Day (St. John's, NL)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда августа"
+    }
   },
   {
-    "date": "2030-08-12",
-    "name": "International Youth Day",
+    "date": "2030-08-09",
+    "name": "National Peacekeepers' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3753,19 +4407,16 @@
     }
   },
   {
-    "date": "2030-09-14",
-    "name": "World First Aid Day",
+    "date": "2030-09-08",
+    "name": "National Trucking Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "Воскресенье сразу после недели Дня труда"
     }
   },
   {
@@ -3794,20 +4445,20 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Второе воскресенье после Дня труда (первый понедельник сентября + 13 дней)"
+      "description": "Второе воскресенье после Дня труда"
     }
   },
   {
-    "date": "2030-09-21",
-    "name": "International Day of Peace",
+    "date": "2030-09-25",
+    "name": "Franco-Ontarian Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-09-25",
-    "name": "Franco-Ontarian Day",
+    "date": "2030-09-28",
+    "name": "British Home Child Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3846,20 +4497,17 @@
     "isReligious": false
   },
   {
-    "date": "2030-10-10",
-    "name": "World Mental Health Day",
+    "date": "2030-10-06",
+    "name": "Fire Prevention Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-10-16",
-    "name": "World Food Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели (вс–сб), включающей 9 октября"
+    }
   },
   {
     "date": "2030-10-18",
@@ -3870,32 +4518,16 @@
     "isReligious": false
   },
   {
-    "date": "2030-11-08",
-    "name": "Indigenous Veterans Day",
+    "date": "2030-11-05",
+    "name": "Veterans' Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-11-17",
-    "name": "World Day of Remembrance for Road Traffic Victims",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2030-11-19",
-    "name": "International Men's Day",
+    "date": "2030-11-08",
+    "name": "Indigenous Veterans Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3934,30 +4566,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-12-01",
-    "name": "World AIDS Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-12-03",
-    "name": "International Day of Persons with Disabilities",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-12-05",
-    "name": "International Volunteer Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-12-06",
     "name": "National Day of Remembrance and Action on Violence Against Women",
     "isPublic": false,
@@ -3966,8 +4574,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-12-10",
-    "name": "Human Rights Day",
+    "date": "2031-01-04",
+    "name": "National Ribbon Skirt Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3998,8 +4606,16 @@
     "isReligious": false
   },
   {
+    "date": "2031-01-21",
+    "name": "Lincoln Alexander Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-01-26",
-    "name": "International Customs Day",
+    "name": "Canadian Coast Guard Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4023,15 +4639,7 @@
   },
   {
     "date": "2031-02-11",
-    "name": "International Day of Women and Girls in Science",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-02-11",
-    "name": "Safer Internet Day",
+    "name": "Canadian Agriculture Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4055,7 +4663,7 @@
   },
   {
     "date": "2031-02-17",
-    "name": "Family Day (Provincial)",
+    "name": "Family Day (AB/BC/NB/ON/SK)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4066,8 +4674,64 @@
       "month": 2,
       "weekday": 0,
       "occurrence": 3,
-      "description": "Третий понедельник февраля (BC, AB, SK, ON, NB; также MB/PE/NS)"
+      "description": "Третий понедельник февраля"
     }
+  },
+  {
+    "date": "2031-02-17",
+    "name": "Heritage Day (Nova Scotia)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2031-02-17",
+    "name": "Islander Day (PEI)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2031-02-17",
+    "name": "Louis Riel Day (Manitoba)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2031-02-21",
+    "name": "International Mother Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2031-02-23",
@@ -4080,6 +4744,22 @@
   {
     "date": "2031-03-08",
     "name": "International Women's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-11",
+    "name": "National Day of Observance for COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-15",
+    "name": "International Day to Combat Islamophobia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4102,8 +4782,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-03-22",
-    "name": "World Water Day",
+    "date": "2031-03-31",
+    "name": "National Indigenous Languages Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4118,12 +4798,28 @@
     "isReligious": false
   },
   {
-    "date": "2031-04-07",
-    "name": "World Health Day",
+    "date": "2031-04-01",
+    "name": "Royal Canadian Air Force Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2031-04-09",
+    "name": "International Day of Pink",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 2,
+      "description": "Вторая среда апреля"
+    }
   },
   {
     "date": "2031-04-22",
@@ -4134,8 +4830,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-04-23",
-    "name": "World Book and Copyright Day",
+    "date": "2031-04-24",
+    "name": "Armenian Genocide Remembrance Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4158,8 +4854,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-05-03",
-    "name": "World Press Freedom Day",
+    "date": "2031-05-01",
+    "name": "National Physicians' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4190,6 +4886,30 @@
     "isReligious": false
   },
   {
+    "date": "2031-05-04",
+    "name": "Royal Canadian Navy Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-05",
+    "name": "Correctional Services Staff Recognition Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": 1,
+      "description": "Первый понедельник мая"
+    }
+  },
+  {
     "date": "2031-05-05",
     "name": "Dutch Heritage Day",
     "isPublic": false,
@@ -4206,6 +4926,14 @@
     "isReligious": false
   },
   {
+    "date": "2031-05-09",
+    "name": "National Day of Honour",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-05-12",
     "name": "International Nurses Day",
     "isPublic": false,
@@ -4214,20 +4942,33 @@
     "isReligious": false
   },
   {
-    "date": "2031-05-15",
-    "name": "International Day of Families",
+    "date": "2031-05-12",
+    "name": "National Nursing Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник недели, включающей 12 мая"
+    }
   },
   {
-    "date": "2031-05-18",
-    "name": "International Museum Day",
+    "date": "2031-05-25",
+    "name": "National Accessibility Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
   },
   {
     "date": "2031-06-01",
@@ -4246,14 +4987,6 @@
     }
   },
   {
-    "date": "2031-06-05",
-    "name": "World Environment Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-06-06",
     "name": "D-Day Anniversary",
     "isPublic": false,
@@ -4262,12 +4995,17 @@
     "isReligious": false
   },
   {
-    "date": "2031-06-14",
-    "name": "World Blood Donor Day",
+    "date": "2031-06-15",
+    "name": "National Public Service Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели, заканчивающейся 3-й субботой июня"
+    }
   },
   {
     "date": "2031-06-23",
@@ -4296,6 +5034,14 @@
   {
     "date": "2031-07-01",
     "name": "Memorial Day (Newfoundland and Labrador)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-01",
+    "name": "National Postal Worker Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4334,16 +5080,24 @@
     "isReligious": false
   },
   {
-    "date": "2031-08-09",
-    "name": "National Peacekeepers' Day",
+    "date": "2031-08-06",
+    "name": "Regatta Day (St. John's, NL)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда августа"
+    }
   },
   {
-    "date": "2031-08-12",
-    "name": "International Youth Day",
+    "date": "2031-08-09",
+    "name": "National Peacekeepers' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4390,19 +5144,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-09-13",
-    "name": "World First Aid Day",
+    "date": "2031-09-07",
+    "name": "National Trucking Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "Воскресенье сразу после недели Дня труда"
     }
   },
   {
@@ -4431,7 +5182,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Второе воскресенье после Дня труда (первый понедельник сентября + 13 дней)"
+      "description": "Второе воскресенье после Дня труда"
     }
   },
   {
@@ -4451,16 +5202,16 @@
     }
   },
   {
-    "date": "2031-09-21",
-    "name": "International Day of Peace",
+    "date": "2031-09-25",
+    "name": "Franco-Ontarian Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2031-09-25",
-    "name": "Franco-Ontarian Day",
+    "date": "2031-09-28",
+    "name": "British Home Child Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4492,23 +5243,20 @@
   },
   {
     "date": "2031-10-05",
+    "name": "Fire Prevention Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели (вс–сб), включающей 9 октября"
+    }
+  },
+  {
+    "date": "2031-10-05",
     "name": "World Teachers' Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-10",
-    "name": "World Mental Health Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-16",
-    "name": "World Food Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4523,32 +5271,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-11-08",
-    "name": "Indigenous Veterans Day",
+    "date": "2031-11-05",
+    "name": "Veterans' Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2031-11-16",
-    "name": "World Day of Remembrance for Road Traffic Victims",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2031-11-19",
-    "name": "International Men's Day",
+    "date": "2031-11-08",
+    "name": "Indigenous Veterans Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4587,30 +5319,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-12-01",
-    "name": "World AIDS Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-12-03",
-    "name": "International Day of Persons with Disabilities",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-12-05",
-    "name": "International Volunteer Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-12-06",
     "name": "National Day of Remembrance and Action on Violence Against Women",
     "isPublic": false,
@@ -4619,8 +5327,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-12-10",
-    "name": "Human Rights Day",
+    "date": "2032-01-04",
+    "name": "National Ribbon Skirt Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4651,8 +5359,16 @@
     "isReligious": false
   },
   {
+    "date": "2032-01-21",
+    "name": "Lincoln Alexander Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-01-26",
-    "name": "International Customs Day",
+    "name": "Canadian Coast Guard Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4676,7 +5392,7 @@
   },
   {
     "date": "2032-02-10",
-    "name": "Safer Internet Day",
+    "name": "Canadian Agriculture Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4691,14 +5407,6 @@
     }
   },
   {
-    "date": "2032-02-11",
-    "name": "International Day of Women and Girls in Science",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-02-15",
     "name": "National Flag of Canada Day",
     "isPublic": false,
@@ -4708,7 +5416,7 @@
   },
   {
     "date": "2032-02-16",
-    "name": "Family Day (Provincial)",
+    "name": "Family Day (AB/BC/NB/ON/SK)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4719,8 +5427,64 @@
       "month": 2,
       "weekday": 0,
       "occurrence": 3,
-      "description": "Третий понедельник февраля (BC, AB, SK, ON, NB; также MB/PE/NS)"
+      "description": "Третий понедельник февраля"
     }
+  },
+  {
+    "date": "2032-02-16",
+    "name": "Heritage Day (Nova Scotia)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2032-02-16",
+    "name": "Islander Day (PEI)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2032-02-16",
+    "name": "Louis Riel Day (Manitoba)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2032-02-21",
+    "name": "International Mother Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2032-02-23",
@@ -4733,6 +5497,22 @@
   {
     "date": "2032-03-08",
     "name": "International Women's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-11",
+    "name": "National Day of Observance for COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-15",
+    "name": "International Day to Combat Islamophobia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4755,8 +5535,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-03-22",
-    "name": "World Water Day",
+    "date": "2032-03-31",
+    "name": "National Indigenous Languages Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4771,12 +5551,28 @@
     "isReligious": false
   },
   {
-    "date": "2032-04-07",
-    "name": "World Health Day",
+    "date": "2032-04-01",
+    "name": "Royal Canadian Air Force Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2032-04-14",
+    "name": "International Day of Pink",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 2,
+      "description": "Вторая среда апреля"
+    }
   },
   {
     "date": "2032-04-22",
@@ -4787,8 +5583,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-04-23",
-    "name": "World Book and Copyright Day",
+    "date": "2032-04-24",
+    "name": "Armenian Genocide Remembrance Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4805,6 +5601,14 @@
   {
     "date": "2032-05-01",
     "name": "First Responders Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-01",
+    "name": "National Physicians' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4828,7 +5632,23 @@
   },
   {
     "date": "2032-05-03",
-    "name": "World Press Freedom Day",
+    "name": "Correctional Services Staff Recognition Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": 1,
+      "description": "Первый понедельник мая"
+    }
+  },
+  {
+    "date": "2032-05-04",
+    "name": "International Firefighters' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4836,7 +5656,7 @@
   },
   {
     "date": "2032-05-04",
-    "name": "International Firefighters' Day",
+    "name": "Royal Canadian Navy Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4859,6 +5679,27 @@
     "isReligious": false
   },
   {
+    "date": "2032-05-09",
+    "name": "National Day of Honour",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-10",
+    "name": "National Nursing Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник недели, включающей 12 мая"
+    }
+  },
+  {
     "date": "2032-05-12",
     "name": "International Nurses Day",
     "isPublic": false,
@@ -4867,28 +5708,20 @@
     "isReligious": false
   },
   {
-    "date": "2032-05-15",
-    "name": "International Day of Families",
+    "date": "2032-05-30",
+    "name": "National Accessibility Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-18",
-    "name": "International Museum Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-06-05",
-    "name": "World Environment Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
   },
   {
     "date": "2032-06-06",
@@ -4915,12 +5748,17 @@
     "isReligious": false
   },
   {
-    "date": "2032-06-14",
-    "name": "World Blood Donor Day",
+    "date": "2032-06-13",
+    "name": "National Public Service Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели, заканчивающейся 3-й субботой июня"
+    }
   },
   {
     "date": "2032-06-23",
@@ -4949,6 +5787,14 @@
   {
     "date": "2032-07-01",
     "name": "Memorial Day (Newfoundland and Labrador)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-01",
+    "name": "National Postal Worker Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4987,16 +5833,24 @@
     "isReligious": false
   },
   {
-    "date": "2032-08-09",
-    "name": "National Peacekeepers' Day",
+    "date": "2032-08-04",
+    "name": "Regatta Day (St. John's, NL)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда августа"
+    }
   },
   {
-    "date": "2032-08-12",
-    "name": "International Youth Day",
+    "date": "2032-08-09",
+    "name": "National Peacekeepers' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5043,22 +5897,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-09-11",
-    "name": "World First Aid Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2032-09-12",
     "name": "Firefighters' National Memorial Day",
     "isPublic": false,
@@ -5072,6 +5910,19 @@
       "weekday": 6,
       "occurrence": 2,
       "description": "Второе воскресенье сентября"
+    }
+  },
+  {
+    "date": "2032-09-12",
+    "name": "National Trucking Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье сразу после недели Дня труда"
     }
   },
   {
@@ -5100,16 +5951,8 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Второе воскресенье после Дня труда (первый понедельник сентября + 13 дней)"
+      "description": "Второе воскресенье после Дня труда"
     }
-  },
-  {
-    "date": "2032-09-21",
-    "name": "International Day of Peace",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2032-09-25",
@@ -5136,6 +5979,14 @@
     }
   },
   {
+    "date": "2032-09-28",
+    "name": "British Home Child Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-10-01",
     "name": "National Seniors Day",
     "isPublic": false,
@@ -5144,24 +5995,21 @@
     "isReligious": false
   },
   {
+    "date": "2032-10-03",
+    "name": "Fire Prevention Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели (вс–сб), включающей 9 октября"
+    }
+  },
+  {
     "date": "2032-10-05",
     "name": "World Teachers' Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-10",
-    "name": "World Mental Health Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-16",
-    "name": "World Food Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5176,16 +6024,16 @@
     "isReligious": false
   },
   {
-    "date": "2032-11-08",
-    "name": "Indigenous Veterans Day",
+    "date": "2032-11-05",
+    "name": "Veterans' Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2032-11-19",
-    "name": "International Men's Day",
+    "date": "2032-11-08",
+    "name": "Indigenous Veterans Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5198,22 +6046,6 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2032-11-21",
-    "name": "World Day of Remembrance for Road Traffic Victims",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
   },
   {
     "date": "2032-11-25",
@@ -5240,40 +6072,8 @@
     }
   },
   {
-    "date": "2032-12-01",
-    "name": "World AIDS Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-12-03",
-    "name": "International Day of Persons with Disabilities",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-12-05",
-    "name": "International Volunteer Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-12-06",
     "name": "National Day of Remembrance and Action on Violence Against Women",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-12-10",
-    "name": "Human Rights Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5304,6 +6104,14 @@
     "isReligious": false
   },
   {
+    "date": "2033-01-04",
+    "name": "National Ribbon Skirt Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-01-08",
     "name": "National Day of Remembrance for Victims of Air Disasters",
     "isPublic": false,
@@ -5328,8 +6136,16 @@
     "isReligious": false
   },
   {
+    "date": "2033-01-21",
+    "name": "Lincoln Alexander Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-01-26",
-    "name": "International Customs Day",
+    "name": "Canadian Coast Guard Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5353,7 +6169,7 @@
   },
   {
     "date": "2033-02-08",
-    "name": "Safer Internet Day",
+    "name": "Canadian Agriculture Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5368,14 +6184,6 @@
     }
   },
   {
-    "date": "2033-02-11",
-    "name": "International Day of Women and Girls in Science",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-02-15",
     "name": "National Flag of Canada Day",
     "isPublic": false,
@@ -5385,7 +6193,7 @@
   },
   {
     "date": "2033-02-21",
-    "name": "Family Day (Provincial)",
+    "name": "Family Day (AB/BC/NB/ON/SK)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5396,7 +6204,63 @@
       "month": 2,
       "weekday": 0,
       "occurrence": 3,
-      "description": "Третий понедельник февраля (BC, AB, SK, ON, NB; также MB/PE/NS)"
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2033-02-21",
+    "name": "Heritage Day (Nova Scotia)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2033-02-21",
+    "name": "International Mother Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-21",
+    "name": "Islander Day (PEI)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2033-02-21",
+    "name": "Louis Riel Day (Manitoba)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
     }
   },
   {
@@ -5410,6 +6274,22 @@
   {
     "date": "2033-03-08",
     "name": "International Women's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-11",
+    "name": "National Day of Observance for COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-15",
+    "name": "International Day to Combat Islamophobia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5432,8 +6312,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-03-22",
-    "name": "World Water Day",
+    "date": "2033-03-31",
+    "name": "National Indigenous Languages Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5448,12 +6328,28 @@
     "isReligious": false
   },
   {
-    "date": "2033-04-07",
-    "name": "World Health Day",
+    "date": "2033-04-01",
+    "name": "Royal Canadian Air Force Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2033-04-13",
+    "name": "International Day of Pink",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 2,
+      "description": "Вторая среда апреля"
+    }
   },
   {
     "date": "2033-04-22",
@@ -5464,8 +6360,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-04-23",
-    "name": "World Book and Copyright Day",
+    "date": "2033-04-24",
+    "name": "Armenian Genocide Remembrance Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5504,8 +6400,32 @@
     "isReligious": false
   },
   {
-    "date": "2033-05-03",
-    "name": "World Press Freedom Day",
+    "date": "2033-05-01",
+    "name": "National Physicians' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-02",
+    "name": "Correctional Services Staff Recognition Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": 1,
+      "description": "Первый понедельник мая"
+    }
+  },
+  {
+    "date": "2033-05-04",
+    "name": "International Firefighters' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5513,7 +6433,7 @@
   },
   {
     "date": "2033-05-04",
-    "name": "International Firefighters' Day",
+    "name": "Royal Canadian Navy Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5536,6 +6456,27 @@
     "isReligious": false
   },
   {
+    "date": "2033-05-09",
+    "name": "National Day of Honour",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-09",
+    "name": "National Nursing Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник недели, включающей 12 мая"
+    }
+  },
+  {
     "date": "2033-05-12",
     "name": "International Nurses Day",
     "isPublic": false,
@@ -5544,20 +6485,20 @@
     "isReligious": false
   },
   {
-    "date": "2033-05-15",
-    "name": "International Day of Families",
+    "date": "2033-05-29",
+    "name": "National Accessibility Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-05-18",
-    "name": "International Museum Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
   },
   {
     "date": "2033-06-05",
@@ -5576,14 +6517,6 @@
     }
   },
   {
-    "date": "2033-06-05",
-    "name": "World Environment Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-06-06",
     "name": "D-Day Anniversary",
     "isPublic": false,
@@ -5592,12 +6525,17 @@
     "isReligious": false
   },
   {
-    "date": "2033-06-14",
-    "name": "World Blood Donor Day",
+    "date": "2033-06-12",
+    "name": "National Public Service Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели, заканчивающейся 3-й субботой июня"
+    }
   },
   {
     "date": "2033-06-23",
@@ -5626,6 +6564,14 @@
   {
     "date": "2033-07-01",
     "name": "Memorial Day (Newfoundland and Labrador)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-01",
+    "name": "National Postal Worker Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5664,16 +6610,24 @@
     "isReligious": false
   },
   {
-    "date": "2033-08-09",
-    "name": "National Peacekeepers' Day",
+    "date": "2033-08-03",
+    "name": "Regatta Day (St. John's, NL)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда августа"
+    }
   },
   {
-    "date": "2033-08-12",
-    "name": "International Youth Day",
+    "date": "2033-08-09",
+    "name": "National Peacekeepers' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5720,22 +6674,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-09-10",
-    "name": "World First Aid Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2033-09-11",
     "name": "Firefighters' National Memorial Day",
     "isPublic": false,
@@ -5749,6 +6687,19 @@
       "weekday": 6,
       "occurrence": 2,
       "description": "Второе воскресенье сентября"
+    }
+  },
+  {
+    "date": "2033-09-11",
+    "name": "National Trucking Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье сразу после недели Дня труда"
     }
   },
   {
@@ -5777,16 +6728,8 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Второе воскресенье после Дня труда (первый понедельник сентября + 13 дней)"
+      "description": "Второе воскресенье после Дня труда"
     }
-  },
-  {
-    "date": "2033-09-21",
-    "name": "International Day of Peace",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2033-09-25",
@@ -5813,6 +6756,14 @@
     }
   },
   {
+    "date": "2033-09-28",
+    "name": "British Home Child Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-10-01",
     "name": "National Seniors Day",
     "isPublic": false,
@@ -5829,24 +6780,29 @@
     "isReligious": false
   },
   {
-    "date": "2033-10-10",
-    "name": "World Mental Health Day",
+    "date": "2033-10-09",
+    "name": "Fire Prevention Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-16",
-    "name": "World Food Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели (вс–сб), включающей 9 октября"
+    }
   },
   {
     "date": "2033-10-18",
     "name": "Persons Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-05",
+    "name": "Veterans' Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5861,36 +6817,12 @@
     "isReligious": false
   },
   {
-    "date": "2033-11-19",
-    "name": "International Men's Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-11-20",
     "name": "National Child Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2033-11-20",
-    "name": "World Day of Remembrance for Road Traffic Victims",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
   },
   {
     "date": "2033-11-25",
@@ -5917,40 +6849,8 @@
     }
   },
   {
-    "date": "2033-12-01",
-    "name": "World AIDS Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-03",
-    "name": "International Day of Persons with Disabilities",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-05",
-    "name": "International Volunteer Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-12-06",
     "name": "National Day of Remembrance and Action on Violence Against Women",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-10",
-    "name": "Human Rights Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5969,6 +6869,14 @@
     "name": "New Year's Day (observed)",
     "isPublic": true,
     "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-01-04",
+    "name": "National Ribbon Skirt Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
@@ -5997,8 +6905,16 @@
     "isReligious": false
   },
   {
+    "date": "2034-01-21",
+    "name": "Lincoln Alexander Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-01-26",
-    "name": "International Customs Day",
+    "name": "Canadian Coast Guard Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6021,16 +6937,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-02-11",
-    "name": "International Day of Women and Girls in Science",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-02-14",
-    "name": "Safer Internet Day",
+    "name": "Canadian Agriculture Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6054,7 +6962,7 @@
   },
   {
     "date": "2034-02-20",
-    "name": "Family Day (Provincial)",
+    "name": "Family Day (AB/BC/NB/ON/SK)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6065,8 +6973,64 @@
       "month": 2,
       "weekday": 0,
       "occurrence": 3,
-      "description": "Третий понедельник февраля (BC, AB, SK, ON, NB; также MB/PE/NS)"
+      "description": "Третий понедельник февраля"
     }
+  },
+  {
+    "date": "2034-02-20",
+    "name": "Heritage Day (Nova Scotia)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2034-02-20",
+    "name": "Islander Day (PEI)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2034-02-20",
+    "name": "Louis Riel Day (Manitoba)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2034-02-21",
+    "name": "International Mother Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2034-02-23",
@@ -6079,6 +7043,22 @@
   {
     "date": "2034-03-08",
     "name": "International Women's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-11",
+    "name": "National Day of Observance for COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-15",
+    "name": "International Day to Combat Islamophobia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6101,8 +7081,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-03-22",
-    "name": "World Water Day",
+    "date": "2034-03-31",
+    "name": "National Indigenous Languages Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6117,12 +7097,28 @@
     "isReligious": false
   },
   {
-    "date": "2034-04-07",
-    "name": "World Health Day",
+    "date": "2034-04-01",
+    "name": "Royal Canadian Air Force Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2034-04-12",
+    "name": "International Day of Pink",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 2,
+      "description": "Вторая среда апреля"
+    }
   },
   {
     "date": "2034-04-22",
@@ -6133,8 +7129,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-04-23",
-    "name": "World Book and Copyright Day",
+    "date": "2034-04-24",
+    "name": "Armenian Genocide Remembrance Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6150,6 +7146,22 @@
   },
   {
     "date": "2034-05-01",
+    "name": "Correctional Services Staff Recognition Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": 1,
+      "description": "Первый понедельник мая"
+    }
+  },
+  {
+    "date": "2034-05-01",
     "name": "First Responders Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -6157,8 +7169,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-05-03",
-    "name": "World Press Freedom Day",
+    "date": "2034-05-01",
+    "name": "National Physicians' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6167,6 +7179,14 @@
   {
     "date": "2034-05-04",
     "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-04",
+    "name": "Royal Canadian Navy Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6205,6 +7225,27 @@
     }
   },
   {
+    "date": "2034-05-08",
+    "name": "National Nursing Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник недели, включающей 12 мая"
+    }
+  },
+  {
+    "date": "2034-05-09",
+    "name": "National Day of Honour",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-05-12",
     "name": "International Nurses Day",
     "isPublic": false,
@@ -6213,20 +7254,20 @@
     "isReligious": false
   },
   {
-    "date": "2034-05-15",
-    "name": "International Day of Families",
+    "date": "2034-05-28",
+    "name": "National Accessibility Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-05-18",
-    "name": "International Museum Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
   },
   {
     "date": "2034-06-04",
@@ -6245,14 +7286,6 @@
     }
   },
   {
-    "date": "2034-06-05",
-    "name": "World Environment Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-06-06",
     "name": "D-Day Anniversary",
     "isPublic": false,
@@ -6261,12 +7294,17 @@
     "isReligious": false
   },
   {
-    "date": "2034-06-14",
-    "name": "World Blood Donor Day",
+    "date": "2034-06-11",
+    "name": "National Public Service Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели, заканчивающейся 3-й субботой июня"
+    }
   },
   {
     "date": "2034-06-23",
@@ -6295,6 +7333,14 @@
   {
     "date": "2034-07-01",
     "name": "Memorial Day (Newfoundland and Labrador)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-01",
+    "name": "National Postal Worker Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6341,16 +7387,24 @@
     "isReligious": false
   },
   {
-    "date": "2034-08-09",
-    "name": "National Peacekeepers' Day",
+    "date": "2034-08-02",
+    "name": "Regatta Day (St. John's, NL)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда августа"
+    }
   },
   {
-    "date": "2034-08-12",
-    "name": "International Youth Day",
+    "date": "2034-08-09",
+    "name": "National Peacekeepers' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6397,22 +7451,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-09-09",
-    "name": "World First Aid Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2034-09-10",
     "name": "Firefighters' National Memorial Day",
     "isPublic": false,
@@ -6426,6 +7464,19 @@
       "weekday": 6,
       "occurrence": 2,
       "description": "Второе воскресенье сентября"
+    }
+  },
+  {
+    "date": "2034-09-10",
+    "name": "National Trucking Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье сразу после недели Дня труда"
     }
   },
   {
@@ -6454,16 +7505,8 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Второе воскресенье после Дня труда (первый понедельник сентября + 13 дней)"
+      "description": "Второе воскресенье после Дня труда"
     }
-  },
-  {
-    "date": "2034-09-21",
-    "name": "International Day of Peace",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2034-09-24",
@@ -6484,6 +7527,14 @@
   {
     "date": "2034-09-25",
     "name": "Franco-Ontarian Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-28",
+    "name": "British Home Child Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6514,24 +7565,29 @@
     "isReligious": false
   },
   {
-    "date": "2034-10-10",
-    "name": "World Mental Health Day",
+    "date": "2034-10-08",
+    "name": "Fire Prevention Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-10-16",
-    "name": "World Food Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели (вс–сб), включающей 9 октября"
+    }
   },
   {
     "date": "2034-10-18",
     "name": "Persons Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-05",
+    "name": "Veterans' Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6552,30 +7608,6 @@
     "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
-  },
-  {
-    "date": "2034-11-19",
-    "name": "International Men's Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-11-19",
-    "name": "World Day of Remembrance for Road Traffic Victims",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
   },
   {
     "date": "2034-11-20",
@@ -6610,30 +7642,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-12-01",
-    "name": "World AIDS Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-12-03",
-    "name": "International Day of Persons with Disabilities",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-12-05",
-    "name": "International Volunteer Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-12-06",
     "name": "National Day of Remembrance and Action on Violence Against Women",
     "isPublic": false,
@@ -6642,8 +7650,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-12-10",
-    "name": "Human Rights Day",
+    "date": "2035-01-04",
+    "name": "National Ribbon Skirt Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6674,8 +7682,16 @@
     "isReligious": false
   },
   {
+    "date": "2035-01-21",
+    "name": "Lincoln Alexander Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-01-26",
-    "name": "International Customs Day",
+    "name": "Canadian Coast Guard Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6698,16 +7714,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-02-11",
-    "name": "International Day of Women and Girls in Science",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-02-13",
-    "name": "Safer Internet Day",
+    "name": "Canadian Agriculture Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6731,7 +7739,7 @@
   },
   {
     "date": "2035-02-19",
-    "name": "Family Day (Provincial)",
+    "name": "Family Day (AB/BC/NB/ON/SK)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6742,8 +7750,64 @@
       "month": 2,
       "weekday": 0,
       "occurrence": 3,
-      "description": "Третий понедельник февраля (BC, AB, SK, ON, NB; также MB/PE/NS)"
+      "description": "Третий понедельник февраля"
     }
+  },
+  {
+    "date": "2035-02-19",
+    "name": "Heritage Day (Nova Scotia)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2035-02-19",
+    "name": "Islander Day (PEI)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2035-02-19",
+    "name": "Louis Riel Day (Manitoba)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2035-02-21",
+    "name": "International Mother Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2035-02-23",
@@ -6756,6 +7820,22 @@
   {
     "date": "2035-03-08",
     "name": "International Women's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-11",
+    "name": "National Day of Observance for COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-15",
+    "name": "International Day to Combat Islamophobia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6778,8 +7858,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-03-22",
-    "name": "World Water Day",
+    "date": "2035-03-31",
+    "name": "National Indigenous Languages Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6794,12 +7874,28 @@
     "isReligious": false
   },
   {
-    "date": "2035-04-07",
-    "name": "World Health Day",
+    "date": "2035-04-01",
+    "name": "Royal Canadian Air Force Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2035-04-11",
+    "name": "International Day of Pink",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 2,
+      "description": "Вторая среда апреля"
+    }
   },
   {
     "date": "2035-04-22",
@@ -6810,8 +7906,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-04-23",
-    "name": "World Book and Copyright Day",
+    "date": "2035-04-24",
+    "name": "Armenian Genocide Remembrance Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6834,8 +7930,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-05-03",
-    "name": "World Press Freedom Day",
+    "date": "2035-05-01",
+    "name": "National Physicians' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6844,6 +7940,14 @@
   {
     "date": "2035-05-04",
     "name": "International Firefighters' Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-04",
+    "name": "Royal Canadian Navy Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6882,6 +7986,43 @@
     }
   },
   {
+    "date": "2035-05-07",
+    "name": "Correctional Services Staff Recognition Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": 1,
+      "description": "Первый понедельник мая"
+    }
+  },
+  {
+    "date": "2035-05-07",
+    "name": "National Nursing Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник недели, включающей 12 мая"
+    }
+  },
+  {
+    "date": "2035-05-09",
+    "name": "National Day of Honour",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-05-12",
     "name": "International Nurses Day",
     "isPublic": false,
@@ -6890,20 +8031,20 @@
     "isReligious": false
   },
   {
-    "date": "2035-05-15",
-    "name": "International Day of Families",
+    "date": "2035-05-27",
+    "name": "National Accessibility Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-05-18",
-    "name": "International Museum Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
   },
   {
     "date": "2035-06-03",
@@ -6922,14 +8063,6 @@
     }
   },
   {
-    "date": "2035-06-05",
-    "name": "World Environment Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-06-06",
     "name": "D-Day Anniversary",
     "isPublic": false,
@@ -6938,12 +8071,17 @@
     "isReligious": false
   },
   {
-    "date": "2035-06-14",
-    "name": "World Blood Donor Day",
+    "date": "2035-06-10",
+    "name": "National Public Service Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели, заканчивающейся 3-й субботой июня"
+    }
   },
   {
     "date": "2035-06-23",
@@ -6972,6 +8110,14 @@
   {
     "date": "2035-07-01",
     "name": "Memorial Day (Newfoundland and Labrador)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-01",
+    "name": "National Postal Worker Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7018,16 +8164,24 @@
     "isReligious": false
   },
   {
-    "date": "2035-08-09",
-    "name": "National Peacekeepers' Day",
+    "date": "2035-08-01",
+    "name": "Regatta Day (St. John's, NL)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда августа"
+    }
   },
   {
-    "date": "2035-08-12",
-    "name": "International Youth Day",
+    "date": "2035-08-09",
+    "name": "National Peacekeepers' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7074,22 +8228,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-09-08",
-    "name": "World First Aid Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
     "date": "2035-09-09",
     "name": "Firefighters' National Memorial Day",
     "isPublic": false,
@@ -7103,6 +8241,19 @@
       "weekday": 6,
       "occurrence": 2,
       "description": "Второе воскресенье сентября"
+    }
+  },
+  {
+    "date": "2035-09-09",
+    "name": "National Trucking Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье сразу после недели Дня труда"
     }
   },
   {
@@ -7131,20 +8282,20 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Второе воскресенье после Дня труда (первый понедельник сентября + 13 дней)"
+      "description": "Второе воскресенье после Дня труда"
     }
   },
   {
-    "date": "2035-09-21",
-    "name": "International Day of Peace",
+    "date": "2035-09-25",
+    "name": "Franco-Ontarian Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2035-09-25",
-    "name": "Franco-Ontarian Day",
+    "date": "2035-09-28",
+    "name": "British Home Child Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7191,24 +8342,29 @@
     "isReligious": false
   },
   {
-    "date": "2035-10-10",
-    "name": "World Mental Health Day",
+    "date": "2035-10-07",
+    "name": "Fire Prevention Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-16",
-    "name": "World Food Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели (вс–сб), включающей 9 октября"
+    }
   },
   {
     "date": "2035-10-18",
     "name": "Persons Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-05",
+    "name": "Veterans' Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7227,30 +8383,6 @@
     "name": "Remembrance Day (observed)",
     "isPublic": true,
     "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-11-18",
-    "name": "World Day of Remembrance for Road Traffic Victims",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2035-11-19",
-    "name": "International Men's Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
@@ -7287,30 +8419,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-12-01",
-    "name": "World AIDS Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-12-03",
-    "name": "International Day of Persons with Disabilities",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-12-05",
-    "name": "International Volunteer Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-12-06",
     "name": "National Day of Remembrance and Action on Violence Against Women",
     "isPublic": false,
@@ -7319,8 +8427,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-12-10",
-    "name": "Human Rights Day",
+    "date": "2036-01-04",
+    "name": "National Ribbon Skirt Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7351,8 +8459,16 @@
     "isReligious": false
   },
   {
+    "date": "2036-01-21",
+    "name": "Lincoln Alexander Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-01-26",
-    "name": "International Customs Day",
+    "name": "Canadian Coast Guard Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7375,16 +8491,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-02-11",
-    "name": "International Day of Women and Girls in Science",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-02-12",
-    "name": "Safer Internet Day",
+    "name": "Canadian Agriculture Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7408,7 +8516,7 @@
   },
   {
     "date": "2036-02-18",
-    "name": "Family Day (Provincial)",
+    "name": "Family Day (AB/BC/NB/ON/SK)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7419,8 +8527,64 @@
       "month": 2,
       "weekday": 0,
       "occurrence": 3,
-      "description": "Третий понедельник февраля (BC, AB, SK, ON, NB; также MB/PE/NS)"
+      "description": "Третий понедельник февраля"
     }
+  },
+  {
+    "date": "2036-02-18",
+    "name": "Heritage Day (Nova Scotia)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2036-02-18",
+    "name": "Islander Day (PEI)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2036-02-18",
+    "name": "Louis Riel Day (Manitoba)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 2,
+      "weekday": 0,
+      "occurrence": 3,
+      "description": "Третий понедельник февраля"
+    }
+  },
+  {
+    "date": "2036-02-21",
+    "name": "International Mother Language Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2036-02-23",
@@ -7433,6 +8597,22 @@
   {
     "date": "2036-03-08",
     "name": "International Women's Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-11",
+    "name": "National Day of Observance for COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-15",
+    "name": "International Day to Combat Islamophobia",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7455,8 +8635,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-03-22",
-    "name": "World Water Day",
+    "date": "2036-03-31",
+    "name": "National Indigenous Languages Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7471,12 +8651,28 @@
     "isReligious": false
   },
   {
-    "date": "2036-04-07",
-    "name": "World Health Day",
+    "date": "2036-04-01",
+    "name": "Royal Canadian Air Force Anniversary",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2036-04-09",
+    "name": "International Day of Pink",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 2,
+      "description": "Вторая среда апреля"
+    }
   },
   {
     "date": "2036-04-22",
@@ -7487,8 +8683,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-04-23",
-    "name": "World Book and Copyright Day",
+    "date": "2036-04-24",
+    "name": "Armenian Genocide Remembrance Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7511,8 +8707,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-05-03",
-    "name": "World Press Freedom Day",
+    "date": "2036-05-01",
+    "name": "National Physicians' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7543,6 +8739,30 @@
     "isReligious": false
   },
   {
+    "date": "2036-05-04",
+    "name": "Royal Canadian Navy Anniversary",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-05",
+    "name": "Correctional Services Staff Recognition Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": 1,
+      "description": "Первый понедельник мая"
+    }
+  },
+  {
     "date": "2036-05-05",
     "name": "Dutch Heritage Day",
     "isPublic": false,
@@ -7559,6 +8779,14 @@
     "isReligious": false
   },
   {
+    "date": "2036-05-09",
+    "name": "National Day of Honour",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-05-12",
     "name": "International Nurses Day",
     "isPublic": false,
@@ -7567,20 +8795,33 @@
     "isReligious": false
   },
   {
-    "date": "2036-05-15",
-    "name": "International Day of Families",
+    "date": "2036-05-12",
+    "name": "National Nursing Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Понедельник недели, включающей 12 мая"
+    }
   },
   {
-    "date": "2036-05-18",
-    "name": "International Museum Day",
+    "date": "2036-05-25",
+    "name": "National Accessibility Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
   },
   {
     "date": "2036-06-01",
@@ -7599,14 +8840,6 @@
     }
   },
   {
-    "date": "2036-06-05",
-    "name": "World Environment Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-06-06",
     "name": "D-Day Anniversary",
     "isPublic": false,
@@ -7615,12 +8848,17 @@
     "isReligious": false
   },
   {
-    "date": "2036-06-14",
-    "name": "World Blood Donor Day",
+    "date": "2036-06-15",
+    "name": "National Public Service Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели, заканчивающейся 3-й субботой июня"
+    }
   },
   {
     "date": "2036-06-23",
@@ -7649,6 +8887,14 @@
   {
     "date": "2036-07-01",
     "name": "Memorial Day (Newfoundland and Labrador)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-01",
+    "name": "National Postal Worker Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7687,16 +8933,24 @@
     "isReligious": false
   },
   {
-    "date": "2036-08-09",
-    "name": "National Peacekeepers' Day",
+    "date": "2036-08-06",
+    "name": "Regatta Day (St. John's, NL)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда августа"
+    }
   },
   {
-    "date": "2036-08-12",
-    "name": "International Youth Day",
+    "date": "2036-08-09",
+    "name": "National Peacekeepers' Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7743,19 +8997,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-09-13",
-    "name": "World First Aid Day",
+    "date": "2036-09-07",
+    "name": "National Trucking Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "Воскресенье сразу после недели Дня труда"
     }
   },
   {
@@ -7784,7 +9035,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Второе воскресенье после Дня труда (первый понедельник сентября + 13 дней)"
+      "description": "Второе воскресенье после Дня труда"
     }
   },
   {
@@ -7804,16 +9055,16 @@
     }
   },
   {
-    "date": "2036-09-21",
-    "name": "International Day of Peace",
+    "date": "2036-09-25",
+    "name": "Franco-Ontarian Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2036-09-25",
-    "name": "Franco-Ontarian Day",
+    "date": "2036-09-28",
+    "name": "British Home Child Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7845,23 +9096,20 @@
   },
   {
     "date": "2036-10-05",
+    "name": "Fire Prevention Week (start)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Воскресенье недели (вс–сб), включающей 9 октября"
+    }
+  },
+  {
+    "date": "2036-10-05",
     "name": "World Teachers' Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-10",
-    "name": "World Mental Health Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-16",
-    "name": "World Food Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7876,32 +9124,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-11-08",
-    "name": "Indigenous Veterans Day",
+    "date": "2036-11-05",
+    "name": "Veterans' Week (start)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2036-11-16",
-    "name": "World Day of Remembrance for Road Traffic Victims",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2036-11-19",
-    "name": "International Men's Day",
+    "date": "2036-11-08",
+    "name": "Indigenous Veterans Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7940,40 +9172,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-12-01",
-    "name": "World AIDS Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-12-03",
-    "name": "International Day of Persons with Disabilities",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-12-05",
-    "name": "International Volunteer Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-12-06",
     "name": "National Day of Remembrance and Action on Violence Against Women",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-12-10",
-    "name": "Human Rights Day",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
