@@ -4457,14 +4457,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-09-17",
-    "name": "Feriado de Fiestas Patrias",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-09-21",
     "name": "Día Internacional de la Paz",
     "isPublic": false,
@@ -5410,14 +5402,6 @@
     "name": "Día del Huaso y de la Chilenidad",
     "isPublic": false,
     "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-09-20",
-    "name": "Feriado de Fiestas Patrias",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
