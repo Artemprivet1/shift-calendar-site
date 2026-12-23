@@ -1,1 +1,7502 @@
-[]
+[
+  {
+    "date": "2025-02-01",
+    "name": "Día Nacional de la Cueca Porteña",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-14",
+    "name": "Día del Amor y la Amistad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-15",
+    "name": "Día del Brigadista Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-18",
+    "name": "Día de la Mujer de las Américas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-23",
+    "name": "Día Nacional del Rotario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-28",
+    "name": "Día Nacional de las Enfermedades Raras",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля, Ley 21.292)"
+    }
+  },
+  {
+    "date": "2025-03-01",
+    "name": "Día de la Inclusión Social y la No Discriminación",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-08",
+    "name": "Día Nacional de la Mujer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-12",
+    "name": "Día Nacional del Trabajador Papelero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-14",
+    "name": "Día de la Cantora Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-19",
+    "name": "Día del Maestro Obrero Constructor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-20",
+    "name": "Día Nacional de las Juntas de Vigilancia Rural y Desarrollo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-21",
+    "name": "Día Nacional de Conmemoración por Fallecidos por COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-21",
+    "name": "Día de la Fuerza Aérea de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-22",
+    "name": "Día Mundial del Agua",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-25",
+    "name": "Día del que Está por Nacer y de la Adopción",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-06",
+    "name": "Día Nacional del Deporte",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-27",
+    "name": "Día del Carabinero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-29",
+    "name": "Día Nacional de los Trabajadores del Sistema de Salud",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-03",
+    "name": "Día del Trabajador Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-06",
+    "name": "Día del Kinesiólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-11",
+    "name": "Día Nacional del Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-11",
+    "name": "Día de la Madre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье мая"
+    }
+  },
+  {
+    "date": "2025-05-11",
+    "name": "Día del Alumno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-12",
+    "name": "Día Internacional de la Enfermería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-14",
+    "name": "Día Nacional de la Ingeniería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-15",
+    "name": "Día Nacional del Pisco",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-21",
+    "name": "Día del Abogado",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-24",
+    "name": "Día del Completo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-25",
+    "name": "Día de los Patrimonios",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
+  },
+  {
+    "date": "2025-06-15",
+    "name": "Día del Padre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье июня"
+    }
+  },
+  {
+    "date": "2025-06-19",
+    "name": "Día de la Policía de Investigaciones de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-30",
+    "name": "Día Nacional de la Pesca Artesanal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-30",
+    "name": "Día del Bombero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-04",
+    "name": "Día del Congreso Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-09",
+    "name": "Día Oficial de la Bandera Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-11",
+    "name": "Día de la Dignidad Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-11",
+    "name": "Día del Periodista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-28",
+    "name": "Día del Campesino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-30",
+    "name": "Día Nacional del Payador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-04",
+    "name": "Día del Arquitecto",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-07",
+    "name": "Día del Dirigente Vecinal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-10",
+    "name": "Día Nacional del Minero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-10",
+    "name": "Día de la Niñez",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2025-08-15",
+    "name": "Día del Rock Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-18",
+    "name": "Día de la Solidaridad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-22",
+    "name": "Día Nacional del Folclor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-26",
+    "name": "Día de la Educación Técnico-Profesional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-28",
+    "name": "Día del Agrónomo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-31",
+    "name": "Día de la Matrona y el Matrón",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-04",
+    "name": "Día Nacional del Vino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-07",
+    "name": "Día Nacional de la Concientización de la Distrofia Muscular de Duchenne",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-12",
+    "name": "Día del Contador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-17",
+    "name": "Día Nacional de la Cueca",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-17",
+    "name": "Día del Huaso y de la Chilenidad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-27",
+    "name": "Día del Odontólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-02",
+    "name": "Día del Tecnólogo Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-04",
+    "name": "Día de la Música y de los Músicos Chilenos",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-06",
+    "name": "Día Nacional del Trabajador Ferroviario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-07",
+    "name": "Día del Médico Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-16",
+    "name": "Día del Profesor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-28",
+    "name": "Día del Funcionario Municipal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-06",
+    "name": "Día de la Antártica Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-08",
+    "name": "Día Nacional de las Áreas Protegidas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота ноября"
+    }
+  },
+  {
+    "date": "2025-11-11",
+    "name": "Día del Trabajador Social",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-22",
+    "name": "Día de la Educación Parvularia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-29",
+    "name": "Día del Cine Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-01",
+    "name": "Día del Químico Farmacéutico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-03",
+    "name": "Día del Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-09",
+    "name": "Día del Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-24",
+    "name": "Nochebuena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-28",
+    "name": "Día de los Santos Inocentes",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-01",
+    "name": "Día Nacional de la Cueca Porteña",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-14",
+    "name": "Día del Amor y la Amistad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-15",
+    "name": "Día del Brigadista Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-18",
+    "name": "Día de la Mujer de las Américas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-23",
+    "name": "Día Nacional del Rotario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-28",
+    "name": "Día Nacional de las Enfermedades Raras",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля, Ley 21.292)"
+    }
+  },
+  {
+    "date": "2026-03-01",
+    "name": "Día de la Inclusión Social y la No Discriminación",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-08",
+    "name": "Día Nacional de la Mujer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-12",
+    "name": "Día Nacional del Trabajador Papelero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-14",
+    "name": "Día de la Cantora Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-19",
+    "name": "Día del Maestro Obrero Constructor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-20",
+    "name": "Día Nacional de las Juntas de Vigilancia Rural y Desarrollo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-21",
+    "name": "Día Nacional de Conmemoración por Fallecidos por COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-21",
+    "name": "Día de la Fuerza Aérea de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-22",
+    "name": "Día Mundial del Agua",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-03-25",
+    "name": "Día del que Está por Nacer y de la Adopción",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-06",
+    "name": "Día Nacional del Deporte",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-27",
+    "name": "Día del Carabinero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-29",
+    "name": "Día Nacional de los Trabajadores del Sistema de Salud",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-03",
+    "name": "Día del Trabajador Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-06",
+    "name": "Día del Kinesiólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-10",
+    "name": "Día de la Madre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье мая"
+    }
+  },
+  {
+    "date": "2026-05-11",
+    "name": "Día Nacional del Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-11",
+    "name": "Día del Alumno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-12",
+    "name": "Día Internacional de la Enfermería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-14",
+    "name": "Día Nacional de la Ingeniería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-15",
+    "name": "Día Nacional del Pisco",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-21",
+    "name": "Día del Abogado",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-24",
+    "name": "Día del Completo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-31",
+    "name": "Día de los Patrimonios",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
+  },
+  {
+    "date": "2026-06-19",
+    "name": "Día de la Policía de Investigaciones de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-21",
+    "name": "Día del Padre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье июня"
+    }
+  },
+  {
+    "date": "2026-06-30",
+    "name": "Día Nacional de la Pesca Artesanal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-30",
+    "name": "Día del Bombero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-04",
+    "name": "Día del Congreso Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-09",
+    "name": "Día Oficial de la Bandera Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-11",
+    "name": "Día de la Dignidad Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-11",
+    "name": "Día del Periodista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-28",
+    "name": "Día del Campesino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-30",
+    "name": "Día Nacional del Payador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-04",
+    "name": "Día del Arquitecto",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-07",
+    "name": "Día del Dirigente Vecinal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-09",
+    "name": "Día de la Niñez",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2026-08-10",
+    "name": "Día Nacional del Minero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-15",
+    "name": "Día del Rock Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-18",
+    "name": "Día de la Solidaridad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-22",
+    "name": "Día Nacional del Folclor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-26",
+    "name": "Día de la Educación Técnico-Profesional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-28",
+    "name": "Día del Agrónomo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-31",
+    "name": "Día de la Matrona y el Matrón",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-04",
+    "name": "Día Nacional del Vino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-07",
+    "name": "Día Nacional de la Concientización de la Distrofia Muscular de Duchenne",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-12",
+    "name": "Día del Contador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-17",
+    "name": "Día Nacional de la Cueca",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-17",
+    "name": "Día del Huaso y de la Chilenidad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-27",
+    "name": "Día del Odontólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-02",
+    "name": "Día del Tecnólogo Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-04",
+    "name": "Día de la Música y de los Músicos Chilenos",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-06",
+    "name": "Día Nacional del Trabajador Ferroviario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-07",
+    "name": "Día del Médico Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-16",
+    "name": "Día del Profesor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-28",
+    "name": "Día del Funcionario Municipal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-06",
+    "name": "Día de la Antártica Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-11",
+    "name": "Día del Trabajador Social",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-14",
+    "name": "Día Nacional de las Áreas Protegidas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота ноября"
+    }
+  },
+  {
+    "date": "2026-11-22",
+    "name": "Día de la Educación Parvularia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-29",
+    "name": "Día del Cine Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-01",
+    "name": "Día del Químico Farmacéutico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-03",
+    "name": "Día del Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-09",
+    "name": "Día del Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-24",
+    "name": "Nochebuena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-28",
+    "name": "Día de los Santos Inocentes",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-01",
+    "name": "Día Nacional de la Cueca Porteña",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-14",
+    "name": "Día del Amor y la Amistad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-15",
+    "name": "Día del Brigadista Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-18",
+    "name": "Día de la Mujer de las Américas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-23",
+    "name": "Día Nacional del Rotario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-28",
+    "name": "Día Nacional de las Enfermedades Raras",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля, Ley 21.292)"
+    }
+  },
+  {
+    "date": "2027-03-01",
+    "name": "Día de la Inclusión Social y la No Discriminación",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-08",
+    "name": "Día Nacional de la Mujer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-12",
+    "name": "Día Nacional del Trabajador Papelero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-14",
+    "name": "Día de la Cantora Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-19",
+    "name": "Día del Maestro Obrero Constructor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-20",
+    "name": "Día Nacional de las Juntas de Vigilancia Rural y Desarrollo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-21",
+    "name": "Día Nacional de Conmemoración por Fallecidos por COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-21",
+    "name": "Día de la Fuerza Aérea de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-22",
+    "name": "Día Mundial del Agua",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-03-25",
+    "name": "Día del que Está por Nacer y de la Adopción",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-06",
+    "name": "Día Nacional del Deporte",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-27",
+    "name": "Día del Carabinero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-29",
+    "name": "Día Nacional de los Trabajadores del Sistema de Salud",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-03",
+    "name": "Día del Trabajador Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-06",
+    "name": "Día del Kinesiólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-09",
+    "name": "Día de la Madre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье мая"
+    }
+  },
+  {
+    "date": "2027-05-11",
+    "name": "Día Nacional del Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-11",
+    "name": "Día del Alumno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-12",
+    "name": "Día Internacional de la Enfermería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-14",
+    "name": "Día Nacional de la Ingeniería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-15",
+    "name": "Día Nacional del Pisco",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-21",
+    "name": "Día del Abogado",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-24",
+    "name": "Día del Completo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-30",
+    "name": "Día de los Patrimonios",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
+  },
+  {
+    "date": "2027-06-19",
+    "name": "Día de la Policía de Investigaciones de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-20",
+    "name": "Día del Padre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье июня"
+    }
+  },
+  {
+    "date": "2027-06-30",
+    "name": "Día Nacional de la Pesca Artesanal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-30",
+    "name": "Día del Bombero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-04",
+    "name": "Día del Congreso Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-09",
+    "name": "Día Oficial de la Bandera Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-11",
+    "name": "Día de la Dignidad Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-11",
+    "name": "Día del Periodista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-28",
+    "name": "Día del Campesino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-30",
+    "name": "Día Nacional del Payador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-04",
+    "name": "Día del Arquitecto",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-07",
+    "name": "Día del Dirigente Vecinal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-08",
+    "name": "Día de la Niñez",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2027-08-10",
+    "name": "Día Nacional del Minero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-15",
+    "name": "Día del Rock Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-18",
+    "name": "Día de la Solidaridad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-22",
+    "name": "Día Nacional del Folclor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-26",
+    "name": "Día de la Educación Técnico-Profesional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-28",
+    "name": "Día del Agrónomo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-31",
+    "name": "Día de la Matrona y el Matrón",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-04",
+    "name": "Día Nacional del Vino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-07",
+    "name": "Día Nacional de la Concientización de la Distrofia Muscular de Duchenne",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-12",
+    "name": "Día del Contador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-17",
+    "name": "Día Nacional de la Cueca",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-17",
+    "name": "Día del Huaso y de la Chilenidad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-17",
+    "name": "Feriado de Fiestas Patrias",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-27",
+    "name": "Día del Odontólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-02",
+    "name": "Día del Tecnólogo Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-04",
+    "name": "Día de la Música y de los Músicos Chilenos",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-06",
+    "name": "Día Nacional del Trabajador Ferroviario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-07",
+    "name": "Día del Médico Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-16",
+    "name": "Día del Profesor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-28",
+    "name": "Día del Funcionario Municipal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-06",
+    "name": "Día de la Antártica Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-11",
+    "name": "Día del Trabajador Social",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-13",
+    "name": "Día Nacional de las Áreas Protegidas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота ноября"
+    }
+  },
+  {
+    "date": "2027-11-22",
+    "name": "Día de la Educación Parvularia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-29",
+    "name": "Día del Cine Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-01",
+    "name": "Día del Químico Farmacéutico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-03",
+    "name": "Día del Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-09",
+    "name": "Día del Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-24",
+    "name": "Nochebuena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-28",
+    "name": "Día de los Santos Inocentes",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-01",
+    "name": "Día Nacional de la Cueca Porteña",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-14",
+    "name": "Día del Amor y la Amistad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-15",
+    "name": "Día del Brigadista Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-18",
+    "name": "Día de la Mujer de las Américas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-23",
+    "name": "Día Nacional del Rotario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-29",
+    "name": "Día Nacional de las Enfermedades Raras",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля, Ley 21.292)"
+    }
+  },
+  {
+    "date": "2028-03-01",
+    "name": "Día de la Inclusión Social y la No Discriminación",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-08",
+    "name": "Día Nacional de la Mujer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-12",
+    "name": "Día Nacional del Trabajador Papelero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-14",
+    "name": "Día de la Cantora Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-19",
+    "name": "Día del Maestro Obrero Constructor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-20",
+    "name": "Día Nacional de las Juntas de Vigilancia Rural y Desarrollo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-21",
+    "name": "Día Nacional de Conmemoración por Fallecidos por COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-21",
+    "name": "Día de la Fuerza Aérea de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-22",
+    "name": "Día Mundial del Agua",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-03-25",
+    "name": "Día del que Está por Nacer y de la Adopción",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-06",
+    "name": "Día Nacional del Deporte",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-27",
+    "name": "Día del Carabinero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-29",
+    "name": "Día Nacional de los Trabajadores del Sistema de Salud",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-03",
+    "name": "Día del Trabajador Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-06",
+    "name": "Día del Kinesiólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-11",
+    "name": "Día Nacional del Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-11",
+    "name": "Día del Alumno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-12",
+    "name": "Día Internacional de la Enfermería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-14",
+    "name": "Día Nacional de la Ingeniería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-14",
+    "name": "Día de la Madre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье мая"
+    }
+  },
+  {
+    "date": "2028-05-15",
+    "name": "Día Nacional del Pisco",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-21",
+    "name": "Día del Abogado",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-24",
+    "name": "Día del Completo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-28",
+    "name": "Día de los Patrimonios",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
+  },
+  {
+    "date": "2028-06-18",
+    "name": "Día del Padre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье июня"
+    }
+  },
+  {
+    "date": "2028-06-19",
+    "name": "Día de la Policía de Investigaciones de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-30",
+    "name": "Día Nacional de la Pesca Artesanal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-30",
+    "name": "Día del Bombero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-04",
+    "name": "Día del Congreso Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-09",
+    "name": "Día Oficial de la Bandera Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-11",
+    "name": "Día de la Dignidad Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-11",
+    "name": "Día del Periodista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-28",
+    "name": "Día del Campesino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-30",
+    "name": "Día Nacional del Payador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-04",
+    "name": "Día del Arquitecto",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-07",
+    "name": "Día del Dirigente Vecinal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-10",
+    "name": "Día Nacional del Minero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-13",
+    "name": "Día de la Niñez",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2028-08-15",
+    "name": "Día del Rock Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-18",
+    "name": "Día de la Solidaridad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-22",
+    "name": "Día Nacional del Folclor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-26",
+    "name": "Día de la Educación Técnico-Profesional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-28",
+    "name": "Día del Agrónomo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-31",
+    "name": "Día de la Matrona y el Matrón",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-04",
+    "name": "Día Nacional del Vino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-07",
+    "name": "Día Nacional de la Concientización de la Distrofia Muscular de Duchenne",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-12",
+    "name": "Día del Contador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-17",
+    "name": "Día Nacional de la Cueca",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-17",
+    "name": "Día del Huaso y de la Chilenidad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-27",
+    "name": "Día del Odontólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-02",
+    "name": "Día del Tecnólogo Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-04",
+    "name": "Día de la Música y de los Músicos Chilenos",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-06",
+    "name": "Día Nacional del Trabajador Ferroviario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-07",
+    "name": "Día del Médico Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-16",
+    "name": "Día del Profesor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-28",
+    "name": "Día del Funcionario Municipal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-06",
+    "name": "Día de la Antártica Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-11",
+    "name": "Día Nacional de las Áreas Protegidas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота ноября"
+    }
+  },
+  {
+    "date": "2028-11-11",
+    "name": "Día del Trabajador Social",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-22",
+    "name": "Día de la Educación Parvularia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-29",
+    "name": "Día del Cine Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-01",
+    "name": "Día del Químico Farmacéutico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-03",
+    "name": "Día del Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-09",
+    "name": "Día del Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-24",
+    "name": "Nochebuena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-28",
+    "name": "Día de los Santos Inocentes",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-01",
+    "name": "Día Nacional de la Cueca Porteña",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-14",
+    "name": "Día del Amor y la Amistad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-15",
+    "name": "Día del Brigadista Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-18",
+    "name": "Día de la Mujer de las Américas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-23",
+    "name": "Día Nacional del Rotario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-28",
+    "name": "Día Nacional de las Enfermedades Raras",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля, Ley 21.292)"
+    }
+  },
+  {
+    "date": "2029-03-01",
+    "name": "Día de la Inclusión Social y la No Discriminación",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-08",
+    "name": "Día Nacional de la Mujer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-12",
+    "name": "Día Nacional del Trabajador Papelero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-14",
+    "name": "Día de la Cantora Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-19",
+    "name": "Día del Maestro Obrero Constructor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-20",
+    "name": "Día Nacional de las Juntas de Vigilancia Rural y Desarrollo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-21",
+    "name": "Día Nacional de Conmemoración por Fallecidos por COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-21",
+    "name": "Día de la Fuerza Aérea de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-22",
+    "name": "Día Mundial del Agua",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-25",
+    "name": "Día del que Está por Nacer y de la Adopción",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-06",
+    "name": "Día Nacional del Deporte",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-27",
+    "name": "Día del Carabinero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-29",
+    "name": "Día Nacional de los Trabajadores del Sistema de Salud",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-03",
+    "name": "Día del Trabajador Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-06",
+    "name": "Día del Kinesiólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-11",
+    "name": "Día Nacional del Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-11",
+    "name": "Día del Alumno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-12",
+    "name": "Día Internacional de la Enfermería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-13",
+    "name": "Día de la Madre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье мая"
+    }
+  },
+  {
+    "date": "2029-05-14",
+    "name": "Día Nacional de la Ingeniería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-15",
+    "name": "Día Nacional del Pisco",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-21",
+    "name": "Día del Abogado",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-24",
+    "name": "Día del Completo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-27",
+    "name": "Día de los Patrimonios",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
+  },
+  {
+    "date": "2029-06-17",
+    "name": "Día del Padre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье июня"
+    }
+  },
+  {
+    "date": "2029-06-19",
+    "name": "Día de la Policía de Investigaciones de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-30",
+    "name": "Día Nacional de la Pesca Artesanal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-30",
+    "name": "Día del Bombero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-04",
+    "name": "Día del Congreso Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-09",
+    "name": "Día Oficial de la Bandera Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-11",
+    "name": "Día de la Dignidad Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-11",
+    "name": "Día del Periodista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-28",
+    "name": "Día del Campesino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-30",
+    "name": "Día Nacional del Payador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-04",
+    "name": "Día del Arquitecto",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-07",
+    "name": "Día del Dirigente Vecinal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-10",
+    "name": "Día Nacional del Minero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-12",
+    "name": "Día de la Niñez",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2029-08-15",
+    "name": "Día del Rock Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-18",
+    "name": "Día de la Solidaridad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-22",
+    "name": "Día Nacional del Folclor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-26",
+    "name": "Día de la Educación Técnico-Profesional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-28",
+    "name": "Día del Agrónomo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-31",
+    "name": "Día de la Matrona y el Matrón",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-04",
+    "name": "Día Nacional del Vino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-07",
+    "name": "Día Nacional de la Concientización de la Distrofia Muscular de Duchenne",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-12",
+    "name": "Día del Contador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-17",
+    "name": "Día Nacional de la Cueca",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-17",
+    "name": "Día del Huaso y de la Chilenidad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-17",
+    "name": "Feriado de Fiestas Patrias",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-27",
+    "name": "Día del Odontólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-02",
+    "name": "Día del Tecnólogo Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-04",
+    "name": "Día de la Música y de los Músicos Chilenos",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-06",
+    "name": "Día Nacional del Trabajador Ferroviario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-07",
+    "name": "Día del Médico Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-16",
+    "name": "Día del Profesor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-28",
+    "name": "Día del Funcionario Municipal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-06",
+    "name": "Día de la Antártica Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-10",
+    "name": "Día Nacional de las Áreas Protegidas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота ноября"
+    }
+  },
+  {
+    "date": "2029-11-11",
+    "name": "Día del Trabajador Social",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-22",
+    "name": "Día de la Educación Parvularia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-29",
+    "name": "Día del Cine Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-01",
+    "name": "Día del Químico Farmacéutico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-03",
+    "name": "Día del Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-09",
+    "name": "Día del Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-24",
+    "name": "Nochebuena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-28",
+    "name": "Día de los Santos Inocentes",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-01",
+    "name": "Día Nacional de la Cueca Porteña",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-14",
+    "name": "Día del Amor y la Amistad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-15",
+    "name": "Día del Brigadista Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-18",
+    "name": "Día de la Mujer de las Américas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-23",
+    "name": "Día Nacional del Rotario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-28",
+    "name": "Día Nacional de las Enfermedades Raras",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля, Ley 21.292)"
+    }
+  },
+  {
+    "date": "2030-03-01",
+    "name": "Día de la Inclusión Social y la No Discriminación",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-08",
+    "name": "Día Nacional de la Mujer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-12",
+    "name": "Día Nacional del Trabajador Papelero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-14",
+    "name": "Día de la Cantora Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-19",
+    "name": "Día del Maestro Obrero Constructor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-20",
+    "name": "Día Nacional de las Juntas de Vigilancia Rural y Desarrollo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-21",
+    "name": "Día Nacional de Conmemoración por Fallecidos por COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-21",
+    "name": "Día de la Fuerza Aérea de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-22",
+    "name": "Día Mundial del Agua",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-25",
+    "name": "Día del que Está por Nacer y de la Adopción",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-06",
+    "name": "Día Nacional del Deporte",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-27",
+    "name": "Día del Carabinero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-29",
+    "name": "Día Nacional de los Trabajadores del Sistema de Salud",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-03",
+    "name": "Día del Trabajador Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-06",
+    "name": "Día del Kinesiólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-11",
+    "name": "Día Nacional del Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-11",
+    "name": "Día del Alumno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-12",
+    "name": "Día Internacional de la Enfermería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-12",
+    "name": "Día de la Madre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье мая"
+    }
+  },
+  {
+    "date": "2030-05-14",
+    "name": "Día Nacional de la Ingeniería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-15",
+    "name": "Día Nacional del Pisco",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-21",
+    "name": "Día del Abogado",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-24",
+    "name": "Día del Completo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-26",
+    "name": "Día de los Patrimonios",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
+  },
+  {
+    "date": "2030-06-16",
+    "name": "Día del Padre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье июня"
+    }
+  },
+  {
+    "date": "2030-06-19",
+    "name": "Día de la Policía de Investigaciones de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-30",
+    "name": "Día Nacional de la Pesca Artesanal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-30",
+    "name": "Día del Bombero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-04",
+    "name": "Día del Congreso Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-09",
+    "name": "Día Oficial de la Bandera Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-11",
+    "name": "Día de la Dignidad Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-11",
+    "name": "Día del Periodista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-28",
+    "name": "Día del Campesino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-30",
+    "name": "Día Nacional del Payador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-04",
+    "name": "Día del Arquitecto",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-07",
+    "name": "Día del Dirigente Vecinal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-10",
+    "name": "Día Nacional del Minero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-11",
+    "name": "Día de la Niñez",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2030-08-15",
+    "name": "Día del Rock Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-18",
+    "name": "Día de la Solidaridad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-22",
+    "name": "Día Nacional del Folclor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-26",
+    "name": "Día de la Educación Técnico-Profesional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-28",
+    "name": "Día del Agrónomo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-31",
+    "name": "Día de la Matrona y el Matrón",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-04",
+    "name": "Día Nacional del Vino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-07",
+    "name": "Día Nacional de la Concientización de la Distrofia Muscular de Duchenne",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-12",
+    "name": "Día del Contador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-17",
+    "name": "Día Nacional de la Cueca",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-17",
+    "name": "Día del Huaso y de la Chilenidad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-20",
+    "name": "Feriado de Fiestas Patrias",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-27",
+    "name": "Día del Odontólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-02",
+    "name": "Día del Tecnólogo Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-04",
+    "name": "Día de la Música y de los Músicos Chilenos",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-06",
+    "name": "Día Nacional del Trabajador Ferroviario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-07",
+    "name": "Día del Médico Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-16",
+    "name": "Día del Profesor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-28",
+    "name": "Día del Funcionario Municipal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-06",
+    "name": "Día de la Antártica Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-09",
+    "name": "Día Nacional de las Áreas Protegidas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота ноября"
+    }
+  },
+  {
+    "date": "2030-11-11",
+    "name": "Día del Trabajador Social",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-22",
+    "name": "Día de la Educación Parvularia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-29",
+    "name": "Día del Cine Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-01",
+    "name": "Día del Químico Farmacéutico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-03",
+    "name": "Día del Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-09",
+    "name": "Día del Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-24",
+    "name": "Nochebuena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-28",
+    "name": "Día de los Santos Inocentes",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-01",
+    "name": "Día Nacional de la Cueca Porteña",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-14",
+    "name": "Día del Amor y la Amistad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-15",
+    "name": "Día del Brigadista Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-18",
+    "name": "Día de la Mujer de las Américas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-23",
+    "name": "Día Nacional del Rotario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-28",
+    "name": "Día Nacional de las Enfermedades Raras",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля, Ley 21.292)"
+    }
+  },
+  {
+    "date": "2031-03-01",
+    "name": "Día de la Inclusión Social y la No Discriminación",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-08",
+    "name": "Día Nacional de la Mujer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-12",
+    "name": "Día Nacional del Trabajador Papelero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-14",
+    "name": "Día de la Cantora Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-19",
+    "name": "Día del Maestro Obrero Constructor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-20",
+    "name": "Día Nacional de las Juntas de Vigilancia Rural y Desarrollo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-21",
+    "name": "Día Nacional de Conmemoración por Fallecidos por COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-21",
+    "name": "Día de la Fuerza Aérea de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-22",
+    "name": "Día Mundial del Agua",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-25",
+    "name": "Día del que Está por Nacer y de la Adopción",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-06",
+    "name": "Día Nacional del Deporte",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-27",
+    "name": "Día del Carabinero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-29",
+    "name": "Día Nacional de los Trabajadores del Sistema de Salud",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-03",
+    "name": "Día del Trabajador Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-06",
+    "name": "Día del Kinesiólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-11",
+    "name": "Día Nacional del Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-11",
+    "name": "Día de la Madre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье мая"
+    }
+  },
+  {
+    "date": "2031-05-11",
+    "name": "Día del Alumno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-12",
+    "name": "Día Internacional de la Enfermería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-14",
+    "name": "Día Nacional de la Ingeniería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-15",
+    "name": "Día Nacional del Pisco",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-21",
+    "name": "Día del Abogado",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-24",
+    "name": "Día del Completo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-25",
+    "name": "Día de los Patrimonios",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
+  },
+  {
+    "date": "2031-06-15",
+    "name": "Día del Padre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье июня"
+    }
+  },
+  {
+    "date": "2031-06-19",
+    "name": "Día de la Policía de Investigaciones de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-30",
+    "name": "Día Nacional de la Pesca Artesanal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-30",
+    "name": "Día del Bombero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-04",
+    "name": "Día del Congreso Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-09",
+    "name": "Día Oficial de la Bandera Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-11",
+    "name": "Día de la Dignidad Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-11",
+    "name": "Día del Periodista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-28",
+    "name": "Día del Campesino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-30",
+    "name": "Día Nacional del Payador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-04",
+    "name": "Día del Arquitecto",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-07",
+    "name": "Día del Dirigente Vecinal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-10",
+    "name": "Día Nacional del Minero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-10",
+    "name": "Día de la Niñez",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2031-08-15",
+    "name": "Día del Rock Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-18",
+    "name": "Día de la Solidaridad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-22",
+    "name": "Día Nacional del Folclor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-26",
+    "name": "Día de la Educación Técnico-Profesional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-28",
+    "name": "Día del Agrónomo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-31",
+    "name": "Día de la Matrona y el Matrón",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-04",
+    "name": "Día Nacional del Vino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-07",
+    "name": "Día Nacional de la Concientización de la Distrofia Muscular de Duchenne",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-12",
+    "name": "Día del Contador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-17",
+    "name": "Día Nacional de la Cueca",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-17",
+    "name": "Día del Huaso y de la Chilenidad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-27",
+    "name": "Día del Odontólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-02",
+    "name": "Día del Tecnólogo Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-04",
+    "name": "Día de la Música y de los Músicos Chilenos",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-06",
+    "name": "Día Nacional del Trabajador Ferroviario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-07",
+    "name": "Día del Médico Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-16",
+    "name": "Día del Profesor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-28",
+    "name": "Día del Funcionario Municipal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-06",
+    "name": "Día de la Antártica Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-08",
+    "name": "Día Nacional de las Áreas Protegidas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота ноября"
+    }
+  },
+  {
+    "date": "2031-11-11",
+    "name": "Día del Trabajador Social",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-22",
+    "name": "Día de la Educación Parvularia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-29",
+    "name": "Día del Cine Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-01",
+    "name": "Día del Químico Farmacéutico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-03",
+    "name": "Día del Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-09",
+    "name": "Día del Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-24",
+    "name": "Nochebuena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-28",
+    "name": "Día de los Santos Inocentes",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-01",
+    "name": "Día Nacional de la Cueca Porteña",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-14",
+    "name": "Día del Amor y la Amistad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-15",
+    "name": "Día del Brigadista Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-18",
+    "name": "Día de la Mujer de las Américas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-23",
+    "name": "Día Nacional del Rotario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-29",
+    "name": "Día Nacional de las Enfermedades Raras",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля, Ley 21.292)"
+    }
+  },
+  {
+    "date": "2032-03-01",
+    "name": "Día de la Inclusión Social y la No Discriminación",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-08",
+    "name": "Día Nacional de la Mujer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-12",
+    "name": "Día Nacional del Trabajador Papelero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-14",
+    "name": "Día de la Cantora Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-19",
+    "name": "Día del Maestro Obrero Constructor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-20",
+    "name": "Día Nacional de las Juntas de Vigilancia Rural y Desarrollo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-21",
+    "name": "Día Nacional de Conmemoración por Fallecidos por COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-21",
+    "name": "Día de la Fuerza Aérea de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-22",
+    "name": "Día Mundial del Agua",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-03-25",
+    "name": "Día del que Está por Nacer y de la Adopción",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-06",
+    "name": "Día Nacional del Deporte",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-27",
+    "name": "Día del Carabinero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-29",
+    "name": "Día Nacional de los Trabajadores del Sistema de Salud",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-03",
+    "name": "Día del Trabajador Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-06",
+    "name": "Día del Kinesiólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-09",
+    "name": "Día de la Madre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье мая"
+    }
+  },
+  {
+    "date": "2032-05-11",
+    "name": "Día Nacional del Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-11",
+    "name": "Día del Alumno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-12",
+    "name": "Día Internacional de la Enfermería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-14",
+    "name": "Día Nacional de la Ingeniería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-15",
+    "name": "Día Nacional del Pisco",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-21",
+    "name": "Día del Abogado",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-24",
+    "name": "Día del Completo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-30",
+    "name": "Día de los Patrimonios",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
+  },
+  {
+    "date": "2032-06-19",
+    "name": "Día de la Policía de Investigaciones de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-20",
+    "name": "Día del Padre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье июня"
+    }
+  },
+  {
+    "date": "2032-06-30",
+    "name": "Día Nacional de la Pesca Artesanal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-30",
+    "name": "Día del Bombero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-04",
+    "name": "Día del Congreso Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-09",
+    "name": "Día Oficial de la Bandera Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-11",
+    "name": "Día de la Dignidad Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-11",
+    "name": "Día del Periodista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-28",
+    "name": "Día del Campesino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-30",
+    "name": "Día Nacional del Payador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-04",
+    "name": "Día del Arquitecto",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-07",
+    "name": "Día del Dirigente Vecinal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-08",
+    "name": "Día de la Niñez",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2032-08-10",
+    "name": "Día Nacional del Minero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-15",
+    "name": "Día del Rock Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-18",
+    "name": "Día de la Solidaridad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-22",
+    "name": "Día Nacional del Folclor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-26",
+    "name": "Día de la Educación Técnico-Profesional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-28",
+    "name": "Día del Agrónomo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-31",
+    "name": "Día de la Matrona y el Matrón",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-04",
+    "name": "Día Nacional del Vino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-07",
+    "name": "Día Nacional de la Concientización de la Distrofia Muscular de Duchenne",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-12",
+    "name": "Día del Contador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-17",
+    "name": "Día Nacional de la Cueca",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-17",
+    "name": "Día del Huaso y de la Chilenidad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-17",
+    "name": "Feriado de Fiestas Patrias",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-27",
+    "name": "Día del Odontólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-02",
+    "name": "Día del Tecnólogo Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-04",
+    "name": "Día de la Música y de los Músicos Chilenos",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-06",
+    "name": "Día Nacional del Trabajador Ferroviario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-07",
+    "name": "Día del Médico Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-16",
+    "name": "Día del Profesor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-28",
+    "name": "Día del Funcionario Municipal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-06",
+    "name": "Día de la Antártica Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-11",
+    "name": "Día del Trabajador Social",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-13",
+    "name": "Día Nacional de las Áreas Protegidas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота ноября"
+    }
+  },
+  {
+    "date": "2032-11-22",
+    "name": "Día de la Educación Parvularia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-29",
+    "name": "Día del Cine Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-01",
+    "name": "Día del Químico Farmacéutico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-03",
+    "name": "Día del Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-09",
+    "name": "Día del Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-24",
+    "name": "Nochebuena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-28",
+    "name": "Día de los Santos Inocentes",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-01",
+    "name": "Día Nacional de la Cueca Porteña",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-14",
+    "name": "Día del Amor y la Amistad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-15",
+    "name": "Día del Brigadista Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-18",
+    "name": "Día de la Mujer de las Américas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-23",
+    "name": "Día Nacional del Rotario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-28",
+    "name": "Día Nacional de las Enfermedades Raras",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля, Ley 21.292)"
+    }
+  },
+  {
+    "date": "2033-03-01",
+    "name": "Día de la Inclusión Social y la No Discriminación",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-08",
+    "name": "Día Nacional de la Mujer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-12",
+    "name": "Día Nacional del Trabajador Papelero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-14",
+    "name": "Día de la Cantora Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-19",
+    "name": "Día del Maestro Obrero Constructor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-20",
+    "name": "Día Nacional de las Juntas de Vigilancia Rural y Desarrollo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-21",
+    "name": "Día Nacional de Conmemoración por Fallecidos por COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-21",
+    "name": "Día de la Fuerza Aérea de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-22",
+    "name": "Día Mundial del Agua",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-03-25",
+    "name": "Día del que Está por Nacer y de la Adopción",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-06",
+    "name": "Día Nacional del Deporte",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-27",
+    "name": "Día del Carabinero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-29",
+    "name": "Día Nacional de los Trabajadores del Sistema de Salud",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-03",
+    "name": "Día del Trabajador Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-06",
+    "name": "Día del Kinesiólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-08",
+    "name": "Día de la Madre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье мая"
+    }
+  },
+  {
+    "date": "2033-05-11",
+    "name": "Día Nacional del Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-11",
+    "name": "Día del Alumno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-12",
+    "name": "Día Internacional de la Enfermería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-14",
+    "name": "Día Nacional de la Ingeniería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-15",
+    "name": "Día Nacional del Pisco",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-21",
+    "name": "Día del Abogado",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-24",
+    "name": "Día del Completo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-29",
+    "name": "Día de los Patrimonios",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
+  },
+  {
+    "date": "2033-06-19",
+    "name": "Día de la Policía de Investigaciones de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-19",
+    "name": "Día del Padre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье июня"
+    }
+  },
+  {
+    "date": "2033-06-30",
+    "name": "Día Nacional de la Pesca Artesanal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-30",
+    "name": "Día del Bombero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-04",
+    "name": "Día del Congreso Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-09",
+    "name": "Día Oficial de la Bandera Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-11",
+    "name": "Día de la Dignidad Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-11",
+    "name": "Día del Periodista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-28",
+    "name": "Día del Campesino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-30",
+    "name": "Día Nacional del Payador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-04",
+    "name": "Día del Arquitecto",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-07",
+    "name": "Día del Dirigente Vecinal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-10",
+    "name": "Día Nacional del Minero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-14",
+    "name": "Día de la Niñez",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2033-08-15",
+    "name": "Día del Rock Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-18",
+    "name": "Día de la Solidaridad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-22",
+    "name": "Día Nacional del Folclor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-26",
+    "name": "Día de la Educación Técnico-Profesional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-28",
+    "name": "Día del Agrónomo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-31",
+    "name": "Día de la Matrona y el Matrón",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-04",
+    "name": "Día Nacional del Vino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-07",
+    "name": "Día Nacional de la Concientización de la Distrofia Muscular de Duchenne",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-12",
+    "name": "Día del Contador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-17",
+    "name": "Día Nacional de la Cueca",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-17",
+    "name": "Día del Huaso y de la Chilenidad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-27",
+    "name": "Día del Odontólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-02",
+    "name": "Día del Tecnólogo Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-04",
+    "name": "Día de la Música y de los Músicos Chilenos",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-06",
+    "name": "Día Nacional del Trabajador Ferroviario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-07",
+    "name": "Día del Médico Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-16",
+    "name": "Día del Profesor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-28",
+    "name": "Día del Funcionario Municipal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-06",
+    "name": "Día de la Antártica Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-11",
+    "name": "Día del Trabajador Social",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-12",
+    "name": "Día Nacional de las Áreas Protegidas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота ноября"
+    }
+  },
+  {
+    "date": "2033-11-22",
+    "name": "Día de la Educación Parvularia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-29",
+    "name": "Día del Cine Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-01",
+    "name": "Día del Químico Farmacéutico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-03",
+    "name": "Día del Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-09",
+    "name": "Día del Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-24",
+    "name": "Nochebuena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-28",
+    "name": "Día de los Santos Inocentes",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-01-02",
+    "name": "Feriado nacional (Año Nuevo)",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-01",
+    "name": "Día Nacional de la Cueca Porteña",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-14",
+    "name": "Día del Amor y la Amistad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-15",
+    "name": "Día del Brigadista Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-18",
+    "name": "Día de la Mujer de las Américas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-23",
+    "name": "Día Nacional del Rotario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-28",
+    "name": "Día Nacional de las Enfermedades Raras",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля, Ley 21.292)"
+    }
+  },
+  {
+    "date": "2034-03-01",
+    "name": "Día de la Inclusión Social y la No Discriminación",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-08",
+    "name": "Día Nacional de la Mujer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-12",
+    "name": "Día Nacional del Trabajador Papelero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-14",
+    "name": "Día de la Cantora Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-19",
+    "name": "Día del Maestro Obrero Constructor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-20",
+    "name": "Día Nacional de las Juntas de Vigilancia Rural y Desarrollo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-21",
+    "name": "Día Nacional de Conmemoración por Fallecidos por COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-21",
+    "name": "Día de la Fuerza Aérea de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-22",
+    "name": "Día Mundial del Agua",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-03-25",
+    "name": "Día del que Está por Nacer y de la Adopción",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-06",
+    "name": "Día Nacional del Deporte",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-27",
+    "name": "Día del Carabinero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-29",
+    "name": "Día Nacional de los Trabajadores del Sistema de Salud",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-03",
+    "name": "Día del Trabajador Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-06",
+    "name": "Día del Kinesiólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-11",
+    "name": "Día Nacional del Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-11",
+    "name": "Día del Alumno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-12",
+    "name": "Día Internacional de la Enfermería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-14",
+    "name": "Día Nacional de la Ingeniería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-14",
+    "name": "Día de la Madre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье мая"
+    }
+  },
+  {
+    "date": "2034-05-15",
+    "name": "Día Nacional del Pisco",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-21",
+    "name": "Día del Abogado",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-24",
+    "name": "Día del Completo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-28",
+    "name": "Día de los Patrimonios",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
+  },
+  {
+    "date": "2034-06-18",
+    "name": "Día del Padre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье июня"
+    }
+  },
+  {
+    "date": "2034-06-19",
+    "name": "Día de la Policía de Investigaciones de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-30",
+    "name": "Día Nacional de la Pesca Artesanal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-30",
+    "name": "Día del Bombero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-04",
+    "name": "Día del Congreso Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-09",
+    "name": "Día Oficial de la Bandera Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-11",
+    "name": "Día de la Dignidad Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-11",
+    "name": "Día del Periodista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-28",
+    "name": "Día del Campesino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-30",
+    "name": "Día Nacional del Payador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-04",
+    "name": "Día del Arquitecto",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-07",
+    "name": "Día del Dirigente Vecinal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-10",
+    "name": "Día Nacional del Minero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-13",
+    "name": "Día de la Niñez",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2034-08-15",
+    "name": "Día del Rock Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-18",
+    "name": "Día de la Solidaridad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-22",
+    "name": "Día Nacional del Folclor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-26",
+    "name": "Día de la Educación Técnico-Profesional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-28",
+    "name": "Día del Agrónomo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-31",
+    "name": "Día de la Matrona y el Matrón",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-04",
+    "name": "Día Nacional del Vino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-07",
+    "name": "Día Nacional de la Concientización de la Distrofia Muscular de Duchenne",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-12",
+    "name": "Día del Contador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-17",
+    "name": "Día Nacional de la Cueca",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-17",
+    "name": "Día del Huaso y de la Chilenidad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-27",
+    "name": "Día del Odontólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-02",
+    "name": "Día del Tecnólogo Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-04",
+    "name": "Día de la Música y de los Músicos Chilenos",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-06",
+    "name": "Día Nacional del Trabajador Ferroviario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-07",
+    "name": "Día del Médico Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-16",
+    "name": "Día del Profesor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-28",
+    "name": "Día del Funcionario Municipal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-06",
+    "name": "Día de la Antártica Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-11",
+    "name": "Día Nacional de las Áreas Protegidas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота ноября"
+    }
+  },
+  {
+    "date": "2034-11-11",
+    "name": "Día del Trabajador Social",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-22",
+    "name": "Día de la Educación Parvularia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-29",
+    "name": "Día del Cine Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-01",
+    "name": "Día del Químico Farmacéutico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-03",
+    "name": "Día del Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-09",
+    "name": "Día del Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-24",
+    "name": "Nochebuena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-28",
+    "name": "Día de los Santos Inocentes",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-01",
+    "name": "Día Nacional de la Cueca Porteña",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-14",
+    "name": "Día del Amor y la Amistad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-15",
+    "name": "Día del Brigadista Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-18",
+    "name": "Día de la Mujer de las Américas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-23",
+    "name": "Día Nacional del Rotario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-28",
+    "name": "Día Nacional de las Enfermedades Raras",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля, Ley 21.292)"
+    }
+  },
+  {
+    "date": "2035-03-01",
+    "name": "Día de la Inclusión Social y la No Discriminación",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-08",
+    "name": "Día Nacional de la Mujer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-12",
+    "name": "Día Nacional del Trabajador Papelero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-14",
+    "name": "Día de la Cantora Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-19",
+    "name": "Día del Maestro Obrero Constructor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-20",
+    "name": "Día Nacional de las Juntas de Vigilancia Rural y Desarrollo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-21",
+    "name": "Día Nacional de Conmemoración por Fallecidos por COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-21",
+    "name": "Día de la Fuerza Aérea de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-22",
+    "name": "Día Mundial del Agua",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-25",
+    "name": "Día del que Está por Nacer y de la Adopción",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-06",
+    "name": "Día Nacional del Deporte",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-27",
+    "name": "Día del Carabinero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-29",
+    "name": "Día Nacional de los Trabajadores del Sistema de Salud",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-03",
+    "name": "Día del Trabajador Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-06",
+    "name": "Día del Kinesiólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-11",
+    "name": "Día Nacional del Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-11",
+    "name": "Día del Alumno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-12",
+    "name": "Día Internacional de la Enfermería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-13",
+    "name": "Día de la Madre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье мая"
+    }
+  },
+  {
+    "date": "2035-05-14",
+    "name": "Día Nacional de la Ingeniería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-15",
+    "name": "Día Nacional del Pisco",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-21",
+    "name": "Día del Abogado",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-24",
+    "name": "Día del Completo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-27",
+    "name": "Día de los Patrimonios",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
+  },
+  {
+    "date": "2035-06-17",
+    "name": "Día del Padre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье июня"
+    }
+  },
+  {
+    "date": "2035-06-19",
+    "name": "Día de la Policía de Investigaciones de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-30",
+    "name": "Día Nacional de la Pesca Artesanal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-30",
+    "name": "Día del Bombero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-04",
+    "name": "Día del Congreso Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-09",
+    "name": "Día Oficial de la Bandera Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-11",
+    "name": "Día de la Dignidad Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-11",
+    "name": "Día del Periodista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-28",
+    "name": "Día del Campesino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-30",
+    "name": "Día Nacional del Payador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-04",
+    "name": "Día del Arquitecto",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-07",
+    "name": "Día del Dirigente Vecinal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-10",
+    "name": "Día Nacional del Minero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-12",
+    "name": "Día de la Niñez",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2035-08-15",
+    "name": "Día del Rock Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-18",
+    "name": "Día de la Solidaridad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-22",
+    "name": "Día Nacional del Folclor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-26",
+    "name": "Día de la Educación Técnico-Profesional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-28",
+    "name": "Día del Agrónomo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-31",
+    "name": "Día de la Matrona y el Matrón",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-04",
+    "name": "Día Nacional del Vino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-07",
+    "name": "Día Nacional de la Concientización de la Distrofia Muscular de Duchenne",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-12",
+    "name": "Día del Contador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-17",
+    "name": "Día Nacional de la Cueca",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-17",
+    "name": "Día del Huaso y de la Chilenidad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-17",
+    "name": "Feriado de Fiestas Patrias",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-27",
+    "name": "Día del Odontólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-02",
+    "name": "Día del Tecnólogo Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-04",
+    "name": "Día de la Música y de los Músicos Chilenos",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-06",
+    "name": "Día Nacional del Trabajador Ferroviario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-07",
+    "name": "Día del Médico Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-16",
+    "name": "Día del Profesor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-28",
+    "name": "Día del Funcionario Municipal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-06",
+    "name": "Día de la Antártica Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-10",
+    "name": "Día Nacional de las Áreas Protegidas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота ноября"
+    }
+  },
+  {
+    "date": "2035-11-11",
+    "name": "Día del Trabajador Social",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-22",
+    "name": "Día de la Educación Parvularia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-29",
+    "name": "Día del Cine Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-01",
+    "name": "Día del Químico Farmacéutico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-03",
+    "name": "Día del Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-09",
+    "name": "Día del Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-24",
+    "name": "Nochebuena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-28",
+    "name": "Día de los Santos Inocentes",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-01",
+    "name": "Día Nacional de la Cueca Porteña",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-14",
+    "name": "Día del Amor y la Amistad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-15",
+    "name": "Día del Brigadista Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-18",
+    "name": "Día de la Mujer de las Américas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-23",
+    "name": "Día Nacional del Rotario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-29",
+    "name": "Día Nacional de las Enfermedades Raras",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Последний день февраля (28/29 февраля, Ley 21.292)"
+    }
+  },
+  {
+    "date": "2036-03-01",
+    "name": "Día de la Inclusión Social y la No Discriminación",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-08",
+    "name": "Día Nacional de la Mujer",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-12",
+    "name": "Día Nacional del Trabajador Papelero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-14",
+    "name": "Día de la Cantora Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-19",
+    "name": "Día del Maestro Obrero Constructor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-20",
+    "name": "Día Nacional de las Juntas de Vigilancia Rural y Desarrollo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-21",
+    "name": "Día Nacional de Conmemoración por Fallecidos por COVID-19",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-21",
+    "name": "Día de la Fuerza Aérea de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-22",
+    "name": "Día Mundial del Agua",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-25",
+    "name": "Día del que Está por Nacer y de la Adopción",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-06",
+    "name": "Día Nacional del Deporte",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-27",
+    "name": "Día del Carabinero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-29",
+    "name": "Día Nacional de los Trabajadores del Sistema de Salud",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-03",
+    "name": "Día del Trabajador Forestal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-06",
+    "name": "Día del Kinesiólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-11",
+    "name": "Día Nacional del Teatro",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-11",
+    "name": "Día de la Madre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье мая"
+    }
+  },
+  {
+    "date": "2036-05-11",
+    "name": "Día del Alumno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-12",
+    "name": "Día Internacional de la Enfermería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-14",
+    "name": "Día Nacional de la Ingeniería",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-15",
+    "name": "Día Nacional del Pisco",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-21",
+    "name": "Día del Abogado",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-24",
+    "name": "Día del Completo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-25",
+    "name": "Día de los Patrimonios",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": -1,
+      "description": "Последнее воскресенье мая"
+    }
+  },
+  {
+    "date": "2036-06-15",
+    "name": "Día del Padre",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 6,
+      "weekday": 6,
+      "occurrence": 3,
+      "description": "Третье воскресенье июня"
+    }
+  },
+  {
+    "date": "2036-06-19",
+    "name": "Día de la Policía de Investigaciones de Chile",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-30",
+    "name": "Día Nacional de la Pesca Artesanal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-30",
+    "name": "Día del Bombero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-04",
+    "name": "Día del Congreso Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-09",
+    "name": "Día Oficial de la Bandera Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-11",
+    "name": "Día de la Dignidad Nacional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-11",
+    "name": "Día del Periodista",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-28",
+    "name": "Día del Campesino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-30",
+    "name": "Día Nacional del Payador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-04",
+    "name": "Día del Arquitecto",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-07",
+    "name": "Día del Dirigente Vecinal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-10",
+    "name": "Día Nacional del Minero",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-10",
+    "name": "Día de la Niñez",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 8,
+      "weekday": 6,
+      "occurrence": 2,
+      "description": "Второе воскресенье августа"
+    }
+  },
+  {
+    "date": "2036-08-15",
+    "name": "Día del Rock Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-18",
+    "name": "Día de la Solidaridad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-22",
+    "name": "Día Nacional del Folclor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-26",
+    "name": "Día de la Educación Técnico-Profesional",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-28",
+    "name": "Día del Agrónomo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-31",
+    "name": "Día de la Matrona y el Matrón",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-04",
+    "name": "Día Nacional del Vino",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-07",
+    "name": "Día Nacional de la Concientización de la Distrofia Muscular de Duchenne",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-12",
+    "name": "Día del Contador",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-17",
+    "name": "Día Nacional de la Cueca",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-17",
+    "name": "Día del Huaso y de la Chilenidad",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-27",
+    "name": "Día del Odontólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-02",
+    "name": "Día del Tecnólogo Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-04",
+    "name": "Día de la Música y de los Músicos Chilenos",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-06",
+    "name": "Día Nacional del Trabajador Ferroviario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-07",
+    "name": "Día del Médico Veterinario",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-16",
+    "name": "Día del Profesor",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-28",
+    "name": "Día del Funcionario Municipal",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-06",
+    "name": "Día de la Antártica Chilena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-08",
+    "name": "Día Nacional de las Áreas Protegidas",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 11,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота ноября"
+    }
+  },
+  {
+    "date": "2036-11-11",
+    "name": "Día del Trabajador Social",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-22",
+    "name": "Día de la Educación Parvularia",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-29",
+    "name": "Día del Cine Chileno",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-01",
+    "name": "Día del Químico Farmacéutico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-03",
+    "name": "Día del Médico",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-09",
+    "name": "Día del Psicólogo",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-24",
+    "name": "Nochebuena",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-28",
+    "name": "Día de los Santos Inocentes",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  }
+]
