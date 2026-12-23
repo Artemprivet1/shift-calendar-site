@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T19:51:47Z",
+  "updatedAt": "2026-12-23T20:17:46Z",
   "totalCountries": 197,
-  "totalHolidays": 26848,
+  "totalHolidays": 27579,
   "i18nLanguages": [
     "ar",
     "be",
@@ -1008,8 +1008,8 @@
     },
     "ZA": {
       "file": "ZA.json",
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "holidayCount": 0
+      "sha256": "0fba3109a93418647c10fb424dc4ed58f0b5dba9314053d6b92277663962283f",
+      "holidayCount": 731
     },
     "ZM": {
       "file": "ZM.json",
