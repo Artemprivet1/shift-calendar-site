@@ -24,16 +24,16 @@
     "isReligious": false
   },
   {
-    "date": "2025-01-17",
-    "name": "防災とボランティアの日",
+    "date": "2025-01-15",
+    "name": "小正月",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-01-26",
-    "name": "国際税関デー",
+    "date": "2025-01-17",
+    "name": "防災とボランティアの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -57,7 +57,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Начало весны по 24 солнечным сезонам (3 февраля в 2025/2029/2033, иначе 4 февраля)"
+      "description": "Начало весны по 24 солнечным сезонам (3 февр. в 2025/2029/2033, иначе 4 февр.)"
     }
   },
   {
@@ -69,20 +69,28 @@
     "isReligious": false
   },
   {
-    "date": "2025-02-11",
-    "name": "セーファーインターネットデー",
+    "date": "2025-02-21",
+    "name": "日刊新聞創刊の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-22",
+    "name": "弁護士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-02-22",
+    "name": "行政書士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2025-02-23",
@@ -125,16 +133,21 @@
     "isReligious": false
   },
   {
-    "date": "2025-03-22",
-    "name": "放送記念日",
+    "date": "2025-03-17",
+    "name": "春のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до весеннего равноденствия (春分の日)"
+    }
   },
   {
-    "date": "2025-03-23",
-    "name": "世界気象デー",
+    "date": "2025-03-22",
+    "name": "放送記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -149,8 +162,40 @@
     "isReligious": false
   },
   {
+    "date": "2025-04-01",
+    "name": "エイプリルフール",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-04-07",
-    "name": "世界保健デー",
+    "name": "農林水産省創立記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-09",
+    "name": "保育の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-10",
+    "name": "女性の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-04-13",
+    "name": "水産デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -173,14 +218,6 @@
     "isReligious": false
   },
   {
-    "date": "2025-04-22",
-    "name": "アースデー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-04-23",
     "name": "子ども読書の日",
     "isPublic": false,
@@ -189,8 +226,21 @@
     "isReligious": false
   },
   {
-    "date": "2025-05-03",
-    "name": "世界報道自由デー",
+    "date": "2025-05-01",
+    "name": "八十八夜",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
+    }
+  },
+  {
+    "date": "2025-05-10",
+    "name": "愛鳥週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -213,14 +263,6 @@
     "isReligious": false
   },
   {
-    "date": "2025-05-15",
-    "name": "国際家族デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-05-18",
     "name": "国際博物館の日",
     "isPublic": false,
@@ -229,8 +271,48 @@
     "isReligious": false
   },
   {
+    "date": "2025-05-20",
+    "name": "森林の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-20",
+    "name": "港記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-30",
+    "name": "消費者デー",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-01",
+    "name": "写真の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-06-01",
     "name": "気象記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-01",
+    "name": "水道週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -278,6 +360,14 @@
   },
   {
     "date": "2025-06-15",
+    "name": "信用金庫の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-15",
     "name": "父の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -301,8 +391,130 @@
     "isReligious": false
   },
   {
+    "date": "2025-06-25",
+    "name": "船員の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-28",
+    "name": "貿易記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-01",
+    "name": "半夏生",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "100° солнечной долготы (ориентир завершения посадки риса)"
+    }
+  },
+  {
     "date": "2025-07-01",
     "name": "国民安全の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-01",
+    "name": "建築士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-01",
+    "name": "弁理士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-06",
+    "name": "公認会計士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-16",
+    "name": "国土交通Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-17",
+    "name": "理学療法の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-19",
+    "name": "土用の丑の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
+  },
+  {
+    "date": "2025-07-20",
+    "name": "中小企業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-07-31",
+    "name": "土地家屋調査士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-03",
+    "name": "司法書士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-04",
+    "name": "栄養の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-05",
+    "name": "タクシーの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -325,8 +537,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-08-12",
-    "name": "国際青少年デー",
+    "date": "2025-08-13",
+    "name": "お盆（迎え火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -339,6 +551,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2025-08-16",
+    "name": "お盆（送り火）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-08-31",
+    "name": "二百十日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "210-й день от 立春 (традиционная дата начала сезона тайфунов)"
+    }
   },
   {
     "date": "2025-09-01",
@@ -365,6 +598,14 @@
     "isReligious": false
   },
   {
+    "date": "2025-09-10",
+    "name": "下水道の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-09-12",
     "name": "宇宙の日",
     "isPublic": false,
@@ -373,19 +614,32 @@
     "isReligious": false
   },
   {
-    "date": "2025-09-13",
-    "name": "世界救急法デー",
+    "date": "2025-09-20",
+    "name": "バスの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-20",
+    "name": "動物愛護週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-20",
+    "name": "秋のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "За 3 дня до осеннего равноденствия (秋分の日)"
     }
   },
   {
@@ -397,32 +651,24 @@
     "isReligious": false
   },
   {
-    "date": "2025-09-21",
-    "name": "国際平和デー",
+    "date": "2025-09-23",
+    "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-09-25",
-    "name": "世界薬剤師デー",
+    "date": "2025-09-29",
+    "name": "クリーニングの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-09-27",
-    "name": "世界観光の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-10-01",
-    "name": "国際音楽の日",
+    "date": "2025-09-30",
+    "name": "交通事故死ゼロを目指す日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -438,6 +684,22 @@
   },
   {
     "date": "2025-10-05",
+    "name": "デジタルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье октября (Digital Agency)"
+    }
+  },
+  {
+    "date": "2025-10-05",
     "name": "世界教師デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -445,16 +707,21 @@
     "isReligious": false
   },
   {
-    "date": "2025-10-09",
-    "name": "世界郵便デー",
+    "date": "2025-10-06",
+    "name": "中秋の名月（十五夜）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15-й день 8-го лунного месяца (любование осенней луной, по NAOJ)"
+    }
   },
   {
-    "date": "2025-10-10",
-    "name": "世界メンタルヘルスデー",
+    "date": "2025-10-09",
+    "name": "トラックの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -469,8 +736,16 @@
     "isReligious": false
   },
   {
-    "date": "2025-10-16",
-    "name": "世界食料デー",
+    "date": "2025-10-15",
+    "name": "新聞の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-18",
+    "name": "木造住宅の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -493,14 +768,6 @@
     "isReligious": false
   },
   {
-    "date": "2025-10-24",
-    "name": "国連デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-10-26",
     "name": "原子力の日",
     "isPublic": false,
@@ -511,6 +778,22 @@
   {
     "date": "2025-10-27",
     "name": "文字・活字文化の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-27",
+    "name": "読書の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-10-31",
+    "name": "ガス記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -533,6 +816,22 @@
     "isReligious": false
   },
   {
+    "date": "2025-11-01",
+    "name": "計量記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-02",
+    "name": "都市農業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-11-09",
     "name": "119番の日",
     "isPublic": false,
@@ -541,32 +840,56 @@
     "isReligious": false
   },
   {
-    "date": "2025-11-16",
-    "name": "道路交通事故犠牲者を追悼する世界の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2025-11-19",
-    "name": "国際男性デー",
+    "date": "2025-11-11",
+    "name": "介護の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2025-11-25",
-    "name": "女性に対する暴力撤廃の国際デー",
+    "date": "2025-11-11",
+    "name": "臨床検査の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-15",
+    "name": "きものの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-18",
+    "name": "土木の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-19",
+    "name": "農協記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-20",
+    "name": "ホテルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-11-28",
+    "name": "税関記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -581,6 +904,22 @@
     "isReligious": false
   },
   {
+    "date": "2025-12-01",
+    "name": "映画の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-12-02",
+    "name": "社会保険労務士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-12-03",
     "name": "国際障害者デー",
     "isPublic": false,
@@ -589,8 +928,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-12-05",
-    "name": "国際ボランティア・デー",
+    "date": "2025-12-08",
+    "name": "有機農業の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -629,16 +968,16 @@
     "isReligious": false
   },
   {
-    "date": "2026-01-17",
-    "name": "防災とボランティアの日",
+    "date": "2026-01-15",
+    "name": "小正月",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2026-01-26",
-    "name": "国際税関デー",
+    "date": "2026-01-17",
+    "name": "防災とボランティアの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -662,7 +1001,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Начало весны по 24 солнечным сезонам (3 февраля в 2025/2029/2033, иначе 4 февраля)"
+      "description": "Начало весны по 24 солнечным сезонам (3 февр. в 2025/2029/2033, иначе 4 февр.)"
     }
   },
   {
@@ -674,20 +1013,28 @@
     "isReligious": false
   },
   {
-    "date": "2026-02-10",
-    "name": "セーファーインターネットデー",
+    "date": "2026-02-21",
+    "name": "日刊新聞創刊の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-22",
+    "name": "弁護士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-02-22",
+    "name": "行政書士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2026-02-23",
@@ -730,16 +1077,21 @@
     "isReligious": false
   },
   {
-    "date": "2026-03-22",
-    "name": "放送記念日",
+    "date": "2026-03-17",
+    "name": "春のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до весеннего равноденствия (春分の日)"
+    }
   },
   {
-    "date": "2026-03-23",
-    "name": "世界気象デー",
+    "date": "2026-03-22",
+    "name": "放送記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -754,8 +1106,40 @@
     "isReligious": false
   },
   {
+    "date": "2026-04-01",
+    "name": "エイプリルフール",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-04-07",
-    "name": "世界保健デー",
+    "name": "農林水産省創立記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-09",
+    "name": "保育の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-10",
+    "name": "女性の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-04-13",
+    "name": "水産デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -778,14 +1162,6 @@
     "isReligious": false
   },
   {
-    "date": "2026-04-22",
-    "name": "アースデー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-04-23",
     "name": "子ども読書の日",
     "isPublic": false,
@@ -794,8 +1170,21 @@
     "isReligious": false
   },
   {
-    "date": "2026-05-03",
-    "name": "世界報道自由デー",
+    "date": "2026-05-02",
+    "name": "八十八夜",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
+    }
+  },
+  {
+    "date": "2026-05-10",
+    "name": "愛鳥週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -818,14 +1207,6 @@
     "isReligious": false
   },
   {
-    "date": "2026-05-15",
-    "name": "国際家族デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-05-18",
     "name": "国際博物館の日",
     "isPublic": false,
@@ -834,8 +1215,48 @@
     "isReligious": false
   },
   {
+    "date": "2026-05-20",
+    "name": "森林の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-20",
+    "name": "港記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-30",
+    "name": "消費者デー",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-01",
+    "name": "写真の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-06-01",
     "name": "気象記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-01",
+    "name": "水道週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -882,6 +1303,14 @@
     "isReligious": false
   },
   {
+    "date": "2026-06-15",
+    "name": "信用金庫の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-06-21",
     "name": "父の日",
     "isPublic": false,
@@ -906,8 +1335,130 @@
     "isReligious": false
   },
   {
+    "date": "2026-06-25",
+    "name": "船員の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-28",
+    "name": "貿易記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-07-01",
     "name": "国民安全の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-01",
+    "name": "建築士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-01",
+    "name": "弁理士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-02",
+    "name": "半夏生",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "100° солнечной долготы (ориентир завершения посадки риса)"
+    }
+  },
+  {
+    "date": "2026-07-06",
+    "name": "公認会計士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-16",
+    "name": "国土交通Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-17",
+    "name": "理学療法の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-20",
+    "name": "中小企業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-07-26",
+    "name": "土用の丑の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
+  },
+  {
+    "date": "2026-07-31",
+    "name": "土地家屋調査士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-03",
+    "name": "司法書士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-04",
+    "name": "栄養の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-08-05",
+    "name": "タクシーの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -930,8 +1481,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-08-12",
-    "name": "国際青少年デー",
+    "date": "2026-08-13",
+    "name": "お盆（迎え火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -944,6 +1495,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2026-08-16",
+    "name": "お盆（送り火）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-01",
+    "name": "二百十日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "210-й день от 立春 (традиционная дата начала сезона тайфунов)"
+    }
   },
   {
     "date": "2026-09-01",
@@ -970,20 +1542,12 @@
     "isReligious": false
   },
   {
-    "date": "2026-09-12",
-    "name": "世界救急法デー",
+    "date": "2026-09-10",
+    "name": "下水道の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
   },
   {
     "date": "2026-09-12",
@@ -995,6 +1559,35 @@
   },
   {
     "date": "2026-09-20",
+    "name": "バスの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-20",
+    "name": "動物愛護週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-20",
+    "name": "秋のお彼岸（彼岸入り）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до осеннего равноденствия (秋分の日)"
+    }
+  },
+  {
+    "date": "2026-09-20",
     "name": "空の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -1002,8 +1595,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-09-21",
-    "name": "国際平和デー",
+    "date": "2026-09-23",
+    "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1011,23 +1604,28 @@
   },
   {
     "date": "2026-09-25",
-    "name": "世界薬剤師デー",
+    "name": "中秋の名月（十五夜）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15-й день 8-го лунного месяца (любование осенней луной, по NAOJ)"
+    }
+  },
+  {
+    "date": "2026-09-29",
+    "name": "クリーニングの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2026-09-27",
-    "name": "世界観光の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-10-01",
-    "name": "国際音楽の日",
+    "date": "2026-09-30",
+    "name": "交通事故死ゼロを目指す日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1042,6 +1640,22 @@
     "isReligious": false
   },
   {
+    "date": "2026-10-04",
+    "name": "デジタルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье октября (Digital Agency)"
+    }
+  },
+  {
     "date": "2026-10-05",
     "name": "世界教師デー",
     "isPublic": false,
@@ -1051,15 +1665,7 @@
   },
   {
     "date": "2026-10-09",
-    "name": "世界郵便デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-10-10",
-    "name": "世界メンタルヘルスデー",
+    "name": "トラックの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1074,8 +1680,16 @@
     "isReligious": false
   },
   {
-    "date": "2026-10-16",
-    "name": "世界食料デー",
+    "date": "2026-10-15",
+    "name": "新聞の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-18",
+    "name": "木造住宅の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1098,14 +1712,6 @@
     "isReligious": false
   },
   {
-    "date": "2026-10-24",
-    "name": "国連デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-10-26",
     "name": "原子力の日",
     "isPublic": false,
@@ -1116,6 +1722,22 @@
   {
     "date": "2026-10-27",
     "name": "文字・活字文化の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-27",
+    "name": "読書の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-10-31",
+    "name": "ガス記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1138,6 +1760,22 @@
     "isReligious": false
   },
   {
+    "date": "2026-11-01",
+    "name": "計量記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-02",
+    "name": "都市農業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-11-09",
     "name": "119番の日",
     "isPublic": false,
@@ -1146,32 +1784,56 @@
     "isReligious": false
   },
   {
-    "date": "2026-11-15",
-    "name": "道路交通事故犠牲者を追悼する世界の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2026-11-19",
-    "name": "国際男性デー",
+    "date": "2026-11-11",
+    "name": "介護の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2026-11-25",
-    "name": "女性に対する暴力撤廃の国際デー",
+    "date": "2026-11-11",
+    "name": "臨床検査の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-15",
+    "name": "きものの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-18",
+    "name": "土木の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-19",
+    "name": "農協記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-20",
+    "name": "ホテルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-11-28",
+    "name": "税関記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1186,6 +1848,22 @@
     "isReligious": false
   },
   {
+    "date": "2026-12-01",
+    "name": "映画の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-12-02",
+    "name": "社会保険労務士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2026-12-03",
     "name": "国際障害者デー",
     "isPublic": false,
@@ -1194,8 +1872,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-12-05",
-    "name": "国際ボランティア・デー",
+    "date": "2026-12-08",
+    "name": "有機農業の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1234,16 +1912,16 @@
     "isReligious": false
   },
   {
-    "date": "2027-01-17",
-    "name": "防災とボランティアの日",
+    "date": "2027-01-15",
+    "name": "小正月",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2027-01-26",
-    "name": "国際税関デー",
+    "date": "2027-01-17",
+    "name": "防災とボランティアの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1267,7 +1945,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Начало весны по 24 солнечным сезонам (3 февраля в 2025/2029/2033, иначе 4 февраля)"
+      "description": "Начало весны по 24 солнечным сезонам (3 февр. в 2025/2029/2033, иначе 4 февр.)"
     }
   },
   {
@@ -1279,20 +1957,28 @@
     "isReligious": false
   },
   {
-    "date": "2027-02-09",
-    "name": "セーファーインターネットデー",
+    "date": "2027-02-21",
+    "name": "日刊新聞創刊の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-22",
+    "name": "弁護士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-02-22",
+    "name": "行政書士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2027-02-23",
@@ -1335,16 +2021,21 @@
     "isReligious": false
   },
   {
-    "date": "2027-03-22",
-    "name": "放送記念日",
+    "date": "2027-03-18",
+    "name": "春のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до весеннего равноденствия (春分の日)"
+    }
   },
   {
-    "date": "2027-03-23",
-    "name": "世界気象デー",
+    "date": "2027-03-22",
+    "name": "放送記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1359,8 +2050,40 @@
     "isReligious": false
   },
   {
+    "date": "2027-04-01",
+    "name": "エイプリルフール",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-04-07",
-    "name": "世界保健デー",
+    "name": "農林水産省創立記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-09",
+    "name": "保育の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-10",
+    "name": "女性の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-04-13",
+    "name": "水産デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1383,14 +2106,6 @@
     "isReligious": false
   },
   {
-    "date": "2027-04-22",
-    "name": "アースデー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-04-23",
     "name": "子ども読書の日",
     "isPublic": false,
@@ -1399,8 +2114,21 @@
     "isReligious": false
   },
   {
-    "date": "2027-05-03",
-    "name": "世界報道自由デー",
+    "date": "2027-05-02",
+    "name": "八十八夜",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
+    }
+  },
+  {
+    "date": "2027-05-10",
+    "name": "愛鳥週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1423,14 +2151,6 @@
     "isReligious": false
   },
   {
-    "date": "2027-05-15",
-    "name": "国際家族デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-05-18",
     "name": "国際博物館の日",
     "isPublic": false,
@@ -1439,8 +2159,48 @@
     "isReligious": false
   },
   {
+    "date": "2027-05-20",
+    "name": "森林の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-20",
+    "name": "港記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-30",
+    "name": "消費者デー",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-01",
+    "name": "写真の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-06-01",
     "name": "気象記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-01",
+    "name": "水道週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1487,6 +2247,14 @@
     "isReligious": false
   },
   {
+    "date": "2027-06-15",
+    "name": "信用金庫の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-06-20",
     "name": "父の日",
     "isPublic": false,
@@ -1511,8 +2279,143 @@
     "isReligious": false
   },
   {
+    "date": "2027-06-25",
+    "name": "船員の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-28",
+    "name": "貿易記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-07-01",
     "name": "国民安全の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-01",
+    "name": "建築士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-01",
+    "name": "弁理士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-02",
+    "name": "半夏生",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "100° солнечной долготы (ориентир завершения посадки риса)"
+    }
+  },
+  {
+    "date": "2027-07-06",
+    "name": "公認会計士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-16",
+    "name": "国土交通Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-17",
+    "name": "理学療法の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-20",
+    "name": "中小企業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-07-21",
+    "name": "土用の丑の日（一の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
+  },
+  {
+    "date": "2027-07-31",
+    "name": "土地家屋調査士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-02",
+    "name": "土用の丑の日（二の丑）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "День Быка летнего периода доё (традиция есть угря)"
+    }
+  },
+  {
+    "date": "2027-08-03",
+    "name": "司法書士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-04",
+    "name": "栄養の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-08-05",
+    "name": "タクシーの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1535,8 +2438,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-08-12",
-    "name": "国際青少年デー",
+    "date": "2027-08-13",
+    "name": "お盆（迎え火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1549,6 +2452,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2027-08-16",
+    "name": "お盆（送り火）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-01",
+    "name": "二百十日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "210-й день от 立春 (традиционная дата начала сезона тайфунов)"
+    }
   },
   {
     "date": "2027-09-01",
@@ -1575,20 +2499,12 @@
     "isReligious": false
   },
   {
-    "date": "2027-09-11",
-    "name": "世界救急法デー",
+    "date": "2027-09-10",
+    "name": "下水道の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
   },
   {
     "date": "2027-09-12",
@@ -1599,6 +2515,48 @@
     "isReligious": false
   },
   {
+    "date": "2027-09-15",
+    "name": "中秋の名月（十五夜）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15-й день 8-го лунного месяца (любование осенней луной, по NAOJ)"
+    }
+  },
+  {
+    "date": "2027-09-20",
+    "name": "バスの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-20",
+    "name": "動物愛護週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-20",
+    "name": "秋のお彼岸（彼岸入り）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до осеннего равноденствия (秋分の日)"
+    }
+  },
+  {
     "date": "2027-09-20",
     "name": "空の日",
     "isPublic": false,
@@ -1607,32 +2565,24 @@
     "isReligious": false
   },
   {
-    "date": "2027-09-21",
-    "name": "国際平和デー",
+    "date": "2027-09-23",
+    "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2027-09-25",
-    "name": "世界薬剤師デー",
+    "date": "2027-09-29",
+    "name": "クリーニングの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2027-09-27",
-    "name": "世界観光の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-10-01",
-    "name": "国際音楽の日",
+    "date": "2027-09-30",
+    "name": "交通事故死ゼロを目指す日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1647,6 +2597,22 @@
     "isReligious": false
   },
   {
+    "date": "2027-10-03",
+    "name": "デジタルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье октября (Digital Agency)"
+    }
+  },
+  {
     "date": "2027-10-05",
     "name": "世界教師デー",
     "isPublic": false,
@@ -1656,15 +2622,7 @@
   },
   {
     "date": "2027-10-09",
-    "name": "世界郵便デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-10-10",
-    "name": "世界メンタルヘルスデー",
+    "name": "トラックの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1679,8 +2637,16 @@
     "isReligious": false
   },
   {
-    "date": "2027-10-16",
-    "name": "世界食料デー",
+    "date": "2027-10-15",
+    "name": "新聞の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-18",
+    "name": "木造住宅の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1703,14 +2669,6 @@
     "isReligious": false
   },
   {
-    "date": "2027-10-24",
-    "name": "国連デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-10-26",
     "name": "原子力の日",
     "isPublic": false,
@@ -1721,6 +2679,22 @@
   {
     "date": "2027-10-27",
     "name": "文字・活字文化の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-27",
+    "name": "読書の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-10-31",
+    "name": "ガス記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1743,6 +2717,22 @@
     "isReligious": false
   },
   {
+    "date": "2027-11-01",
+    "name": "計量記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-02",
+    "name": "都市農業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-11-09",
     "name": "119番の日",
     "isPublic": false,
@@ -1751,32 +2741,56 @@
     "isReligious": false
   },
   {
-    "date": "2027-11-19",
-    "name": "国際男性デー",
+    "date": "2027-11-11",
+    "name": "介護の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2027-11-21",
-    "name": "道路交通事故犠牲者を追悼する世界の日",
+    "date": "2027-11-11",
+    "name": "臨床検査の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
+    "isReligious": false
   },
   {
-    "date": "2027-11-25",
-    "name": "女性に対する暴力撤廃の国際デー",
+    "date": "2027-11-15",
+    "name": "きものの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-18",
+    "name": "土木の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-19",
+    "name": "農協記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-20",
+    "name": "ホテルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-11-28",
+    "name": "税関記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1791,6 +2805,22 @@
     "isReligious": false
   },
   {
+    "date": "2027-12-01",
+    "name": "映画の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-12-02",
+    "name": "社会保険労務士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-12-03",
     "name": "国際障害者デー",
     "isPublic": false,
@@ -1799,8 +2829,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-12-05",
-    "name": "国際ボランティア・デー",
+    "date": "2027-12-08",
+    "name": "有機農業の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1839,16 +2869,16 @@
     "isReligious": false
   },
   {
-    "date": "2028-01-17",
-    "name": "防災とボランティアの日",
+    "date": "2028-01-15",
+    "name": "小正月",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2028-01-26",
-    "name": "国際税関デー",
+    "date": "2028-01-17",
+    "name": "防災とボランティアの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1872,7 +2902,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Начало весны по 24 солнечным сезонам (3 февраля в 2025/2029/2033, иначе 4 февраля)"
+      "description": "Начало весны по 24 солнечным сезонам (3 февр. в 2025/2029/2033, иначе 4 февр.)"
     }
   },
   {
@@ -1884,20 +2914,28 @@
     "isReligious": false
   },
   {
-    "date": "2028-02-08",
-    "name": "セーファーインターネットデー",
+    "date": "2028-02-21",
+    "name": "日刊新聞創刊の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-22",
+    "name": "弁護士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-02-22",
+    "name": "行政書士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2028-02-23",
@@ -1940,16 +2978,21 @@
     "isReligious": false
   },
   {
-    "date": "2028-03-22",
-    "name": "放送記念日",
+    "date": "2028-03-17",
+    "name": "春のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до весеннего равноденствия (春分の日)"
+    }
   },
   {
-    "date": "2028-03-23",
-    "name": "世界気象デー",
+    "date": "2028-03-22",
+    "name": "放送記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1964,8 +3007,40 @@
     "isReligious": false
   },
   {
+    "date": "2028-04-01",
+    "name": "エイプリルフール",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-04-07",
-    "name": "世界保健デー",
+    "name": "農林水産省創立記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-09",
+    "name": "保育の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-10",
+    "name": "女性の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-04-13",
+    "name": "水産デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1988,14 +3063,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-04-22",
-    "name": "アースデー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-04-23",
     "name": "子ども読書の日",
     "isPublic": false,
@@ -2004,8 +3071,21 @@
     "isReligious": false
   },
   {
-    "date": "2028-05-03",
-    "name": "世界報道自由デー",
+    "date": "2028-05-01",
+    "name": "八十八夜",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
+    }
+  },
+  {
+    "date": "2028-05-10",
+    "name": "愛鳥週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2028,14 +3108,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-05-15",
-    "name": "国際家族デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-05-18",
     "name": "国際博物館の日",
     "isPublic": false,
@@ -2044,8 +3116,48 @@
     "isReligious": false
   },
   {
+    "date": "2028-05-20",
+    "name": "森林の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-20",
+    "name": "港記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-30",
+    "name": "消費者デー",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-01",
+    "name": "写真の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-06-01",
     "name": "気象記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-01",
+    "name": "水道週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2092,6 +3204,14 @@
     "isReligious": false
   },
   {
+    "date": "2028-06-15",
+    "name": "信用金庫の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-06-18",
     "name": "父の日",
     "isPublic": false,
@@ -2116,8 +3236,104 @@
     "isReligious": false
   },
   {
+    "date": "2028-06-25",
+    "name": "船員の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-28",
+    "name": "貿易記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-07-01",
     "name": "国民安全の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-01",
+    "name": "建築士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-01",
+    "name": "弁理士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-06",
+    "name": "公認会計士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-16",
+    "name": "国土交通Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-17",
+    "name": "理学療法の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-20",
+    "name": "中小企業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-07-31",
+    "name": "土地家屋調査士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-03",
+    "name": "司法書士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-04",
+    "name": "栄養の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-08-05",
+    "name": "タクシーの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2140,8 +3356,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-08-12",
-    "name": "国際青少年デー",
+    "date": "2028-08-13",
+    "name": "お盆（迎え火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2156,28 +3372,33 @@
     "isReligious": false
   },
   {
-    "date": "2028-09-01",
-    "name": "防災の日",
+    "date": "2028-08-16",
+    "name": "お盆（送り火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2028-09-09",
-    "name": "世界救急法デー",
+    "date": "2028-08-31",
+    "name": "二百十日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "210-й день от 立春 (традиционная дата начала сезона тайфунов)"
     }
+  },
+  {
+    "date": "2028-09-01",
+    "name": "防災の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2028-09-09",
@@ -2196,8 +3417,45 @@
     "isReligious": false
   },
   {
+    "date": "2028-09-10",
+    "name": "下水道の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-09-12",
     "name": "宇宙の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-19",
+    "name": "秋のお彼岸（彼岸入り）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до осеннего равноденствия (秋分の日)"
+    }
+  },
+  {
+    "date": "2028-09-20",
+    "name": "バスの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-20",
+    "name": "動物愛護週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2212,24 +3470,24 @@
     "isReligious": false
   },
   {
-    "date": "2028-09-21",
-    "name": "国際平和デー",
+    "date": "2028-09-23",
+    "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2028-09-25",
-    "name": "世界薬剤師デー",
+    "date": "2028-09-29",
+    "name": "クリーニングの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2028-09-27",
-    "name": "世界観光の日",
+    "date": "2028-09-30",
+    "name": "交通事故死ゼロを目指す日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2237,11 +3495,19 @@
   },
   {
     "date": "2028-10-01",
-    "name": "国際音楽の日",
+    "name": "デジタルの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье октября (Digital Agency)"
+    }
   },
   {
     "date": "2028-10-01",
@@ -2250,6 +3516,19 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2028-10-03",
+    "name": "中秋の名月（十五夜）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15-й день 8-го лунного месяца (любование осенней луной, по NAOJ)"
+    }
   },
   {
     "date": "2028-10-05",
@@ -2261,15 +3540,7 @@
   },
   {
     "date": "2028-10-09",
-    "name": "世界郵便デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-10-10",
-    "name": "世界メンタルヘルスデー",
+    "name": "トラックの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2284,8 +3555,16 @@
     "isReligious": false
   },
   {
-    "date": "2028-10-16",
-    "name": "世界食料デー",
+    "date": "2028-10-15",
+    "name": "新聞の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-18",
+    "name": "木造住宅の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2308,14 +3587,6 @@
     "isReligious": false
   },
   {
-    "date": "2028-10-24",
-    "name": "国連デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-10-26",
     "name": "原子力の日",
     "isPublic": false,
@@ -2326,6 +3597,22 @@
   {
     "date": "2028-10-27",
     "name": "文字・活字文化の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-27",
+    "name": "読書の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-10-31",
+    "name": "ガス記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2348,6 +3635,22 @@
     "isReligious": false
   },
   {
+    "date": "2028-11-01",
+    "name": "計量記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-02",
+    "name": "都市農業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-11-09",
     "name": "119番の日",
     "isPublic": false,
@@ -2356,8 +3659,32 @@
     "isReligious": false
   },
   {
-    "date": "2028-11-19",
-    "name": "国際男性デー",
+    "date": "2028-11-11",
+    "name": "介護の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-11",
+    "name": "臨床検査の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-15",
+    "name": "きものの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-18",
+    "name": "土木の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2365,23 +3692,23 @@
   },
   {
     "date": "2028-11-19",
-    "name": "道路交通事故犠牲者を追悼する世界の日",
+    "name": "農協記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
+    "isReligious": false
   },
   {
-    "date": "2028-11-25",
-    "name": "女性に対する暴力撤廃の国際デー",
+    "date": "2028-11-20",
+    "name": "ホテルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-11-28",
+    "name": "税関記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2396,6 +3723,22 @@
     "isReligious": false
   },
   {
+    "date": "2028-12-01",
+    "name": "映画の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-12-02",
+    "name": "社会保険労務士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-12-03",
     "name": "国際障害者デー",
     "isPublic": false,
@@ -2404,8 +3747,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-12-05",
-    "name": "国際ボランティア・デー",
+    "date": "2028-12-08",
+    "name": "有機農業の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2444,16 +3787,16 @@
     "isReligious": false
   },
   {
-    "date": "2029-01-17",
-    "name": "防災とボランティアの日",
+    "date": "2029-01-15",
+    "name": "小正月",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2029-01-26",
-    "name": "国際税関デー",
+    "date": "2029-01-17",
+    "name": "防災とボランティアの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2477,7 +3820,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Начало весны по 24 солнечным сезонам (3 февраля в 2025/2029/2033, иначе 4 февраля)"
+      "description": "Начало весны по 24 солнечным сезонам (3 февр. в 2025/2029/2033, иначе 4 февр.)"
     }
   },
   {
@@ -2497,20 +3840,28 @@
     "isReligious": false
   },
   {
-    "date": "2029-02-13",
-    "name": "セーファーインターネットデー",
+    "date": "2029-02-21",
+    "name": "日刊新聞創刊の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-22",
+    "name": "弁護士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-02-22",
+    "name": "行政書士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2029-02-23",
@@ -2553,16 +3904,21 @@
     "isReligious": false
   },
   {
-    "date": "2029-03-22",
-    "name": "放送記念日",
+    "date": "2029-03-17",
+    "name": "春のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до весеннего равноденствия (春分の日)"
+    }
   },
   {
-    "date": "2029-03-23",
-    "name": "世界気象デー",
+    "date": "2029-03-22",
+    "name": "放送記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2577,8 +3933,40 @@
     "isReligious": false
   },
   {
+    "date": "2029-04-01",
+    "name": "エイプリルフール",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-04-07",
-    "name": "世界保健デー",
+    "name": "農林水産省創立記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-09",
+    "name": "保育の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-10",
+    "name": "女性の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-04-13",
+    "name": "水産デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2601,14 +3989,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-04-22",
-    "name": "アースデー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-04-23",
     "name": "子ども読書の日",
     "isPublic": false,
@@ -2625,8 +4005,21 @@
     "isReligious": false
   },
   {
-    "date": "2029-05-03",
-    "name": "世界報道自由デー",
+    "date": "2029-05-01",
+    "name": "八十八夜",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
+    }
+  },
+  {
+    "date": "2029-05-10",
+    "name": "愛鳥週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2649,14 +4042,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-05-15",
-    "name": "国際家族デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-05-18",
     "name": "国際博物館の日",
     "isPublic": false,
@@ -2665,8 +4050,48 @@
     "isReligious": false
   },
   {
+    "date": "2029-05-20",
+    "name": "森林の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-20",
+    "name": "港記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-30",
+    "name": "消費者デー",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-01",
+    "name": "写真の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-06-01",
     "name": "気象記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-01",
+    "name": "水道週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2713,6 +4138,14 @@
     "isReligious": false
   },
   {
+    "date": "2029-06-15",
+    "name": "信用金庫の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-06-17",
     "name": "父の日",
     "isPublic": false,
@@ -2737,8 +4170,104 @@
     "isReligious": false
   },
   {
+    "date": "2029-06-25",
+    "name": "船員の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-06-28",
+    "name": "貿易記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-07-01",
     "name": "国民安全の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-01",
+    "name": "建築士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-01",
+    "name": "弁理士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-06",
+    "name": "公認会計士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-16",
+    "name": "国土交通Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-17",
+    "name": "理学療法の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-20",
+    "name": "中小企業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-07-31",
+    "name": "土地家屋調査士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-03",
+    "name": "司法書士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-04",
+    "name": "栄養の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-08-05",
+    "name": "タクシーの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2761,8 +4290,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-08-12",
-    "name": "国際青少年デー",
+    "date": "2029-08-13",
+    "name": "お盆（迎え火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2777,28 +4306,33 @@
     "isReligious": false
   },
   {
-    "date": "2029-09-01",
-    "name": "防災の日",
+    "date": "2029-08-16",
+    "name": "お盆（送り火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2029-09-08",
-    "name": "世界救急法デー",
+    "date": "2029-08-31",
+    "name": "二百十日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "210-й день от 立春 (традиционная дата начала сезона тайфунов)"
     }
+  },
+  {
+    "date": "2029-09-01",
+    "name": "防災の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2029-09-09",
@@ -2817,12 +4351,49 @@
     "isReligious": false
   },
   {
+    "date": "2029-09-10",
+    "name": "下水道の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-09-12",
     "name": "宇宙の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2029-09-20",
+    "name": "バスの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-20",
+    "name": "動物愛護週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-20",
+    "name": "秋のお彼岸（彼岸入り）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до осеннего равноденствия (秋分の日)"
+    }
   },
   {
     "date": "2029-09-20",
@@ -2833,8 +4404,21 @@
     "isReligious": false
   },
   {
-    "date": "2029-09-21",
-    "name": "国際平和デー",
+    "date": "2029-09-22",
+    "name": "中秋の名月（十五夜）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15-й день 8-го лунного месяца (любование осенней луной, по NAOJ)"
+    }
+  },
+  {
+    "date": "2029-09-23",
+    "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2849,24 +4433,16 @@
     "isReligious": false
   },
   {
-    "date": "2029-09-25",
-    "name": "世界薬剤師デー",
+    "date": "2029-09-29",
+    "name": "クリーニングの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2029-09-27",
-    "name": "世界観光の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-01",
-    "name": "国際音楽の日",
+    "date": "2029-09-30",
+    "name": "交通事故死ゼロを目指す日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2889,16 +4465,24 @@
     "isReligious": false
   },
   {
-    "date": "2029-10-09",
-    "name": "世界郵便デー",
+    "date": "2029-10-07",
+    "name": "デジタルの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье октября (Digital Agency)"
+    }
   },
   {
-    "date": "2029-10-10",
-    "name": "世界メンタルヘルスデー",
+    "date": "2029-10-09",
+    "name": "トラックの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2913,8 +4497,16 @@
     "isReligious": false
   },
   {
-    "date": "2029-10-16",
-    "name": "世界食料デー",
+    "date": "2029-10-15",
+    "name": "新聞の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-18",
+    "name": "木造住宅の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2937,14 +4529,6 @@
     "isReligious": false
   },
   {
-    "date": "2029-10-24",
-    "name": "国連デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-10-26",
     "name": "原子力の日",
     "isPublic": false,
@@ -2955,6 +4539,22 @@
   {
     "date": "2029-10-27",
     "name": "文字・活字文化の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-27",
+    "name": "読書の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-10-31",
+    "name": "ガス記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2977,6 +4577,22 @@
     "isReligious": false
   },
   {
+    "date": "2029-11-01",
+    "name": "計量記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-02",
+    "name": "都市農業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-11-09",
     "name": "119番の日",
     "isPublic": false,
@@ -2985,32 +4601,56 @@
     "isReligious": false
   },
   {
-    "date": "2029-11-18",
-    "name": "道路交通事故犠牲者を追悼する世界の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2029-11-19",
-    "name": "国際男性デー",
+    "date": "2029-11-11",
+    "name": "介護の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2029-11-25",
-    "name": "女性に対する暴力撤廃の国際デー",
+    "date": "2029-11-11",
+    "name": "臨床検査の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-15",
+    "name": "きものの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-18",
+    "name": "土木の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-19",
+    "name": "農協記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-20",
+    "name": "ホテルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-11-28",
+    "name": "税関記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3025,6 +4665,22 @@
     "isReligious": false
   },
   {
+    "date": "2029-12-01",
+    "name": "映画の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-12-02",
+    "name": "社会保険労務士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-12-03",
     "name": "国際障害者デー",
     "isPublic": false,
@@ -3033,8 +4689,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-12-05",
-    "name": "国際ボランティア・デー",
+    "date": "2029-12-08",
+    "name": "有機農業の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3073,16 +4729,16 @@
     "isReligious": false
   },
   {
-    "date": "2030-01-17",
-    "name": "防災とボランティアの日",
+    "date": "2030-01-15",
+    "name": "小正月",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-01-26",
-    "name": "国際税関デー",
+    "date": "2030-01-17",
+    "name": "防災とボランティアの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3106,7 +4762,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Начало весны по 24 солнечным сезонам (3 февраля в 2025/2029/2033, иначе 4 февраля)"
+      "description": "Начало весны по 24 солнечным сезонам (3 февр. в 2025/2029/2033, иначе 4 февр.)"
     }
   },
   {
@@ -3118,20 +4774,28 @@
     "isReligious": false
   },
   {
-    "date": "2030-02-12",
-    "name": "セーファーインターネットデー",
+    "date": "2030-02-21",
+    "name": "日刊新聞創刊の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-22",
+    "name": "弁護士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-02-22",
+    "name": "行政書士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2030-02-23",
@@ -3174,16 +4838,21 @@
     "isReligious": false
   },
   {
-    "date": "2030-03-22",
-    "name": "放送記念日",
+    "date": "2030-03-17",
+    "name": "春のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до весеннего равноденствия (春分の日)"
+    }
   },
   {
-    "date": "2030-03-23",
-    "name": "世界気象デー",
+    "date": "2030-03-22",
+    "name": "放送記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3198,8 +4867,40 @@
     "isReligious": false
   },
   {
+    "date": "2030-04-01",
+    "name": "エイプリルフール",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-04-07",
-    "name": "世界保健デー",
+    "name": "農林水産省創立記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-09",
+    "name": "保育の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-10",
+    "name": "女性の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-04-13",
+    "name": "水産デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3222,14 +4923,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-04-22",
-    "name": "アースデー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-04-23",
     "name": "子ども読書の日",
     "isPublic": false,
@@ -3238,18 +4931,31 @@
     "isReligious": false
   },
   {
-    "date": "2030-05-03",
-    "name": "世界報道自由デー",
+    "date": "2030-05-02",
+    "name": "八十八夜",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
+    }
   },
   {
     "date": "2030-05-06",
     "name": "振替休日",
     "isPublic": true,
     "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-10",
+    "name": "愛鳥週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
@@ -3270,14 +4976,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-05-15",
-    "name": "国際家族デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-05-18",
     "name": "国際博物館の日",
     "isPublic": false,
@@ -3286,8 +4984,48 @@
     "isReligious": false
   },
   {
+    "date": "2030-05-20",
+    "name": "森林の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-20",
+    "name": "港記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-30",
+    "name": "消費者デー",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-01",
+    "name": "写真の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-06-01",
     "name": "気象記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-01",
+    "name": "水道週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3334,6 +5072,14 @@
     "isReligious": false
   },
   {
+    "date": "2030-06-15",
+    "name": "信用金庫の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-06-16",
     "name": "父の日",
     "isPublic": false,
@@ -3358,8 +5104,104 @@
     "isReligious": false
   },
   {
+    "date": "2030-06-25",
+    "name": "船員の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-28",
+    "name": "貿易記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-07-01",
     "name": "国民安全の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-01",
+    "name": "建築士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-01",
+    "name": "弁理士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-06",
+    "name": "公認会計士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-16",
+    "name": "国土交通Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-17",
+    "name": "理学療法の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-20",
+    "name": "中小企業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-07-31",
+    "name": "土地家屋調査士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-03",
+    "name": "司法書士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-04",
+    "name": "栄養の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-08-05",
+    "name": "タクシーの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3383,17 +5225,17 @@
   },
   {
     "date": "2030-08-12",
-    "name": "国際青少年デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
+    "name": "振替休日",
+    "isPublic": true,
+    "isWorkdayTransfer": true,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-08-12",
-    "name": "振替休日",
-    "isPublic": true,
-    "isWorkdayTransfer": true,
+    "date": "2030-08-13",
+    "name": "お盆（迎え火）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
@@ -3404,6 +5246,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2030-08-16",
+    "name": "お盆（送り火）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-01",
+    "name": "二百十日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "210-й день от 立春 (традиционная дата начала сезона тайфунов)"
+    }
   },
   {
     "date": "2030-09-01",
@@ -3430,6 +5293,27 @@
     "isReligious": false
   },
   {
+    "date": "2030-09-10",
+    "name": "下水道の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-12",
+    "name": "中秋の名月（十五夜）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15-й день 8-го лунного месяца (любование осенней луной, по NAOJ)"
+    }
+  },
+  {
     "date": "2030-09-12",
     "name": "宇宙の日",
     "isPublic": false,
@@ -3438,19 +5322,32 @@
     "isReligious": false
   },
   {
-    "date": "2030-09-14",
-    "name": "世界救急法デー",
+    "date": "2030-09-20",
+    "name": "バスの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-20",
+    "name": "動物愛護週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-09-20",
+    "name": "秋のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "За 3 дня до осеннего равноденствия (秋分の日)"
     }
   },
   {
@@ -3462,32 +5359,24 @@
     "isReligious": false
   },
   {
-    "date": "2030-09-21",
-    "name": "国際平和デー",
+    "date": "2030-09-23",
+    "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-09-25",
-    "name": "世界薬剤師デー",
+    "date": "2030-09-29",
+    "name": "クリーニングの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-09-27",
-    "name": "世界観光の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-10-01",
-    "name": "国際音楽の日",
+    "date": "2030-09-30",
+    "name": "交通事故死ゼロを目指す日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3510,16 +5399,24 @@
     "isReligious": false
   },
   {
-    "date": "2030-10-09",
-    "name": "世界郵便デー",
+    "date": "2030-10-06",
+    "name": "デジタルの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье октября (Digital Agency)"
+    }
   },
   {
-    "date": "2030-10-10",
-    "name": "世界メンタルヘルスデー",
+    "date": "2030-10-09",
+    "name": "トラックの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3534,8 +5431,16 @@
     "isReligious": false
   },
   {
-    "date": "2030-10-16",
-    "name": "世界食料デー",
+    "date": "2030-10-15",
+    "name": "新聞の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-18",
+    "name": "木造住宅の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3558,14 +5463,6 @@
     "isReligious": false
   },
   {
-    "date": "2030-10-24",
-    "name": "国連デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-10-26",
     "name": "原子力の日",
     "isPublic": false,
@@ -3576,6 +5473,22 @@
   {
     "date": "2030-10-27",
     "name": "文字・活字文化の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-27",
+    "name": "読書の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-10-31",
+    "name": "ガス記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3598,6 +5511,22 @@
     "isReligious": false
   },
   {
+    "date": "2030-11-01",
+    "name": "計量記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-02",
+    "name": "都市農業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-11-04",
     "name": "振替休日",
     "isPublic": true,
@@ -3614,32 +5543,56 @@
     "isReligious": false
   },
   {
-    "date": "2030-11-17",
-    "name": "道路交通事故犠牲者を追悼する世界の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2030-11-19",
-    "name": "国際男性デー",
+    "date": "2030-11-11",
+    "name": "介護の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2030-11-25",
-    "name": "女性に対する暴力撤廃の国際デー",
+    "date": "2030-11-11",
+    "name": "臨床検査の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-15",
+    "name": "きものの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-18",
+    "name": "土木の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-19",
+    "name": "農協記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-20",
+    "name": "ホテルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-11-28",
+    "name": "税関記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3654,6 +5607,22 @@
     "isReligious": false
   },
   {
+    "date": "2030-12-01",
+    "name": "映画の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-12-02",
+    "name": "社会保険労務士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-12-03",
     "name": "国際障害者デー",
     "isPublic": false,
@@ -3662,8 +5631,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-12-05",
-    "name": "国際ボランティア・デー",
+    "date": "2030-12-08",
+    "name": "有機農業の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3702,16 +5671,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-01-17",
-    "name": "防災とボランティアの日",
+    "date": "2031-01-15",
+    "name": "小正月",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2031-01-26",
-    "name": "国際税関デー",
+    "date": "2031-01-17",
+    "name": "防災とボランティアの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3735,7 +5704,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Начало весны по 24 солнечным сезонам (3 февраля в 2025/2029/2033, иначе 4 февраля)"
+      "description": "Начало весны по 24 солнечным сезонам (3 февр. в 2025/2029/2033, иначе 4 февр.)"
     }
   },
   {
@@ -3747,20 +5716,28 @@
     "isReligious": false
   },
   {
-    "date": "2031-02-11",
-    "name": "セーファーインターネットデー",
+    "date": "2031-02-21",
+    "name": "日刊新聞創刊の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-22",
+    "name": "弁護士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-02-22",
+    "name": "行政書士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2031-02-23",
@@ -3811,16 +5788,21 @@
     "isReligious": false
   },
   {
-    "date": "2031-03-22",
-    "name": "放送記念日",
+    "date": "2031-03-18",
+    "name": "春のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до весеннего равноденствия (春分の日)"
+    }
   },
   {
-    "date": "2031-03-23",
-    "name": "世界気象デー",
+    "date": "2031-03-22",
+    "name": "放送記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3835,8 +5817,40 @@
     "isReligious": false
   },
   {
+    "date": "2031-04-01",
+    "name": "エイプリルフール",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-04-07",
-    "name": "世界保健デー",
+    "name": "農林水産省創立記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-09",
+    "name": "保育の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-10",
+    "name": "女性の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-04-13",
+    "name": "水産デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3859,14 +5873,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-04-22",
-    "name": "アースデー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-04-23",
     "name": "子ども読書の日",
     "isPublic": false,
@@ -3875,18 +5881,31 @@
     "isReligious": false
   },
   {
-    "date": "2031-05-03",
-    "name": "世界報道自由デー",
+    "date": "2031-05-02",
+    "name": "八十八夜",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
+    }
   },
   {
     "date": "2031-05-06",
     "name": "振替休日",
     "isPublic": true,
     "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-10",
+    "name": "愛鳥週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
@@ -3907,14 +5926,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-05-15",
-    "name": "国際家族デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-05-18",
     "name": "国際博物館の日",
     "isPublic": false,
@@ -3923,8 +5934,48 @@
     "isReligious": false
   },
   {
+    "date": "2031-05-20",
+    "name": "森林の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-20",
+    "name": "港記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-30",
+    "name": "消費者デー",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-01",
+    "name": "写真の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-06-01",
     "name": "気象記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-01",
+    "name": "水道週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3972,6 +6023,14 @@
   },
   {
     "date": "2031-06-15",
+    "name": "信用金庫の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-15",
     "name": "父の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -3995,8 +6054,104 @@
     "isReligious": false
   },
   {
+    "date": "2031-06-25",
+    "name": "船員の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-06-28",
+    "name": "貿易記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-07-01",
     "name": "国民安全の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-01",
+    "name": "建築士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-01",
+    "name": "弁理士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-06",
+    "name": "公認会計士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-16",
+    "name": "国土交通Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-17",
+    "name": "理学療法の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-20",
+    "name": "中小企業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-07-31",
+    "name": "土地家屋調査士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-03",
+    "name": "司法書士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-04",
+    "name": "栄養の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-08-05",
+    "name": "タクシーの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4019,8 +6174,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-08-12",
-    "name": "国際青少年デー",
+    "date": "2031-08-13",
+    "name": "お盆（迎え火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4033,6 +6188,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2031-08-16",
+    "name": "お盆（送り火）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-01",
+    "name": "二百十日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "210-й день от 立春 (традиционная дата начала сезона тайфунов)"
+    }
   },
   {
     "date": "2031-09-01",
@@ -4059,6 +6235,14 @@
     "isReligious": false
   },
   {
+    "date": "2031-09-10",
+    "name": "下水道の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-09-12",
     "name": "宇宙の日",
     "isPublic": false,
@@ -4067,19 +6251,32 @@
     "isReligious": false
   },
   {
-    "date": "2031-09-13",
-    "name": "世界救急法デー",
+    "date": "2031-09-20",
+    "name": "バスの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-20",
+    "name": "動物愛護週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-20",
+    "name": "秋のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "За 3 дня до осеннего равноденствия (秋分の日)"
     }
   },
   {
@@ -4091,24 +6288,24 @@
     "isReligious": false
   },
   {
-    "date": "2031-09-21",
-    "name": "国際平和デー",
+    "date": "2031-09-23",
+    "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2031-09-25",
-    "name": "世界薬剤師デー",
+    "date": "2031-09-29",
+    "name": "クリーニングの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2031-09-27",
-    "name": "世界観光の日",
+    "date": "2031-09-30",
+    "name": "交通事故死ゼロを目指す日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4116,11 +6313,16 @@
   },
   {
     "date": "2031-10-01",
-    "name": "国際音楽の日",
+    "name": "中秋の名月（十五夜）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15-й день 8-го лунного месяца (любование осенней луной, по NAOJ)"
+    }
   },
   {
     "date": "2031-10-01",
@@ -4132,6 +6334,22 @@
   },
   {
     "date": "2031-10-05",
+    "name": "デジタルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье октября (Digital Agency)"
+    }
+  },
+  {
+    "date": "2031-10-05",
     "name": "世界教師デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -4140,15 +6358,7 @@
   },
   {
     "date": "2031-10-09",
-    "name": "世界郵便デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-10",
-    "name": "世界メンタルヘルスデー",
+    "name": "トラックの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4163,8 +6373,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-10-16",
-    "name": "世界食料デー",
+    "date": "2031-10-15",
+    "name": "新聞の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-18",
+    "name": "木造住宅の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4187,14 +6405,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-10-24",
-    "name": "国連デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-10-26",
     "name": "原子力の日",
     "isPublic": false,
@@ -4205,6 +6415,22 @@
   {
     "date": "2031-10-27",
     "name": "文字・活字文化の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-27",
+    "name": "読書の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-10-31",
+    "name": "ガス記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4227,6 +6453,22 @@
     "isReligious": false
   },
   {
+    "date": "2031-11-01",
+    "name": "計量記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-02",
+    "name": "都市農業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-11-09",
     "name": "119番の日",
     "isPublic": false,
@@ -4235,24 +6477,48 @@
     "isReligious": false
   },
   {
-    "date": "2031-11-16",
-    "name": "道路交通事故犠牲者を追悼する世界の日",
+    "date": "2031-11-11",
+    "name": "介護の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-11",
+    "name": "臨床検査の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-15",
+    "name": "きものの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-18",
+    "name": "土木の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2031-11-19",
-    "name": "国際男性デー",
+    "name": "農協記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-11-20",
+    "name": "ホテルの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4267,8 +6533,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-11-25",
-    "name": "女性に対する暴力撤廃の国際デー",
+    "date": "2031-11-28",
+    "name": "税関記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4283,6 +6549,22 @@
     "isReligious": false
   },
   {
+    "date": "2031-12-01",
+    "name": "映画の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-12-02",
+    "name": "社会保険労務士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-12-03",
     "name": "国際障害者デー",
     "isPublic": false,
@@ -4291,8 +6573,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-12-05",
-    "name": "国際ボランティア・デー",
+    "date": "2031-12-08",
+    "name": "有機農業の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4331,16 +6613,16 @@
     "isReligious": false
   },
   {
-    "date": "2032-01-17",
-    "name": "防災とボランティアの日",
+    "date": "2032-01-15",
+    "name": "小正月",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2032-01-26",
-    "name": "国際税関デー",
+    "date": "2032-01-17",
+    "name": "防災とボランティアの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4364,7 +6646,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Начало весны по 24 солнечным сезонам (3 февраля в 2025/2029/2033, иначе 4 февраля)"
+      "description": "Начало весны по 24 солнечным сезонам (3 февр. в 2025/2029/2033, иначе 4 февр.)"
     }
   },
   {
@@ -4376,20 +6658,28 @@
     "isReligious": false
   },
   {
-    "date": "2032-02-10",
-    "name": "セーファーインターネットデー",
+    "date": "2032-02-21",
+    "name": "日刊新聞創刊の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-22",
+    "name": "弁護士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-02-22",
+    "name": "行政書士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2032-02-23",
@@ -4432,16 +6722,21 @@
     "isReligious": false
   },
   {
-    "date": "2032-03-22",
-    "name": "放送記念日",
+    "date": "2032-03-17",
+    "name": "春のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до весеннего равноденствия (春分の日)"
+    }
   },
   {
-    "date": "2032-03-23",
-    "name": "世界気象デー",
+    "date": "2032-03-22",
+    "name": "放送記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4456,8 +6751,40 @@
     "isReligious": false
   },
   {
+    "date": "2032-04-01",
+    "name": "エイプリルフール",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-04-07",
-    "name": "世界保健デー",
+    "name": "農林水産省創立記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-09",
+    "name": "保育の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-10",
+    "name": "女性の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-04-13",
+    "name": "水産デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4480,14 +6807,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-04-22",
-    "name": "アースデー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-04-23",
     "name": "子ども読書の日",
     "isPublic": false,
@@ -4496,8 +6815,21 @@
     "isReligious": false
   },
   {
-    "date": "2032-05-03",
-    "name": "世界報道自由デー",
+    "date": "2032-05-01",
+    "name": "八十八夜",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
+    }
+  },
+  {
+    "date": "2032-05-10",
+    "name": "愛鳥週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4520,14 +6852,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-05-15",
-    "name": "国際家族デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-05-18",
     "name": "国際博物館の日",
     "isPublic": false,
@@ -4536,8 +6860,48 @@
     "isReligious": false
   },
   {
+    "date": "2032-05-20",
+    "name": "森林の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-20",
+    "name": "港記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-30",
+    "name": "消費者デー",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-01",
+    "name": "写真の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-06-01",
     "name": "気象記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-01",
+    "name": "水道週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4584,6 +6948,14 @@
     "isReligious": false
   },
   {
+    "date": "2032-06-15",
+    "name": "信用金庫の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-06-20",
     "name": "父の日",
     "isPublic": false,
@@ -4608,8 +6980,104 @@
     "isReligious": false
   },
   {
+    "date": "2032-06-25",
+    "name": "船員の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-28",
+    "name": "貿易記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-07-01",
     "name": "国民安全の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-01",
+    "name": "建築士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-01",
+    "name": "弁理士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-06",
+    "name": "公認会計士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-16",
+    "name": "国土交通Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-17",
+    "name": "理学療法の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-20",
+    "name": "中小企業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-07-31",
+    "name": "土地家屋調査士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-03",
+    "name": "司法書士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-04",
+    "name": "栄養の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-05",
+    "name": "タクシーの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4632,8 +7100,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-08-12",
-    "name": "国際青少年デー",
+    "date": "2032-08-13",
+    "name": "お盆（迎え火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4646,6 +7114,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2032-08-16",
+    "name": "お盆（送り火）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-08-31",
+    "name": "二百十日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "210-й день от 立春 (традиционная дата начала сезона тайфунов)"
+    }
   },
   {
     "date": "2032-09-01",
@@ -4672,24 +7161,58 @@
     "isReligious": false
   },
   {
-    "date": "2032-09-11",
-    "name": "世界救急法デー",
+    "date": "2032-09-10",
+    "name": "下水道の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-12",
+    "name": "宇宙の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-19",
+    "name": "中秋の名月（十五夜）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "15-й день 8-го лунного месяца (любование осенней луной, по NAOJ)"
     }
   },
   {
-    "date": "2032-09-12",
-    "name": "宇宙の日",
+    "date": "2032-09-19",
+    "name": "秋のお彼岸（彼岸入り）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до осеннего равноденствия (秋分の日)"
+    }
+  },
+  {
+    "date": "2032-09-20",
+    "name": "バスの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-20",
+    "name": "動物愛護週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4712,32 +7235,24 @@
     "isReligious": false
   },
   {
-    "date": "2032-09-21",
-    "name": "国際平和デー",
+    "date": "2032-09-23",
+    "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2032-09-25",
-    "name": "世界薬剤師デー",
+    "date": "2032-09-29",
+    "name": "クリーニングの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2032-09-27",
-    "name": "世界観光の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-01",
-    "name": "国際音楽の日",
+    "date": "2032-09-30",
+    "name": "交通事故死ゼロを目指す日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4752,6 +7267,22 @@
     "isReligious": false
   },
   {
+    "date": "2032-10-03",
+    "name": "デジタルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье октября (Digital Agency)"
+    }
+  },
+  {
     "date": "2032-10-05",
     "name": "世界教師デー",
     "isPublic": false,
@@ -4761,15 +7292,7 @@
   },
   {
     "date": "2032-10-09",
-    "name": "世界郵便デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-10",
-    "name": "世界メンタルヘルスデー",
+    "name": "トラックの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4784,8 +7307,16 @@
     "isReligious": false
   },
   {
-    "date": "2032-10-16",
-    "name": "世界食料デー",
+    "date": "2032-10-15",
+    "name": "新聞の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-18",
+    "name": "木造住宅の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4808,14 +7339,6 @@
     "isReligious": false
   },
   {
-    "date": "2032-10-24",
-    "name": "国連デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-10-26",
     "name": "原子力の日",
     "isPublic": false,
@@ -4826,6 +7349,22 @@
   {
     "date": "2032-10-27",
     "name": "文字・活字文化の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-27",
+    "name": "読書の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-10-31",
+    "name": "ガス記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4848,6 +7387,22 @@
     "isReligious": false
   },
   {
+    "date": "2032-11-01",
+    "name": "計量記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-02",
+    "name": "都市農業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-11-09",
     "name": "119番の日",
     "isPublic": false,
@@ -4856,32 +7411,56 @@
     "isReligious": false
   },
   {
-    "date": "2032-11-19",
-    "name": "国際男性デー",
+    "date": "2032-11-11",
+    "name": "介護の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2032-11-21",
-    "name": "道路交通事故犠牲者を追悼する世界の日",
+    "date": "2032-11-11",
+    "name": "臨床検査の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
+    "isReligious": false
   },
   {
-    "date": "2032-11-25",
-    "name": "女性に対する暴力撤廃の国際デー",
+    "date": "2032-11-15",
+    "name": "きものの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-18",
+    "name": "土木の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-19",
+    "name": "農協記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-20",
+    "name": "ホテルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-11-28",
+    "name": "税関記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4896,6 +7475,22 @@
     "isReligious": false
   },
   {
+    "date": "2032-12-01",
+    "name": "映画の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-12-02",
+    "name": "社会保険労務士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-12-03",
     "name": "国際障害者デー",
     "isPublic": false,
@@ -4904,8 +7499,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-12-05",
-    "name": "国際ボランティア・デー",
+    "date": "2032-12-08",
+    "name": "有機農業の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4944,16 +7539,16 @@
     "isReligious": false
   },
   {
-    "date": "2033-01-17",
-    "name": "防災とボランティアの日",
+    "date": "2033-01-15",
+    "name": "小正月",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2033-01-26",
-    "name": "国際税関デー",
+    "date": "2033-01-17",
+    "name": "防災とボランティアの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4977,7 +7572,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Начало весны по 24 солнечным сезонам (3 февраля в 2025/2029/2033, иначе 4 февраля)"
+      "description": "Начало весны по 24 солнечным сезонам (3 февр. в 2025/2029/2033, иначе 4 февр.)"
     }
   },
   {
@@ -4989,20 +7584,28 @@
     "isReligious": false
   },
   {
-    "date": "2033-02-08",
-    "name": "セーファーインターネットデー",
+    "date": "2033-02-21",
+    "name": "日刊新聞創刊の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-22",
+    "name": "弁護士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-02-22",
+    "name": "行政書士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2033-02-23",
@@ -5045,6 +7648,19 @@
     "isReligious": false
   },
   {
+    "date": "2033-03-17",
+    "name": "春のお彼岸（彼岸入り）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до весеннего равноденствия (春分の日)"
+    }
+  },
+  {
     "date": "2033-03-21",
     "name": "振替休日",
     "isPublic": true,
@@ -5061,14 +7677,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-03-23",
-    "name": "世界気象デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-03-25",
     "name": "電気記念日",
     "isPublic": false,
@@ -5077,8 +7685,40 @@
     "isReligious": false
   },
   {
+    "date": "2033-04-01",
+    "name": "エイプリルフール",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-04-07",
-    "name": "世界保健デー",
+    "name": "農林水産省創立記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-09",
+    "name": "保育の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-10",
+    "name": "女性の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-04-13",
+    "name": "水産デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5101,14 +7741,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-04-22",
-    "name": "アースデー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-04-23",
     "name": "子ども読書の日",
     "isPublic": false,
@@ -5117,8 +7749,21 @@
     "isReligious": false
   },
   {
-    "date": "2033-05-03",
-    "name": "世界報道自由デー",
+    "date": "2033-05-01",
+    "name": "八十八夜",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
+    }
+  },
+  {
+    "date": "2033-05-10",
+    "name": "愛鳥週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5141,14 +7786,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-05-15",
-    "name": "国際家族デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-05-18",
     "name": "国際博物館の日",
     "isPublic": false,
@@ -5157,8 +7794,48 @@
     "isReligious": false
   },
   {
+    "date": "2033-05-20",
+    "name": "森林の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-20",
+    "name": "港記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-30",
+    "name": "消費者デー",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-01",
+    "name": "写真の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-06-01",
     "name": "気象記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-01",
+    "name": "水道週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5205,6 +7882,14 @@
     "isReligious": false
   },
   {
+    "date": "2033-06-15",
+    "name": "信用金庫の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-06-19",
     "name": "父の日",
     "isPublic": false,
@@ -5229,8 +7914,104 @@
     "isReligious": false
   },
   {
+    "date": "2033-06-25",
+    "name": "船員の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-28",
+    "name": "貿易記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-07-01",
     "name": "国民安全の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-01",
+    "name": "建築士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-01",
+    "name": "弁理士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-06",
+    "name": "公認会計士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-16",
+    "name": "国土交通Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-17",
+    "name": "理学療法の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-20",
+    "name": "中小企業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-07-31",
+    "name": "土地家屋調査士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-03",
+    "name": "司法書士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-04",
+    "name": "栄養の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-05",
+    "name": "タクシーの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5253,8 +8034,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-08-12",
-    "name": "国際青少年デー",
+    "date": "2033-08-13",
+    "name": "お盆（迎え火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5269,12 +8050,46 @@
     "isReligious": false
   },
   {
+    "date": "2033-08-16",
+    "name": "お盆（送り火）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-08-31",
+    "name": "二百十日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "210-й день от 立春 (традиционная дата начала сезона тайфунов)"
+    }
+  },
+  {
     "date": "2033-09-01",
     "name": "防災の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2033-09-08",
+    "name": "中秋の名月（十五夜）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15-й день 8-го лунного месяца (любование осенней луной, по NAOJ)"
+    }
   },
   {
     "date": "2033-09-09",
@@ -5294,19 +8109,11 @@
   },
   {
     "date": "2033-09-10",
-    "name": "世界救急法デー",
+    "name": "下水道の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
   },
   {
     "date": "2033-09-12",
@@ -5318,6 +8125,35 @@
   },
   {
     "date": "2033-09-20",
+    "name": "バスの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-20",
+    "name": "動物愛護週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-20",
+    "name": "秋のお彼岸（彼岸入り）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до осеннего равноденствия (秋分の日)"
+    }
+  },
+  {
+    "date": "2033-09-20",
     "name": "空の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -5325,32 +8161,24 @@
     "isReligious": false
   },
   {
-    "date": "2033-09-21",
-    "name": "国際平和デー",
+    "date": "2033-09-23",
+    "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2033-09-25",
-    "name": "世界薬剤師デー",
+    "date": "2033-09-29",
+    "name": "クリーニングの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2033-09-27",
-    "name": "世界観光の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-01",
-    "name": "国際音楽の日",
+    "date": "2033-09-30",
+    "name": "交通事故死ゼロを目指す日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5365,6 +8193,22 @@
     "isReligious": false
   },
   {
+    "date": "2033-10-02",
+    "name": "デジタルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье октября (Digital Agency)"
+    }
+  },
+  {
     "date": "2033-10-05",
     "name": "世界教師デー",
     "isPublic": false,
@@ -5374,15 +8218,7 @@
   },
   {
     "date": "2033-10-09",
-    "name": "世界郵便デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-10",
-    "name": "世界メンタルヘルスデー",
+    "name": "トラックの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5397,8 +8233,16 @@
     "isReligious": false
   },
   {
-    "date": "2033-10-16",
-    "name": "世界食料デー",
+    "date": "2033-10-15",
+    "name": "新聞の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-18",
+    "name": "木造住宅の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5421,14 +8265,6 @@
     "isReligious": false
   },
   {
-    "date": "2033-10-24",
-    "name": "国連デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-10-26",
     "name": "原子力の日",
     "isPublic": false,
@@ -5439,6 +8275,22 @@
   {
     "date": "2033-10-27",
     "name": "文字・活字文化の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-27",
+    "name": "読書の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-10-31",
+    "name": "ガス記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5461,6 +8313,22 @@
     "isReligious": false
   },
   {
+    "date": "2033-11-01",
+    "name": "計量記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-02",
+    "name": "都市農業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-11-09",
     "name": "119番の日",
     "isPublic": false,
@@ -5469,8 +8337,40 @@
     "isReligious": false
   },
   {
+    "date": "2033-11-11",
+    "name": "介護の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-11",
+    "name": "臨床検査の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-15",
+    "name": "きものの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-11-18",
+    "name": "土木の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-11-19",
-    "name": "国際男性デー",
+    "name": "農協記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5478,23 +8378,15 @@
   },
   {
     "date": "2033-11-20",
-    "name": "道路交通事故犠牲者を追悼する世界の日",
+    "name": "ホテルの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
+    "isReligious": false
   },
   {
-    "date": "2033-11-25",
-    "name": "女性に対する暴力撤廃の国際デー",
+    "date": "2033-11-28",
+    "name": "税関記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5509,6 +8401,22 @@
     "isReligious": false
   },
   {
+    "date": "2033-12-01",
+    "name": "映画の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-12-02",
+    "name": "社会保険労務士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-12-03",
     "name": "国際障害者デー",
     "isPublic": false,
@@ -5517,8 +8425,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-12-05",
-    "name": "国際ボランティア・デー",
+    "date": "2033-12-08",
+    "name": "有機農業の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5565,16 +8473,16 @@
     "isReligious": false
   },
   {
-    "date": "2034-01-17",
-    "name": "防災とボランティアの日",
+    "date": "2034-01-15",
+    "name": "小正月",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2034-01-26",
-    "name": "国際税関デー",
+    "date": "2034-01-17",
+    "name": "防災とボランティアの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5598,7 +8506,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Начало весны по 24 солнечным сезонам (3 февраля в 2025/2029/2033, иначе 4 февраля)"
+      "description": "Начало весны по 24 солнечным сезонам (3 февр. в 2025/2029/2033, иначе 4 февр.)"
     }
   },
   {
@@ -5610,20 +8518,28 @@
     "isReligious": false
   },
   {
-    "date": "2034-02-14",
-    "name": "セーファーインターネットデー",
+    "date": "2034-02-21",
+    "name": "日刊新聞創刊の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-22",
+    "name": "弁護士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-02-22",
+    "name": "行政書士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2034-02-23",
@@ -5666,16 +8582,21 @@
     "isReligious": false
   },
   {
-    "date": "2034-03-22",
-    "name": "放送記念日",
+    "date": "2034-03-17",
+    "name": "春のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до весеннего равноденствия (春分の日)"
+    }
   },
   {
-    "date": "2034-03-23",
-    "name": "世界気象デー",
+    "date": "2034-03-22",
+    "name": "放送記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5690,8 +8611,40 @@
     "isReligious": false
   },
   {
+    "date": "2034-04-01",
+    "name": "エイプリルフール",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-04-07",
-    "name": "世界保健デー",
+    "name": "農林水産省創立記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-09",
+    "name": "保育の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-10",
+    "name": "女性の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-04-13",
+    "name": "水産デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5714,14 +8667,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-04-22",
-    "name": "アースデー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-04-23",
     "name": "子ども読書の日",
     "isPublic": false,
@@ -5730,8 +8675,21 @@
     "isReligious": false
   },
   {
-    "date": "2034-05-03",
-    "name": "世界報道自由デー",
+    "date": "2034-05-02",
+    "name": "八十八夜",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
+    }
+  },
+  {
+    "date": "2034-05-10",
+    "name": "愛鳥週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5754,14 +8712,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-05-15",
-    "name": "国際家族デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-05-18",
     "name": "国際博物館の日",
     "isPublic": false,
@@ -5770,8 +8720,48 @@
     "isReligious": false
   },
   {
+    "date": "2034-05-20",
+    "name": "森林の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-20",
+    "name": "港記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-30",
+    "name": "消費者デー",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-01",
+    "name": "写真の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-06-01",
     "name": "気象記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-01",
+    "name": "水道週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5818,6 +8808,14 @@
     "isReligious": false
   },
   {
+    "date": "2034-06-15",
+    "name": "信用金庫の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-06-18",
     "name": "父の日",
     "isPublic": false,
@@ -5842,8 +8840,104 @@
     "isReligious": false
   },
   {
+    "date": "2034-06-25",
+    "name": "船員の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-28",
+    "name": "貿易記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-07-01",
     "name": "国民安全の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-01",
+    "name": "建築士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-01",
+    "name": "弁理士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-06",
+    "name": "公認会計士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-16",
+    "name": "国土交通Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-17",
+    "name": "理学療法の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-20",
+    "name": "中小企業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-07-31",
+    "name": "土地家屋調査士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-03",
+    "name": "司法書士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-04",
+    "name": "栄養の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-08-05",
+    "name": "タクシーの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5866,8 +8960,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-08-12",
-    "name": "国際青少年デー",
+    "date": "2034-08-13",
+    "name": "お盆（迎え火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5882,28 +8976,33 @@
     "isReligious": false
   },
   {
-    "date": "2034-09-01",
-    "name": "防災の日",
+    "date": "2034-08-16",
+    "name": "お盆（送り火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2034-09-09",
-    "name": "世界救急法デー",
+    "date": "2034-09-01",
+    "name": "二百十日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "210-й день от 立春 (традиционная дата начала сезона тайфунов)"
     }
+  },
+  {
+    "date": "2034-09-01",
+    "name": "防災の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2034-09-09",
@@ -5922,12 +9021,49 @@
     "isReligious": false
   },
   {
+    "date": "2034-09-10",
+    "name": "下水道の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-09-12",
     "name": "宇宙の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2034-09-20",
+    "name": "バスの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-20",
+    "name": "動物愛護週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-20",
+    "name": "秋のお彼岸（彼岸入り）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до осеннего равноденствия (秋分の日)"
+    }
   },
   {
     "date": "2034-09-20",
@@ -5938,16 +9074,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-09-21",
-    "name": "国際平和デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-09-25",
-    "name": "世界薬剤師デー",
+    "date": "2034-09-23",
+    "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5955,7 +9083,28 @@
   },
   {
     "date": "2034-09-27",
-    "name": "世界観光の日",
+    "name": "中秋の名月（十五夜）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15-й день 8-го лунного месяца (любование осенней луной, по NAOJ)"
+    }
+  },
+  {
+    "date": "2034-09-29",
+    "name": "クリーニングの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-30",
+    "name": "交通事故死ゼロを目指す日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5963,11 +9112,19 @@
   },
   {
     "date": "2034-10-01",
-    "name": "国際音楽の日",
+    "name": "デジタルの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье октября (Digital Agency)"
+    }
   },
   {
     "date": "2034-10-01",
@@ -5987,15 +9144,7 @@
   },
   {
     "date": "2034-10-09",
-    "name": "世界郵便デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-10-10",
-    "name": "世界メンタルヘルスデー",
+    "name": "トラックの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6010,8 +9159,16 @@
     "isReligious": false
   },
   {
-    "date": "2034-10-16",
-    "name": "世界食料デー",
+    "date": "2034-10-15",
+    "name": "新聞の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-18",
+    "name": "木造住宅の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6034,14 +9191,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-10-24",
-    "name": "国連デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-10-26",
     "name": "原子力の日",
     "isPublic": false,
@@ -6052,6 +9201,22 @@
   {
     "date": "2034-10-27",
     "name": "文字・活字文化の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-27",
+    "name": "読書の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-10-31",
+    "name": "ガス記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6074,6 +9239,22 @@
     "isReligious": false
   },
   {
+    "date": "2034-11-01",
+    "name": "計量記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-02",
+    "name": "都市農業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-11-09",
     "name": "119番の日",
     "isPublic": false,
@@ -6082,8 +9263,32 @@
     "isReligious": false
   },
   {
-    "date": "2034-11-19",
-    "name": "国際男性デー",
+    "date": "2034-11-11",
+    "name": "介護の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-11",
+    "name": "臨床検査の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-15",
+    "name": "きものの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-18",
+    "name": "土木の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6091,23 +9296,23 @@
   },
   {
     "date": "2034-11-19",
-    "name": "道路交通事故犠牲者を追悼する世界の日",
+    "name": "農協記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
+    "isReligious": false
   },
   {
-    "date": "2034-11-25",
-    "name": "女性に対する暴力撤廃の国際デー",
+    "date": "2034-11-20",
+    "name": "ホテルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-11-28",
+    "name": "税関記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6122,6 +9327,22 @@
     "isReligious": false
   },
   {
+    "date": "2034-12-01",
+    "name": "映画の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-12-02",
+    "name": "社会保険労務士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-12-03",
     "name": "国際障害者デー",
     "isPublic": false,
@@ -6130,8 +9351,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-12-05",
-    "name": "国際ボランティア・デー",
+    "date": "2034-12-08",
+    "name": "有機農業の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6170,16 +9391,16 @@
     "isReligious": false
   },
   {
-    "date": "2035-01-17",
-    "name": "防災とボランティアの日",
+    "date": "2035-01-15",
+    "name": "小正月",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2035-01-26",
-    "name": "国際税関デー",
+    "date": "2035-01-17",
+    "name": "防災とボランティアの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6203,7 +9424,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Начало весны по 24 солнечным сезонам (3 февраля в 2025/2029/2033, иначе 4 февраля)"
+      "description": "Начало весны по 24 солнечным сезонам (3 февр. в 2025/2029/2033, иначе 4 февр.)"
     }
   },
   {
@@ -6223,20 +9444,28 @@
     "isReligious": false
   },
   {
-    "date": "2035-02-13",
-    "name": "セーファーインターネットデー",
+    "date": "2035-02-21",
+    "name": "日刊新聞創刊の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-22",
+    "name": "弁護士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-02-22",
+    "name": "行政書士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2035-02-23",
@@ -6279,16 +9508,21 @@
     "isReligious": false
   },
   {
-    "date": "2035-03-22",
-    "name": "放送記念日",
+    "date": "2035-03-18",
+    "name": "春のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до весеннего равноденствия (春分の日)"
+    }
   },
   {
-    "date": "2035-03-23",
-    "name": "世界気象デー",
+    "date": "2035-03-22",
+    "name": "放送記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6303,8 +9537,40 @@
     "isReligious": false
   },
   {
+    "date": "2035-04-01",
+    "name": "エイプリルフール",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-04-07",
-    "name": "世界保健デー",
+    "name": "農林水産省創立記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-09",
+    "name": "保育の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-10",
+    "name": "女性の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-04-13",
+    "name": "水産デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6327,14 +9593,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-04-22",
-    "name": "アースデー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-04-23",
     "name": "子ども読書の日",
     "isPublic": false,
@@ -6351,8 +9609,21 @@
     "isReligious": false
   },
   {
-    "date": "2035-05-03",
-    "name": "世界報道自由デー",
+    "date": "2035-05-02",
+    "name": "八十八夜",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
+    }
+  },
+  {
+    "date": "2035-05-10",
+    "name": "愛鳥週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6375,14 +9646,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-05-15",
-    "name": "国際家族デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-05-18",
     "name": "国際博物館の日",
     "isPublic": false,
@@ -6391,8 +9654,48 @@
     "isReligious": false
   },
   {
+    "date": "2035-05-20",
+    "name": "森林の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-20",
+    "name": "港記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-30",
+    "name": "消費者デー",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-01",
+    "name": "写真の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-06-01",
     "name": "気象記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-01",
+    "name": "水道週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6439,6 +9742,14 @@
     "isReligious": false
   },
   {
+    "date": "2035-06-15",
+    "name": "信用金庫の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-06-17",
     "name": "父の日",
     "isPublic": false,
@@ -6463,8 +9774,104 @@
     "isReligious": false
   },
   {
+    "date": "2035-06-25",
+    "name": "船員の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-06-28",
+    "name": "貿易記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-07-01",
     "name": "国民安全の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-01",
+    "name": "建築士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-01",
+    "name": "弁理士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-06",
+    "name": "公認会計士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-16",
+    "name": "国土交通Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-17",
+    "name": "理学療法の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-20",
+    "name": "中小企業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-07-31",
+    "name": "土地家屋調査士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-03",
+    "name": "司法書士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-04",
+    "name": "栄養の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-08-05",
+    "name": "タクシーの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6487,8 +9894,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-08-12",
-    "name": "国際青少年デー",
+    "date": "2035-08-13",
+    "name": "お盆（迎え火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6503,28 +9910,33 @@
     "isReligious": false
   },
   {
-    "date": "2035-09-01",
-    "name": "防災の日",
+    "date": "2035-08-16",
+    "name": "お盆（送り火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2035-09-08",
-    "name": "世界救急法デー",
+    "date": "2035-09-01",
+    "name": "二百十日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "210-й день от 立春 (традиционная дата начала сезона тайфунов)"
     }
+  },
+  {
+    "date": "2035-09-01",
+    "name": "防災の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2035-09-09",
@@ -6543,12 +9955,62 @@
     "isReligious": false
   },
   {
+    "date": "2035-09-10",
+    "name": "下水道の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-09-12",
     "name": "宇宙の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2035-09-16",
+    "name": "中秋の名月（十五夜）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15-й день 8-го лунного месяца (любование осенней луной, по NAOJ)"
+    }
+  },
+  {
+    "date": "2035-09-20",
+    "name": "バスの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-20",
+    "name": "動物愛護週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-20",
+    "name": "秋のお彼岸（彼岸入り）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до осеннего равноденствия (秋分の日)"
+    }
   },
   {
     "date": "2035-09-20",
@@ -6559,8 +10021,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-09-21",
-    "name": "国際平和デー",
+    "date": "2035-09-23",
+    "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6575,24 +10037,16 @@
     "isReligious": false
   },
   {
-    "date": "2035-09-25",
-    "name": "世界薬剤師デー",
+    "date": "2035-09-29",
+    "name": "クリーニングの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2035-09-27",
-    "name": "世界観光の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-01",
-    "name": "国際音楽の日",
+    "date": "2035-09-30",
+    "name": "交通事故死ゼロを目指す日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6615,16 +10069,24 @@
     "isReligious": false
   },
   {
-    "date": "2035-10-09",
-    "name": "世界郵便デー",
+    "date": "2035-10-07",
+    "name": "デジタルの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье октября (Digital Agency)"
+    }
   },
   {
-    "date": "2035-10-10",
-    "name": "世界メンタルヘルスデー",
+    "date": "2035-10-09",
+    "name": "トラックの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6639,8 +10101,16 @@
     "isReligious": false
   },
   {
-    "date": "2035-10-16",
-    "name": "世界食料デー",
+    "date": "2035-10-15",
+    "name": "新聞の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-18",
+    "name": "木造住宅の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6663,14 +10133,6 @@
     "isReligious": false
   },
   {
-    "date": "2035-10-24",
-    "name": "国連デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-10-26",
     "name": "原子力の日",
     "isPublic": false,
@@ -6681,6 +10143,22 @@
   {
     "date": "2035-10-27",
     "name": "文字・活字文化の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-27",
+    "name": "読書の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-10-31",
+    "name": "ガス記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6703,6 +10181,22 @@
     "isReligious": false
   },
   {
+    "date": "2035-11-01",
+    "name": "計量記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-02",
+    "name": "都市農業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-11-09",
     "name": "119番の日",
     "isPublic": false,
@@ -6711,32 +10205,56 @@
     "isReligious": false
   },
   {
-    "date": "2035-11-18",
-    "name": "道路交通事故犠牲者を追悼する世界の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2035-11-19",
-    "name": "国際男性デー",
+    "date": "2035-11-11",
+    "name": "介護の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2035-11-25",
-    "name": "女性に対する暴力撤廃の国際デー",
+    "date": "2035-11-11",
+    "name": "臨床検査の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-15",
+    "name": "きものの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-18",
+    "name": "土木の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-19",
+    "name": "農協記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-20",
+    "name": "ホテルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-11-28",
+    "name": "税関記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6751,6 +10269,22 @@
     "isReligious": false
   },
   {
+    "date": "2035-12-01",
+    "name": "映画の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-12-02",
+    "name": "社会保険労務士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-12-03",
     "name": "国際障害者デー",
     "isPublic": false,
@@ -6759,8 +10293,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-12-05",
-    "name": "国際ボランティア・デー",
+    "date": "2035-12-08",
+    "name": "有機農業の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6799,16 +10333,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-01-17",
-    "name": "防災とボランティアの日",
+    "date": "2036-01-15",
+    "name": "小正月",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2036-01-26",
-    "name": "国際税関デー",
+    "date": "2036-01-17",
+    "name": "防災とボランティアの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6832,7 +10366,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Начало весны по 24 солнечным сезонам (3 февраля в 2025/2029/2033, иначе 4 февраля)"
+      "description": "Начало весны по 24 солнечным сезонам (3 февр. в 2025/2029/2033, иначе 4 февр.)"
     }
   },
   {
@@ -6844,20 +10378,28 @@
     "isReligious": false
   },
   {
-    "date": "2036-02-12",
-    "name": "セーファーインターネットデー",
+    "date": "2036-02-21",
+    "name": "日刊新聞創刊の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-22",
+    "name": "弁護士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-02-22",
+    "name": "行政書士記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2036-02-23",
@@ -6900,16 +10442,21 @@
     "isReligious": false
   },
   {
-    "date": "2036-03-22",
-    "name": "放送記念日",
+    "date": "2036-03-17",
+    "name": "春のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "За 3 дня до весеннего равноденствия (春分の日)"
+    }
   },
   {
-    "date": "2036-03-23",
-    "name": "世界気象デー",
+    "date": "2036-03-22",
+    "name": "放送記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6924,8 +10471,40 @@
     "isReligious": false
   },
   {
+    "date": "2036-04-01",
+    "name": "エイプリルフール",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-04-07",
-    "name": "世界保健デー",
+    "name": "農林水産省創立記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-09",
+    "name": "保育の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-10",
+    "name": "女性の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-04-13",
+    "name": "水産デー",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6948,14 +10527,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-04-22",
-    "name": "アースデー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-04-23",
     "name": "子ども読書の日",
     "isPublic": false,
@@ -6964,18 +10535,31 @@
     "isReligious": false
   },
   {
-    "date": "2036-05-03",
-    "name": "世界報道自由デー",
+    "date": "2036-05-01",
+    "name": "八十八夜",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "88-й день от 立春 (традиционный рубеж сельхозработ и сбора чая)"
+    }
   },
   {
     "date": "2036-05-06",
     "name": "振替休日",
     "isPublic": true,
     "isWorkdayTransfer": true,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-10",
+    "name": "愛鳥週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
@@ -6996,14 +10580,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-05-15",
-    "name": "国際家族デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-05-18",
     "name": "国際博物館の日",
     "isPublic": false,
@@ -7012,8 +10588,48 @@
     "isReligious": false
   },
   {
+    "date": "2036-05-20",
+    "name": "森林の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-20",
+    "name": "港記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-30",
+    "name": "消費者デー",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-01",
+    "name": "写真の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-06-01",
     "name": "気象記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-01",
+    "name": "水道週間（開始）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7061,6 +10677,14 @@
   },
   {
     "date": "2036-06-15",
+    "name": "信用金庫の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-15",
     "name": "父の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -7084,8 +10708,104 @@
     "isReligious": false
   },
   {
+    "date": "2036-06-25",
+    "name": "船員の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-06-28",
+    "name": "貿易記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-07-01",
     "name": "国民安全の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-01",
+    "name": "建築士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-01",
+    "name": "弁理士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-06",
+    "name": "公認会計士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-16",
+    "name": "国土交通Day",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-17",
+    "name": "理学療法の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-20",
+    "name": "中小企業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-07-31",
+    "name": "土地家屋調査士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-03",
+    "name": "司法書士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-04",
+    "name": "栄養の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-05",
+    "name": "タクシーの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7108,8 +10828,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-08-12",
-    "name": "国際青少年デー",
+    "date": "2036-08-13",
+    "name": "お盆（迎え火）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7122,6 +10842,27 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2036-08-16",
+    "name": "お盆（送り火）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-08-31",
+    "name": "二百十日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "210-й день от 立春 (традиционная дата начала сезона тайфунов)"
+    }
   },
   {
     "date": "2036-09-01",
@@ -7148,6 +10889,14 @@
     "isReligious": false
   },
   {
+    "date": "2036-09-10",
+    "name": "下水道の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-09-12",
     "name": "宇宙の日",
     "isPublic": false,
@@ -7156,20 +10905,33 @@
     "isReligious": false
   },
   {
-    "date": "2036-09-13",
-    "name": "世界救急法デー",
+    "date": "2036-09-19",
+    "name": "秋のお彼岸（彼岸入り）",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false,
     "isFloating": true,
     "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
+      "type": "complex",
+      "description": "За 3 дня до осеннего равноденствия (秋分の日)"
     }
+  },
+  {
+    "date": "2036-09-20",
+    "name": "バスの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-20",
+    "name": "動物愛護週間（開始）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2036-09-20",
@@ -7180,32 +10942,24 @@
     "isReligious": false
   },
   {
-    "date": "2036-09-21",
-    "name": "国際平和デー",
+    "date": "2036-09-23",
+    "name": "不動産の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2036-09-25",
-    "name": "世界薬剤師デー",
+    "date": "2036-09-29",
+    "name": "クリーニングの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
   },
   {
-    "date": "2036-09-27",
-    "name": "世界観光の日",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-01",
-    "name": "国際音楽の日",
+    "date": "2036-09-30",
+    "name": "交通事故死ゼロを目指す日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7220,6 +10974,35 @@
     "isReligious": false
   },
   {
+    "date": "2036-10-04",
+    "name": "中秋の名月（十五夜）",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "15-й день 8-го лунного месяца (любование осенней луной, по NAOJ)"
+    }
+  },
+  {
+    "date": "2036-10-05",
+    "name": "デジタルの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье октября (Digital Agency)"
+    }
+  },
+  {
     "date": "2036-10-05",
     "name": "世界教師デー",
     "isPublic": false,
@@ -7229,15 +11012,7 @@
   },
   {
     "date": "2036-10-09",
-    "name": "世界郵便デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-10",
-    "name": "世界メンタルヘルスデー",
+    "name": "トラックの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7252,8 +11027,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-10-16",
-    "name": "世界食料デー",
+    "date": "2036-10-15",
+    "name": "新聞の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-18",
+    "name": "木造住宅の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7276,14 +11059,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-10-24",
-    "name": "国連デー",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-10-26",
     "name": "原子力の日",
     "isPublic": false,
@@ -7294,6 +11069,22 @@
   {
     "date": "2036-10-27",
     "name": "文字・活字文化の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-27",
+    "name": "読書の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-10-31",
+    "name": "ガス記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7316,6 +11107,22 @@
     "isReligious": false
   },
   {
+    "date": "2036-11-01",
+    "name": "計量記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-02",
+    "name": "都市農業の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-11-09",
     "name": "119番の日",
     "isPublic": false,
@@ -7324,24 +11131,48 @@
     "isReligious": false
   },
   {
-    "date": "2036-11-16",
-    "name": "道路交通事故犠牲者を追悼する世界の日",
+    "date": "2036-11-11",
+    "name": "介護の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-11",
+    "name": "臨床検査の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-15",
+    "name": "きものの日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-18",
+    "name": "土木の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2036-11-19",
-    "name": "国際男性デー",
+    "name": "農協記念日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-11-20",
+    "name": "ホテルの日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7356,8 +11187,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-11-25",
-    "name": "女性に対する暴力撤廃の国際デー",
+    "date": "2036-11-28",
+    "name": "税関記念日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7372,6 +11203,22 @@
     "isReligious": false
   },
   {
+    "date": "2036-12-01",
+    "name": "映画の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-12-02",
+    "name": "社会保険労務士の日",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-12-03",
     "name": "国際障害者デー",
     "isPublic": false,
@@ -7380,8 +11227,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-12-05",
-    "name": "国際ボランティア・デー",
+    "date": "2036-12-08",
+    "name": "有機農業の日",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
