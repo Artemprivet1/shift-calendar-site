@@ -1,13 +1,5 @@
 [
   {
-    "date": "2025-01-26",
-    "name": "Internationaler Tag des Zolls",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-01-27",
     "name": "Tag des Gedenkens an die Opfer des Nationalsozialismus",
     "isPublic": false,
@@ -32,8 +24,16 @@
     "isReligious": false
   },
   {
-    "date": "2025-02-11",
-    "name": "Safer Internet Day",
+    "date": "2025-03-04",
+    "name": "Tag der Ingenieure",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-03-08",
+    "name": "Tag der offenen Töpferei",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -41,27 +41,11 @@
     "isFloating": true,
     "rule": {
       "type": "weekday",
-      "month": 2,
-      "weekday": 1,
+      "month": 3,
+      "weekday": 5,
       "occurrence": 2,
-      "description": "Второй вторник февраля"
+      "description": "Вторая суббота марта (старт выходных)"
     }
-  },
-  {
-    "date": "2025-02-21",
-    "name": "Internationaler Tag der Muttersprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-03-04",
-    "name": "Tag der Ingenieure",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2025-03-11",
@@ -72,20 +56,20 @@
     "isReligious": false
   },
   {
-    "date": "2025-03-21",
-    "name": "Internationaler Tag des Waldes",
+    "date": "2025-03-18",
+    "name": "Internationaler Tag der Sozialen Arbeit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-03-22",
-    "name": "Weltwassertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2025-04-01",
@@ -94,6 +78,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2025-04-02",
+    "name": "Tag der älteren Generation",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда апреля (Германия, с 1968 г.)"
+    }
   },
   {
     "date": "2025-04-03",
@@ -123,14 +123,6 @@
       "occurrence": 3,
       "description": "Третий четверг апреля"
     }
-  },
-  {
-    "date": "2025-04-22",
-    "name": "Tag der Erde",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2025-04-23",
@@ -165,24 +157,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-04-28",
-    "name": "Welttag für Sicherheit und Gesundheit am Arbeitsplatz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-04-30",
     "name": "Walpurgisnacht",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-05-03",
-    "name": "Internationaler Tag der Pressefreiheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -199,6 +175,14 @@
   {
     "date": "2025-05-05",
     "name": "Europatag (Europarat)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-05-05",
+    "name": "Internationaler Hebammentag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -234,6 +218,14 @@
     }
   },
   {
+    "date": "2025-05-11",
+    "name": "Eisheilige (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2025-05-12",
     "name": "Internationaler Tag der Pflegenden",
     "isPublic": false,
@@ -264,7 +256,7 @@
   },
   {
     "date": "2025-05-15",
-    "name": "Internationaler Tag der Familie",
+    "name": "Kalte Sophie (Ende der Eisheiligen)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -280,7 +272,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей переносится на +7 дней)"
+      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей +7 дней)"
     }
   },
   {
@@ -308,8 +300,16 @@
     }
   },
   {
-    "date": "2025-06-05",
-    "name": "Weltumwelttag",
+    "date": "2025-06-01",
+    "name": "Kindertag (Ostdeutschland)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-07",
+    "name": "Tag der Apotheke",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -381,6 +381,14 @@
   {
     "date": "2025-06-17",
     "name": "Jahrestag des Volksaufstandes in der DDR",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-06-17",
+    "name": "Tag der Müllabfuhr",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -466,6 +474,22 @@
     }
   },
   {
+    "date": "2025-07-06",
+    "name": "Tag des Bergmanns",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье июля"
+    }
+  },
+  {
     "date": "2025-07-20",
     "name": "Tag des Gedenkens an den Widerstand gegen den Nationalsozialismus",
     "isPublic": false,
@@ -490,32 +514,8 @@
     }
   },
   {
-    "date": "2025-08-12",
-    "name": "Internationaler Tag der Jugend",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-09-13",
     "name": "Tag der Deutschen Sprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
-    "date": "2025-09-13",
-    "name": "Tag der Ersten Hilfe",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -546,8 +546,8 @@
     }
   },
   {
-    "date": "2025-09-15",
-    "name": "Internationaler Tag der Demokratie",
+    "date": "2025-09-17",
+    "name": "Welttag der Patientensicherheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -567,6 +567,43 @@
       "weekday": 4,
       "occurrence": 3,
       "description": "Третья пятница сентября (старт выходных)"
+    }
+  },
+  {
+    "date": "2025-09-19",
+    "name": "Tag der Zivilcourage",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2025-09-20",
+    "name": "Oktoberfest (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Суббота за 15 дней до первого воскресенья октября (Мюнхен)"
+    }
+  },
+  {
+    "date": "2025-09-20",
+    "name": "Tag des Friedhofs",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота сентября (старт выходных)"
     }
   },
   {
@@ -602,48 +639,8 @@
     "isReligious": false
   },
   {
-    "date": "2025-10-01",
-    "name": "Internationaler Tag der älteren Menschen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-10-04",
-    "name": "Welttierschutztag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-10-05",
     "name": "Weltlehrertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-10-09",
-    "name": "Weltposttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-10-10",
-    "name": "Welttag für seelische Gesundheit",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-10-16",
-    "name": "Welternährungstag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -674,14 +671,6 @@
     "isReligious": false
   },
   {
-    "date": "2025-10-24",
-    "name": "Tag der Vereinten Nationen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-11-03",
     "name": "Weltmännertag",
     "isPublic": false,
@@ -692,30 +681,6 @@
   {
     "date": "2025-11-09",
     "name": "Gedenktag 9. November (Novemberpogrome / Mauerfall)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-11-16",
-    "name": "Weltgedenktag für die Opfer des Straßenverkehrs",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2025-11-19",
-    "name": "Internationaler Männertag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -738,40 +703,8 @@
     }
   },
   {
-    "date": "2025-12-01",
-    "name": "Welt-AIDS-Tag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-12-03",
-    "name": "Internationaler Tag der Menschen mit Behinderungen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2025-12-05",
     "name": "Internationaler Tag des Ehrenamts",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2025-12-10",
-    "name": "Tag der Menschenrechte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-01-26",
-    "name": "Internationaler Tag des Zolls",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -794,32 +727,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-02-10",
-    "name": "Safer Internet Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
     "date": "2026-02-11",
     "name": "Europäischer Tag des Notrufs (112)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-02-21",
-    "name": "Internationaler Tag der Muttersprache",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -842,24 +751,40 @@
     "isReligious": false
   },
   {
+    "date": "2026-03-14",
+    "name": "Tag der offenen Töpferei",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота марта (старт выходных)"
+    }
+  },
+  {
+    "date": "2026-03-17",
+    "name": "Internationaler Tag der Sozialen Arbeit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
+  },
+  {
     "date": "2026-03-18",
     "name": "Tag der Demokratiegeschichte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-03-21",
-    "name": "Internationaler Tag des Waldes",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-03-22",
-    "name": "Weltwassertag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -872,6 +797,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2026-04-01",
+    "name": "Tag der älteren Generation",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда апреля (Германия, с 1968 г.)"
+    }
   },
   {
     "date": "2026-04-16",
@@ -888,14 +829,6 @@
       "occurrence": 3,
       "description": "Третий четверг апреля"
     }
-  },
-  {
-    "date": "2026-04-22",
-    "name": "Tag der Erde",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2026-04-23",
@@ -943,24 +876,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-04-28",
-    "name": "Welttag für Sicherheit und Gesundheit am Arbeitsplatz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-04-30",
     "name": "Walpurgisnacht",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-05-03",
-    "name": "Internationaler Tag der Pressefreiheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -977,6 +894,14 @@
   {
     "date": "2026-05-05",
     "name": "Europatag (Europarat)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-05",
+    "name": "Internationaler Hebammentag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1013,6 +938,14 @@
   },
   {
     "date": "2026-05-11",
+    "name": "Eisheilige (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-05-11",
     "name": "Tag der Kinderbetreuung",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -1042,7 +975,7 @@
   },
   {
     "date": "2026-05-15",
-    "name": "Internationaler Tag der Familie",
+    "name": "Kalte Sophie (Ende der Eisheiligen)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1058,7 +991,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей переносится на +7 дней)"
+      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей +7 дней)"
     }
   },
   {
@@ -1101,8 +1034,8 @@
     }
   },
   {
-    "date": "2026-06-05",
-    "name": "Weltumwelttag",
+    "date": "2026-06-01",
+    "name": "Kindertag (Ostdeutschland)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1136,6 +1069,14 @@
       "occurrence": 1,
       "description": "Первая суббота июня"
     }
+  },
+  {
+    "date": "2026-06-07",
+    "name": "Tag der Apotheke",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2026-06-14",
@@ -1172,6 +1113,14 @@
   {
     "date": "2026-06-17",
     "name": "Jahrestag des Volksaufstandes in der DDR",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-06-17",
+    "name": "Tag der Müllabfuhr",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1244,6 +1193,22 @@
     }
   },
   {
+    "date": "2026-07-05",
+    "name": "Tag des Bergmanns",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье июля"
+    }
+  },
+  {
     "date": "2026-07-20",
     "name": "Tag des Gedenkens an den Widerstand gegen den Nationalsozialismus",
     "isPublic": false,
@@ -1268,32 +1233,8 @@
     }
   },
   {
-    "date": "2026-08-12",
-    "name": "Internationaler Tag der Jugend",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-09-12",
     "name": "Tag der Deutschen Sprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
-    "date": "2026-09-12",
-    "name": "Tag der Ersten Hilfe",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1324,8 +1265,8 @@
     }
   },
   {
-    "date": "2026-09-15",
-    "name": "Internationaler Tag der Demokratie",
+    "date": "2026-09-17",
+    "name": "Welttag der Patientensicherheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1345,6 +1286,43 @@
       "weekday": 4,
       "occurrence": 3,
       "description": "Третья пятница сентября (старт выходных)"
+    }
+  },
+  {
+    "date": "2026-09-19",
+    "name": "Oktoberfest (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Суббота за 15 дней до первого воскресенья октября (Мюнхен)"
+    }
+  },
+  {
+    "date": "2026-09-19",
+    "name": "Tag der Zivilcourage",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2026-09-19",
+    "name": "Tag des Friedhofs",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота сентября (старт выходных)"
     }
   },
   {
@@ -1380,48 +1358,8 @@
     "isReligious": false
   },
   {
-    "date": "2026-10-01",
-    "name": "Internationaler Tag der älteren Menschen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-10-04",
-    "name": "Welttierschutztag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-10-05",
     "name": "Weltlehrertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-10-09",
-    "name": "Weltposttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-10-10",
-    "name": "Welttag für seelische Gesundheit",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-10-16",
-    "name": "Welternährungstag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1452,14 +1390,6 @@
     "isReligious": false
   },
   {
-    "date": "2026-10-24",
-    "name": "Tag der Vereinten Nationen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-11-03",
     "name": "Weltmännertag",
     "isPublic": false,
@@ -1470,30 +1400,6 @@
   {
     "date": "2026-11-09",
     "name": "Gedenktag 9. November (Novemberpogrome / Mauerfall)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-11-15",
-    "name": "Weltgedenktag für die Opfer des Straßenverkehrs",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2026-11-19",
-    "name": "Internationaler Männertag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1516,40 +1422,8 @@
     }
   },
   {
-    "date": "2026-12-01",
-    "name": "Welt-AIDS-Tag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-12-03",
-    "name": "Internationaler Tag der Menschen mit Behinderungen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2026-12-05",
     "name": "Internationaler Tag des Ehrenamts",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2026-12-10",
-    "name": "Tag der Menschenrechte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-01-26",
-    "name": "Internationaler Tag des Zolls",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1572,32 +1446,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-02-09",
-    "name": "Safer Internet Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
     "date": "2027-02-11",
     "name": "Europäischer Tag des Notrufs (112)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-02-21",
-    "name": "Internationaler Tag der Muttersprache",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1620,24 +1470,40 @@
     "isReligious": false
   },
   {
+    "date": "2027-03-13",
+    "name": "Tag der offenen Töpferei",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота марта (старт выходных)"
+    }
+  },
+  {
+    "date": "2027-03-16",
+    "name": "Internationaler Tag der Sozialen Arbeit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
+  },
+  {
     "date": "2027-03-18",
     "name": "Tag der Demokratiegeschichte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-03-21",
-    "name": "Internationaler Tag des Waldes",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-03-22",
-    "name": "Weltwassertag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1650,6 +1516,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2027-04-07",
+    "name": "Tag der älteren Generation",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда апреля (Германия, с 1968 г.)"
+    }
   },
   {
     "date": "2027-04-15",
@@ -1679,14 +1561,6 @@
       "type": "complex",
       "description": "Четвёртый четверг апреля"
     }
-  },
-  {
-    "date": "2027-04-22",
-    "name": "Tag der Erde",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2027-04-23",
@@ -1721,24 +1595,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-04-28",
-    "name": "Welttag für Sicherheit und Gesundheit am Arbeitsplatz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-04-30",
     "name": "Walpurgisnacht",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-05-03",
-    "name": "Internationaler Tag der Pressefreiheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1755,6 +1613,14 @@
   {
     "date": "2027-05-05",
     "name": "Europatag (Europarat)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-05-05",
+    "name": "Internationaler Hebammentag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1790,6 +1656,14 @@
     }
   },
   {
+    "date": "2027-05-11",
+    "name": "Eisheilige (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-05-12",
     "name": "Internationaler Tag der Pflegenden",
     "isPublic": false,
@@ -1807,7 +1681,7 @@
   },
   {
     "date": "2027-05-15",
-    "name": "Internationaler Tag der Familie",
+    "name": "Kalte Sophie (Ende der Eisheiligen)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1838,7 +1712,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей переносится на +7 дней)"
+      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей +7 дней)"
     }
   },
   {
@@ -1866,6 +1740,14 @@
     }
   },
   {
+    "date": "2027-06-01",
+    "name": "Kindertag (Ostdeutschland)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-06-05",
     "name": "Tag der Organspende",
     "isPublic": false,
@@ -1882,8 +1764,8 @@
     }
   },
   {
-    "date": "2027-06-05",
-    "name": "Weltumwelttag",
+    "date": "2027-06-07",
+    "name": "Tag der Apotheke",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -1937,6 +1819,14 @@
   {
     "date": "2027-06-17",
     "name": "Jahrestag des Volksaufstandes in der DDR",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-06-17",
+    "name": "Tag der Müllabfuhr",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2022,6 +1912,22 @@
     "isReligious": false
   },
   {
+    "date": "2027-07-04",
+    "name": "Tag des Bergmanns",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье июля"
+    }
+  },
+  {
     "date": "2027-07-20",
     "name": "Tag des Gedenkens an den Widerstand gegen den Nationalsozialismus",
     "isPublic": false,
@@ -2046,32 +1952,8 @@
     }
   },
   {
-    "date": "2027-08-12",
-    "name": "Internationaler Tag der Jugend",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-09-11",
     "name": "Tag der Deutschen Sprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
-    "date": "2027-09-11",
-    "name": "Tag der Ersten Hilfe",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2102,14 +1984,6 @@
     }
   },
   {
-    "date": "2027-09-15",
-    "name": "Internationaler Tag der Demokratie",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-09-17",
     "name": "Tag der Schiene",
     "isPublic": false,
@@ -2123,6 +1997,43 @@
       "weekday": 4,
       "occurrence": 3,
       "description": "Третья пятница сентября (старт выходных)"
+    }
+  },
+  {
+    "date": "2027-09-17",
+    "name": "Welttag der Patientensicherheit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2027-09-18",
+    "name": "Oktoberfest (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Суббота за 15 дней до первого воскресенья октября (Мюнхен)"
+    }
+  },
+  {
+    "date": "2027-09-18",
+    "name": "Tag des Friedhofs",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота сентября (старт выходных)"
     }
   },
   {
@@ -2142,6 +2053,14 @@
     }
   },
   {
+    "date": "2027-09-19",
+    "name": "Tag der Zivilcourage",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2027-09-25",
     "name": "Tag der Zahngesundheit",
     "isPublic": false,
@@ -2158,48 +2077,8 @@
     "isReligious": false
   },
   {
-    "date": "2027-10-01",
-    "name": "Internationaler Tag der älteren Menschen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-10-04",
-    "name": "Welttierschutztag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-10-05",
     "name": "Weltlehrertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-10-09",
-    "name": "Weltposttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-10-10",
-    "name": "Welttag für seelische Gesundheit",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-10-16",
-    "name": "Welternährungstag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2224,14 +2103,6 @@
   {
     "date": "2027-10-24",
     "name": "Tag der Bibliotheken",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-10-24",
-    "name": "Tag der Vereinten Nationen",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2270,64 +2141,8 @@
     }
   },
   {
-    "date": "2027-11-19",
-    "name": "Internationaler Männertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-11-21",
-    "name": "Weltgedenktag für die Opfer des Straßenverkehrs",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2027-12-01",
-    "name": "Welt-AIDS-Tag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-12-03",
-    "name": "Internationaler Tag der Menschen mit Behinderungen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2027-12-05",
     "name": "Internationaler Tag des Ehrenamts",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2027-12-10",
-    "name": "Tag der Menschenrechte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-01-26",
-    "name": "Internationaler Tag des Zolls",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2350,32 +2165,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-02-08",
-    "name": "Safer Internet Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
     "date": "2028-02-11",
     "name": "Europäischer Tag des Notrufs (112)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-02-21",
-    "name": "Internationaler Tag der Muttersprache",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2398,6 +2189,22 @@
     "isReligious": false
   },
   {
+    "date": "2028-03-11",
+    "name": "Tag der offenen Töpferei",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота марта (старт выходных)"
+    }
+  },
+  {
     "date": "2028-03-18",
     "name": "Tag der Demokratiegeschichte",
     "isPublic": false,
@@ -2407,19 +2214,19 @@
   },
   {
     "date": "2028-03-21",
-    "name": "Internationaler Tag des Waldes",
+    "name": "Internationaler Tag der Sozialen Arbeit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-03-22",
-    "name": "Weltwassertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2028-04-01",
@@ -2428,6 +2235,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2028-04-05",
+    "name": "Tag der älteren Generation",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда апреля (Германия, с 1968 г.)"
+    }
   },
   {
     "date": "2028-04-20",
@@ -2444,14 +2267,6 @@
       "occurrence": 3,
       "description": "Третий четверг апреля"
     }
-  },
-  {
-    "date": "2028-04-22",
-    "name": "Tag der Erde",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2028-04-23",
@@ -2499,24 +2314,8 @@
     }
   },
   {
-    "date": "2028-04-28",
-    "name": "Welttag für Sicherheit und Gesundheit am Arbeitsplatz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-04-30",
     "name": "Walpurgisnacht",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-05-03",
-    "name": "Internationaler Tag der Pressefreiheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2540,6 +2339,14 @@
   },
   {
     "date": "2028-05-05",
+    "name": "Internationaler Hebammentag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-05",
     "name": "Tag des deutschen Brotes",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -2549,6 +2356,14 @@
   {
     "date": "2028-05-09",
     "name": "Europatag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-05-11",
+    "name": "Eisheilige (Beginn)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2572,7 +2387,7 @@
   },
   {
     "date": "2028-05-15",
-    "name": "Internationaler Tag der Familie",
+    "name": "Kalte Sophie (Ende der Eisheiligen)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2601,7 +2416,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей переносится на +7 дней)"
+      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей +7 дней)"
     }
   },
   {
@@ -2627,6 +2442,14 @@
       "occurrence": -1,
       "description": "Последняя пятница мая"
     }
+  },
+  {
+    "date": "2028-06-01",
+    "name": "Kindertag (Ostdeutschland)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2028-06-03",
@@ -2660,8 +2483,8 @@
     }
   },
   {
-    "date": "2028-06-05",
-    "name": "Weltumwelttag",
+    "date": "2028-06-07",
+    "name": "Tag der Apotheke",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2702,6 +2525,14 @@
   {
     "date": "2028-06-17",
     "name": "Jahrestag des Volksaufstandes in der DDR",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-06-17",
+    "name": "Tag der Müllabfuhr",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2761,6 +2592,22 @@
     "isReligious": false
   },
   {
+    "date": "2028-07-02",
+    "name": "Tag des Bergmanns",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье июля"
+    }
+  },
+  {
     "date": "2028-07-20",
     "name": "Tag des Gedenkens an den Widerstand gegen den Nationalsozialismus",
     "isPublic": false,
@@ -2785,32 +2632,8 @@
     }
   },
   {
-    "date": "2028-08-12",
-    "name": "Internationaler Tag der Jugend",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-09-09",
     "name": "Tag der Deutschen Sprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
-    "date": "2028-09-09",
-    "name": "Tag der Ersten Hilfe",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2842,14 +2665,6 @@
   },
   {
     "date": "2028-09-15",
-    "name": "Internationaler Tag der Demokratie",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-09-15",
     "name": "Tag der Schiene",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -2862,6 +2677,35 @@
       "weekday": 4,
       "occurrence": 3,
       "description": "Третья пятница сентября (старт выходных)"
+    }
+  },
+  {
+    "date": "2028-09-16",
+    "name": "Oktoberfest (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Суббота за 15 дней до первого воскресенья октября (Мюнхен)"
+    }
+  },
+  {
+    "date": "2028-09-16",
+    "name": "Tag des Friedhofs",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота сентября (старт выходных)"
     }
   },
   {
@@ -2881,6 +2725,22 @@
     }
   },
   {
+    "date": "2028-09-17",
+    "name": "Welttag der Patientensicherheit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2028-09-19",
+    "name": "Tag der Zivilcourage",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2028-09-25",
     "name": "Tag der Zahngesundheit",
     "isPublic": false,
@@ -2897,40 +2757,8 @@
     "isReligious": false
   },
   {
-    "date": "2028-10-01",
-    "name": "Internationaler Tag der älteren Menschen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-10-04",
-    "name": "Welttierschutztag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-10-05",
     "name": "Weltlehrertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-10-09",
-    "name": "Weltposttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-10-10",
-    "name": "Welttag für seelische Gesundheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -2953,24 +2781,8 @@
     }
   },
   {
-    "date": "2028-10-16",
-    "name": "Welternährungstag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-10-24",
     "name": "Tag der Bibliotheken",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-10-24",
-    "name": "Tag der Vereinten Nationen",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3009,64 +2821,8 @@
     }
   },
   {
-    "date": "2028-11-19",
-    "name": "Internationaler Männertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-11-19",
-    "name": "Weltgedenktag für die Opfer des Straßenverkehrs",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2028-12-01",
-    "name": "Welt-AIDS-Tag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-12-03",
-    "name": "Internationaler Tag der Menschen mit Behinderungen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2028-12-05",
     "name": "Internationaler Tag des Ehrenamts",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2028-12-10",
-    "name": "Tag der Menschenrechte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-01-26",
-    "name": "Internationaler Tag des Zolls",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3097,8 +2853,16 @@
     "isReligious": false
   },
   {
-    "date": "2029-02-13",
-    "name": "Safer Internet Day",
+    "date": "2029-03-04",
+    "name": "Tag der Ingenieure",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-03-10",
+    "name": "Tag der offenen Töpferei",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3106,27 +2870,11 @@
     "isFloating": true,
     "rule": {
       "type": "weekday",
-      "month": 2,
-      "weekday": 1,
+      "month": 3,
+      "weekday": 5,
       "occurrence": 2,
-      "description": "Второй вторник февраля"
+      "description": "Вторая суббота марта (старт выходных)"
     }
-  },
-  {
-    "date": "2029-02-21",
-    "name": "Internationaler Tag der Muttersprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-03-04",
-    "name": "Tag der Ingenieure",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2029-03-11",
@@ -3145,20 +2893,20 @@
     "isReligious": false
   },
   {
-    "date": "2029-03-21",
-    "name": "Internationaler Tag des Waldes",
+    "date": "2029-03-20",
+    "name": "Internationaler Tag der Sozialen Arbeit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-03-22",
-    "name": "Weltwassertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2029-04-01",
@@ -3167,6 +2915,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2029-04-04",
+    "name": "Tag der älteren Generation",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда апреля (Германия, с 1968 г.)"
+    }
   },
   {
     "date": "2029-04-19",
@@ -3183,14 +2947,6 @@
       "occurrence": 3,
       "description": "Третий четверг апреля"
     }
-  },
-  {
-    "date": "2029-04-22",
-    "name": "Tag der Erde",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2029-04-23",
@@ -3238,24 +2994,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-04-28",
-    "name": "Welttag für Sicherheit und Gesundheit am Arbeitsplatz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-04-30",
     "name": "Walpurgisnacht",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-05-03",
-    "name": "Internationaler Tag der Pressefreiheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3279,6 +3019,14 @@
   },
   {
     "date": "2029-05-05",
+    "name": "Internationaler Hebammentag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-05",
     "name": "Tag des deutschen Brotes",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -3288,6 +3036,14 @@
   {
     "date": "2029-05-09",
     "name": "Europatag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-05-11",
+    "name": "Eisheilige (Beginn)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3324,7 +3080,7 @@
   },
   {
     "date": "2029-05-15",
-    "name": "Internationaler Tag der Familie",
+    "name": "Kalte Sophie (Ende der Eisheiligen)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3379,8 +3135,16 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей переносится на +7 дней)"
+      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей +7 дней)"
     }
+  },
+  {
+    "date": "2029-06-01",
+    "name": "Kindertag (Ostdeutschland)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2029-06-02",
@@ -3399,8 +3163,8 @@
     }
   },
   {
-    "date": "2029-06-05",
-    "name": "Weltumwelttag",
+    "date": "2029-06-07",
+    "name": "Tag der Apotheke",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3463,6 +3227,14 @@
     "isReligious": false
   },
   {
+    "date": "2029-06-17",
+    "name": "Tag der Müllabfuhr",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-06-20",
     "name": "Gedenktag für die Opfer von Flucht und Vertreibung",
     "isPublic": false,
@@ -3500,6 +3272,22 @@
     "isReligious": false
   },
   {
+    "date": "2029-07-01",
+    "name": "Tag des Bergmanns",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье июля"
+    }
+  },
+  {
     "date": "2029-07-20",
     "name": "Tag des Gedenkens an den Widerstand gegen den Nationalsozialismus",
     "isPublic": false,
@@ -3524,32 +3312,8 @@
     }
   },
   {
-    "date": "2029-08-12",
-    "name": "Internationaler Tag der Jugend",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-09-08",
     "name": "Tag der Deutschen Sprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
-    "date": "2029-09-08",
-    "name": "Tag der Ersten Hilfe",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3581,11 +3345,19 @@
   },
   {
     "date": "2029-09-15",
-    "name": "Internationaler Tag der Demokratie",
+    "name": "Tag des Friedhofs",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота сентября (старт выходных)"
+    }
   },
   {
     "date": "2029-09-15",
@@ -3604,6 +3376,22 @@
     }
   },
   {
+    "date": "2029-09-17",
+    "name": "Welttag der Patientensicherheit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2029-09-19",
+    "name": "Tag der Zivilcourage",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2029-09-21",
     "name": "Tag der Schiene",
     "isPublic": false,
@@ -3617,6 +3405,19 @@
       "weekday": 4,
       "occurrence": 3,
       "description": "Третья пятница сентября (старт выходных)"
+    }
+  },
+  {
+    "date": "2029-09-22",
+    "name": "Oktoberfest (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Суббота за 15 дней до первого воскресенья октября (Мюнхен)"
     }
   },
   {
@@ -3636,48 +3437,8 @@
     "isReligious": false
   },
   {
-    "date": "2029-10-01",
-    "name": "Internationaler Tag der älteren Menschen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-04",
-    "name": "Welttierschutztag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-10-05",
     "name": "Weltlehrertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-09",
-    "name": "Weltposttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-10",
-    "name": "Welttag für seelische Gesundheit",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-16",
-    "name": "Welternährungstag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3702,14 +3463,6 @@
   {
     "date": "2029-10-24",
     "name": "Tag der Bibliotheken",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-10-24",
-    "name": "Tag der Vereinten Nationen",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3748,64 +3501,8 @@
     }
   },
   {
-    "date": "2029-11-18",
-    "name": "Weltgedenktag für die Opfer des Straßenverkehrs",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2029-11-19",
-    "name": "Internationaler Männertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-12-01",
-    "name": "Welt-AIDS-Tag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-12-03",
-    "name": "Internationaler Tag der Menschen mit Behinderungen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2029-12-05",
     "name": "Internationaler Tag des Ehrenamts",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2029-12-10",
-    "name": "Tag der Menschenrechte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-01-26",
-    "name": "Internationaler Tag des Zolls",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3836,8 +3533,16 @@
     "isReligious": false
   },
   {
-    "date": "2030-02-12",
-    "name": "Safer Internet Day",
+    "date": "2030-03-04",
+    "name": "Tag der Ingenieure",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-03-09",
+    "name": "Tag der offenen Töpferei",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -3845,27 +3550,11 @@
     "isFloating": true,
     "rule": {
       "type": "weekday",
-      "month": 2,
-      "weekday": 1,
+      "month": 3,
+      "weekday": 5,
       "occurrence": 2,
-      "description": "Второй вторник февраля"
+      "description": "Вторая суббота марта (старт выходных)"
     }
-  },
-  {
-    "date": "2030-02-21",
-    "name": "Internationaler Tag der Muttersprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-03-04",
-    "name": "Tag der Ingenieure",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2030-03-11",
@@ -3884,20 +3573,20 @@
     "isReligious": false
   },
   {
-    "date": "2030-03-21",
-    "name": "Internationaler Tag des Waldes",
+    "date": "2030-03-19",
+    "name": "Internationaler Tag der Sozialen Arbeit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-03-22",
-    "name": "Weltwassertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2030-04-01",
@@ -3906,6 +3595,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2030-04-03",
+    "name": "Tag der älteren Generation",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда апреля (Германия, с 1968 г.)"
+    }
   },
   {
     "date": "2030-04-18",
@@ -3922,14 +3627,6 @@
       "occurrence": 3,
       "description": "Третий четверг апреля"
     }
-  },
-  {
-    "date": "2030-04-22",
-    "name": "Tag der Erde",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2030-04-23",
@@ -3977,24 +3674,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-04-28",
-    "name": "Welttag für Sicherheit und Gesundheit am Arbeitsplatz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-04-30",
     "name": "Walpurgisnacht",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-05-03",
-    "name": "Internationaler Tag der Pressefreiheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4018,6 +3699,14 @@
   },
   {
     "date": "2030-05-05",
+    "name": "Internationaler Hebammentag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-05",
     "name": "Tag des deutschen Brotes",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -4027,6 +3716,14 @@
   {
     "date": "2030-05-09",
     "name": "Europatag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-05-11",
+    "name": "Eisheilige (Beginn)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4063,7 +3760,7 @@
   },
   {
     "date": "2030-05-15",
-    "name": "Internationaler Tag der Familie",
+    "name": "Kalte Sophie (Ende der Eisheiligen)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4079,7 +3776,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей переносится на +7 дней)"
+      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей +7 дней)"
     }
   },
   {
@@ -4108,6 +3805,14 @@
   },
   {
     "date": "2030-06-01",
+    "name": "Kindertag (Ostdeutschland)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2030-06-01",
     "name": "Tag der Organspende",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -4123,8 +3828,8 @@
     }
   },
   {
-    "date": "2030-06-05",
-    "name": "Weltumwelttag",
+    "date": "2030-06-07",
+    "name": "Tag der Apotheke",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4202,6 +3907,14 @@
     "isReligious": false
   },
   {
+    "date": "2030-06-17",
+    "name": "Tag der Müllabfuhr",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2030-06-20",
     "name": "Gedenktag für die Opfer von Flucht und Vertreibung",
     "isPublic": false,
@@ -4239,6 +3952,22 @@
     }
   },
   {
+    "date": "2030-07-07",
+    "name": "Tag des Bergmanns",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье июля"
+    }
+  },
+  {
     "date": "2030-07-20",
     "name": "Tag des Gedenkens an den Widerstand gegen den Nationalsozialismus",
     "isPublic": false,
@@ -4261,14 +3990,6 @@
       "occurrence": -1,
       "description": "Последнее воскресенье июля"
     }
-  },
-  {
-    "date": "2030-08-12",
-    "name": "Internationaler Tag der Jugend",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2030-09-08",
@@ -4303,24 +4024,16 @@
     }
   },
   {
-    "date": "2030-09-14",
-    "name": "Tag der Ersten Hilfe",
+    "date": "2030-09-17",
+    "name": "Welttag der Patientensicherheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
+    "isReligious": false
   },
   {
-    "date": "2030-09-15",
-    "name": "Internationaler Tag der Demokratie",
+    "date": "2030-09-19",
+    "name": "Tag der Zivilcourage",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4340,6 +4053,35 @@
       "weekday": 4,
       "occurrence": 3,
       "description": "Третья пятница сентября (старт выходных)"
+    }
+  },
+  {
+    "date": "2030-09-21",
+    "name": "Oktoberfest (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Суббота за 15 дней до первого воскресенья октября (Мюнхен)"
+    }
+  },
+  {
+    "date": "2030-09-21",
+    "name": "Tag des Friedhofs",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота сентября (старт выходных)"
     }
   },
   {
@@ -4375,48 +4117,8 @@
     "isReligious": false
   },
   {
-    "date": "2030-10-01",
-    "name": "Internationaler Tag der älteren Menschen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-10-04",
-    "name": "Welttierschutztag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-10-05",
     "name": "Weltlehrertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-10-09",
-    "name": "Weltposttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-10-10",
-    "name": "Welttag für seelische Gesundheit",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-10-16",
-    "name": "Welternährungstag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4441,14 +4143,6 @@
   {
     "date": "2030-10-24",
     "name": "Tag der Bibliotheken",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-10-24",
-    "name": "Tag der Vereinten Nationen",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4487,64 +4181,8 @@
     }
   },
   {
-    "date": "2030-11-17",
-    "name": "Weltgedenktag für die Opfer des Straßenverkehrs",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2030-11-19",
-    "name": "Internationaler Männertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-12-01",
-    "name": "Welt-AIDS-Tag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-12-03",
-    "name": "Internationaler Tag der Menschen mit Behinderungen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2030-12-05",
     "name": "Internationaler Tag des Ehrenamts",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2030-12-10",
-    "name": "Tag der Menschenrechte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-01-26",
-    "name": "Internationaler Tag des Zolls",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4575,8 +4213,16 @@
     "isReligious": false
   },
   {
-    "date": "2031-02-11",
-    "name": "Safer Internet Day",
+    "date": "2031-03-04",
+    "name": "Tag der Ingenieure",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-03-08",
+    "name": "Tag der offenen Töpferei",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4584,27 +4230,11 @@
     "isFloating": true,
     "rule": {
       "type": "weekday",
-      "month": 2,
-      "weekday": 1,
+      "month": 3,
+      "weekday": 5,
       "occurrence": 2,
-      "description": "Второй вторник февраля"
+      "description": "Вторая суббота марта (старт выходных)"
     }
-  },
-  {
-    "date": "2031-02-21",
-    "name": "Internationaler Tag der Muttersprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-03-04",
-    "name": "Tag der Ingenieure",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2031-03-11",
@@ -4616,23 +4246,23 @@
   },
   {
     "date": "2031-03-18",
+    "name": "Internationaler Tag der Sozialen Arbeit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
+  },
+  {
+    "date": "2031-03-18",
     "name": "Tag der Demokratiegeschichte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-03-21",
-    "name": "Internationaler Tag des Waldes",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-03-22",
-    "name": "Weltwassertag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4645,6 +4275,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2031-04-02",
+    "name": "Tag der älteren Generation",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда апреля (Германия, с 1968 г.)"
+    }
   },
   {
     "date": "2031-04-17",
@@ -4661,14 +4307,6 @@
       "occurrence": 3,
       "description": "Третий четверг апреля"
     }
-  },
-  {
-    "date": "2031-04-22",
-    "name": "Tag der Erde",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2031-04-23",
@@ -4716,24 +4354,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-04-28",
-    "name": "Welttag für Sicherheit und Gesundheit am Arbeitsplatz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-04-30",
     "name": "Walpurgisnacht",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-05-03",
-    "name": "Internationaler Tag der Pressefreiheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4757,6 +4379,14 @@
   },
   {
     "date": "2031-05-05",
+    "name": "Internationaler Hebammentag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-05",
     "name": "Tag des deutschen Brotes",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -4766,6 +4396,14 @@
   {
     "date": "2031-05-09",
     "name": "Europatag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-05-11",
+    "name": "Eisheilige (Beginn)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4802,7 +4440,7 @@
   },
   {
     "date": "2031-05-15",
-    "name": "Internationaler Tag der Familie",
+    "name": "Kalte Sophie (Ende der Eisheiligen)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4818,7 +4456,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей переносится на +7 дней)"
+      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей +7 дней)"
     }
   },
   {
@@ -4846,6 +4484,14 @@
     }
   },
   {
+    "date": "2031-06-01",
+    "name": "Kindertag (Ostdeutschland)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-06-02",
     "name": "Deutscher Mühlentag",
     "isPublic": false,
@@ -4861,8 +4507,8 @@
     }
   },
   {
-    "date": "2031-06-05",
-    "name": "Weltumwelttag",
+    "date": "2031-06-07",
+    "name": "Tag der Apotheke",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -4925,6 +4571,14 @@
     "isReligious": false
   },
   {
+    "date": "2031-06-17",
+    "name": "Tag der Müllabfuhr",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2031-06-20",
     "name": "Gedenktag für die Opfer von Flucht und Vertreibung",
     "isPublic": false,
@@ -4978,6 +4632,22 @@
     }
   },
   {
+    "date": "2031-07-06",
+    "name": "Tag des Bergmanns",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье июля"
+    }
+  },
+  {
     "date": "2031-07-20",
     "name": "Tag des Gedenkens an den Widerstand gegen den Nationalsozialismus",
     "isPublic": false,
@@ -5002,32 +4672,8 @@
     }
   },
   {
-    "date": "2031-08-12",
-    "name": "Internationaler Tag der Jugend",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-09-13",
     "name": "Tag der Deutschen Sprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
-    "date": "2031-09-13",
-    "name": "Tag der Ersten Hilfe",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5058,8 +4704,8 @@
     }
   },
   {
-    "date": "2031-09-15",
-    "name": "Internationaler Tag der Demokratie",
+    "date": "2031-09-17",
+    "name": "Welttag der Patientensicherheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5079,6 +4725,43 @@
       "weekday": 4,
       "occurrence": 3,
       "description": "Третья пятница сентября (старт выходных)"
+    }
+  },
+  {
+    "date": "2031-09-19",
+    "name": "Tag der Zivilcourage",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2031-09-20",
+    "name": "Oktoberfest (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Суббота за 15 дней до первого воскресенья октября (Мюнхен)"
+    }
+  },
+  {
+    "date": "2031-09-20",
+    "name": "Tag des Friedhofs",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота сентября (старт выходных)"
     }
   },
   {
@@ -5114,48 +4797,8 @@
     "isReligious": false
   },
   {
-    "date": "2031-10-01",
-    "name": "Internationaler Tag der älteren Menschen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-04",
-    "name": "Welttierschutztag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-10-05",
     "name": "Weltlehrertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-09",
-    "name": "Weltposttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-10",
-    "name": "Welttag für seelische Gesundheit",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-10-16",
-    "name": "Welternährungstag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5186,14 +4829,6 @@
     "isReligious": false
   },
   {
-    "date": "2031-10-24",
-    "name": "Tag der Vereinten Nationen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-11-03",
     "name": "Weltmännertag",
     "isPublic": false,
@@ -5204,30 +4839,6 @@
   {
     "date": "2031-11-09",
     "name": "Gedenktag 9. November (Novemberpogrome / Mauerfall)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-11-16",
-    "name": "Weltgedenktag für die Opfer des Straßenverkehrs",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2031-11-19",
-    "name": "Internationaler Männertag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5250,40 +4861,8 @@
     }
   },
   {
-    "date": "2031-12-01",
-    "name": "Welt-AIDS-Tag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-12-03",
-    "name": "Internationaler Tag der Menschen mit Behinderungen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2031-12-05",
     "name": "Internationaler Tag des Ehrenamts",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2031-12-10",
-    "name": "Tag der Menschenrechte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-01-26",
-    "name": "Internationaler Tag des Zolls",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5306,32 +4885,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-02-10",
-    "name": "Safer Internet Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
     "date": "2032-02-11",
     "name": "Europäischer Tag des Notrufs (112)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-02-21",
-    "name": "Internationaler Tag der Muttersprache",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5354,24 +4909,40 @@
     "isReligious": false
   },
   {
+    "date": "2032-03-13",
+    "name": "Tag der offenen Töpferei",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота марта (старт выходных)"
+    }
+  },
+  {
+    "date": "2032-03-16",
+    "name": "Internationaler Tag der Sozialen Arbeit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
+  },
+  {
     "date": "2032-03-18",
     "name": "Tag der Demokratiegeschichte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-03-21",
-    "name": "Internationaler Tag des Waldes",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-03-22",
-    "name": "Weltwassertag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5384,6 +4955,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2032-04-07",
+    "name": "Tag der älteren Generation",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда апреля (Германия, с 1968 г.)"
+    }
   },
   {
     "date": "2032-04-15",
@@ -5413,14 +5000,6 @@
       "type": "complex",
       "description": "Четвёртый четверг апреля"
     }
-  },
-  {
-    "date": "2032-04-22",
-    "name": "Tag der Erde",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2032-04-23",
@@ -5455,24 +5034,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-04-28",
-    "name": "Welttag für Sicherheit und Gesundheit am Arbeitsplatz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-04-30",
     "name": "Walpurgisnacht",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-05-03",
-    "name": "Internationaler Tag der Pressefreiheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5489,6 +5052,14 @@
   {
     "date": "2032-05-05",
     "name": "Europatag (Europarat)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-05-05",
+    "name": "Internationaler Hebammentag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5524,6 +5095,14 @@
     }
   },
   {
+    "date": "2032-05-11",
+    "name": "Eisheilige (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-05-12",
     "name": "Internationaler Tag der Pflegenden",
     "isPublic": false,
@@ -5541,7 +5120,7 @@
   },
   {
     "date": "2032-05-15",
-    "name": "Internationaler Tag der Familie",
+    "name": "Kalte Sophie (Ende der Eisheiligen)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5572,7 +5151,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей переносится на +7 дней)"
+      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей +7 дней)"
     }
   },
   {
@@ -5600,6 +5179,14 @@
     }
   },
   {
+    "date": "2032-06-01",
+    "name": "Kindertag (Ostdeutschland)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-06-05",
     "name": "Tag der Organspende",
     "isPublic": false,
@@ -5616,8 +5203,8 @@
     }
   },
   {
-    "date": "2032-06-05",
-    "name": "Weltumwelttag",
+    "date": "2032-06-07",
+    "name": "Tag der Apotheke",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5658,6 +5245,14 @@
   {
     "date": "2032-06-17",
     "name": "Jahrestag des Volksaufstandes in der DDR",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-06-17",
+    "name": "Tag der Müllabfuhr",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5717,6 +5312,22 @@
     "isReligious": false
   },
   {
+    "date": "2032-07-04",
+    "name": "Tag des Bergmanns",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье июля"
+    }
+  },
+  {
     "date": "2032-07-20",
     "name": "Tag des Gedenkens an den Widerstand gegen den Nationalsozialismus",
     "isPublic": false,
@@ -5741,32 +5352,8 @@
     }
   },
   {
-    "date": "2032-08-12",
-    "name": "Internationaler Tag der Jugend",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-09-11",
     "name": "Tag der Deutschen Sprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
-    "date": "2032-09-11",
-    "name": "Tag der Ersten Hilfe",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5797,14 +5384,6 @@
     }
   },
   {
-    "date": "2032-09-15",
-    "name": "Internationaler Tag der Demokratie",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-09-17",
     "name": "Tag der Schiene",
     "isPublic": false,
@@ -5818,6 +5397,43 @@
       "weekday": 4,
       "occurrence": 3,
       "description": "Третья пятница сентября (старт выходных)"
+    }
+  },
+  {
+    "date": "2032-09-17",
+    "name": "Welttag der Patientensicherheit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2032-09-18",
+    "name": "Oktoberfest (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Суббота за 15 дней до первого воскресенья октября (Мюнхен)"
+    }
+  },
+  {
+    "date": "2032-09-18",
+    "name": "Tag des Friedhofs",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота сентября (старт выходных)"
     }
   },
   {
@@ -5837,6 +5453,14 @@
     }
   },
   {
+    "date": "2032-09-19",
+    "name": "Tag der Zivilcourage",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2032-09-25",
     "name": "Tag der Zahngesundheit",
     "isPublic": false,
@@ -5853,48 +5477,8 @@
     "isReligious": false
   },
   {
-    "date": "2032-10-01",
-    "name": "Internationaler Tag der älteren Menschen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-04",
-    "name": "Welttierschutztag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-10-05",
     "name": "Weltlehrertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-09",
-    "name": "Weltposttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-10",
-    "name": "Welttag für seelische Gesundheit",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-16",
-    "name": "Welternährungstag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5919,14 +5503,6 @@
   {
     "date": "2032-10-24",
     "name": "Tag der Bibliotheken",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-10-24",
-    "name": "Tag der Vereinten Nationen",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -5965,64 +5541,8 @@
     }
   },
   {
-    "date": "2032-11-19",
-    "name": "Internationaler Männertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-11-21",
-    "name": "Weltgedenktag für die Opfer des Straßenverkehrs",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2032-12-01",
-    "name": "Welt-AIDS-Tag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-12-03",
-    "name": "Internationaler Tag der Menschen mit Behinderungen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2032-12-05",
     "name": "Internationaler Tag des Ehrenamts",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2032-12-10",
-    "name": "Tag der Menschenrechte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-01-26",
-    "name": "Internationaler Tag des Zolls",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6045,32 +5565,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-02-08",
-    "name": "Safer Internet Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
     "date": "2033-02-11",
     "name": "Europäischer Tag des Notrufs (112)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-02-21",
-    "name": "Internationaler Tag der Muttersprache",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6093,24 +5589,40 @@
     "isReligious": false
   },
   {
+    "date": "2033-03-12",
+    "name": "Tag der offenen Töpferei",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота марта (старт выходных)"
+    }
+  },
+  {
+    "date": "2033-03-15",
+    "name": "Internationaler Tag der Sozialen Arbeit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
+  },
+  {
     "date": "2033-03-18",
     "name": "Tag der Demokratiegeschichte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-03-21",
-    "name": "Internationaler Tag des Waldes",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-03-22",
-    "name": "Weltwassertag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6123,6 +5635,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2033-04-06",
+    "name": "Tag der älteren Generation",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда апреля (Германия, с 1968 г.)"
+    }
   },
   {
     "date": "2033-04-21",
@@ -6139,14 +5667,6 @@
       "occurrence": 3,
       "description": "Третий четверг апреля"
     }
-  },
-  {
-    "date": "2033-04-22",
-    "name": "Tag der Erde",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2033-04-23",
@@ -6194,24 +5714,8 @@
     }
   },
   {
-    "date": "2033-04-28",
-    "name": "Welttag für Sicherheit und Gesundheit am Arbeitsplatz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-04-30",
     "name": "Walpurgisnacht",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-05-03",
-    "name": "Internationaler Tag der Pressefreiheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6228,6 +5732,14 @@
   {
     "date": "2033-05-05",
     "name": "Europatag (Europarat)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-05-05",
+    "name": "Internationaler Hebammentag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6263,6 +5775,14 @@
     }
   },
   {
+    "date": "2033-05-11",
+    "name": "Eisheilige (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-05-12",
     "name": "Internationaler Tag der Pflegenden",
     "isPublic": false,
@@ -6288,12 +5808,12 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей переносится на +7 дней)"
+      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей +7 дней)"
     }
   },
   {
     "date": "2033-05-15",
-    "name": "Internationaler Tag der Familie",
+    "name": "Kalte Sophie (Ende der Eisheiligen)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6324,6 +5844,14 @@
     }
   },
   {
+    "date": "2033-06-01",
+    "name": "Kindertag (Ostdeutschland)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-06-04",
     "name": "Tag der Organspende",
     "isPublic": false,
@@ -6340,14 +5868,6 @@
     }
   },
   {
-    "date": "2033-06-05",
-    "name": "Weltumwelttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-06-06",
     "name": "Deutscher Mühlentag",
     "isPublic": false,
@@ -6361,6 +5881,14 @@
       "offset": 50,
       "description": "Духов понедельник (католическая Пасха + 50 дней)"
     }
+  },
+  {
+    "date": "2033-06-07",
+    "name": "Tag der Apotheke",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
   },
   {
     "date": "2033-06-12",
@@ -6397,6 +5925,14 @@
   {
     "date": "2033-06-17",
     "name": "Jahrestag des Volksaufstandes in der DDR",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-06-17",
+    "name": "Tag der Müllabfuhr",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6456,6 +5992,22 @@
     "isReligious": false
   },
   {
+    "date": "2033-07-03",
+    "name": "Tag des Bergmanns",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье июля"
+    }
+  },
+  {
     "date": "2033-07-20",
     "name": "Tag des Gedenkens an den Widerstand gegen den Nationalsozialismus",
     "isPublic": false,
@@ -6480,32 +6032,8 @@
     }
   },
   {
-    "date": "2033-08-12",
-    "name": "Internationaler Tag der Jugend",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-09-10",
     "name": "Tag der Deutschen Sprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
-    "date": "2033-09-10",
-    "name": "Tag der Ersten Hilfe",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6536,14 +6064,6 @@
     }
   },
   {
-    "date": "2033-09-15",
-    "name": "Internationaler Tag der Demokratie",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-09-16",
     "name": "Tag der Schiene",
     "isPublic": false,
@@ -6557,6 +6077,35 @@
       "weekday": 4,
       "occurrence": 3,
       "description": "Третья пятница сентября (старт выходных)"
+    }
+  },
+  {
+    "date": "2033-09-17",
+    "name": "Oktoberfest (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Суббота за 15 дней до первого воскресенья октября (Мюнхен)"
+    }
+  },
+  {
+    "date": "2033-09-17",
+    "name": "Tag des Friedhofs",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота сентября (старт выходных)"
     }
   },
   {
@@ -6576,6 +6125,22 @@
     }
   },
   {
+    "date": "2033-09-17",
+    "name": "Welttag der Patientensicherheit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2033-09-19",
+    "name": "Tag der Zivilcourage",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2033-09-25",
     "name": "Tag der Zahngesundheit",
     "isPublic": false,
@@ -6592,40 +6157,8 @@
     "isReligious": false
   },
   {
-    "date": "2033-10-01",
-    "name": "Internationaler Tag der älteren Menschen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-04",
-    "name": "Welttierschutztag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-10-05",
     "name": "Weltlehrertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-09",
-    "name": "Weltposttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-10",
-    "name": "Welttag für seelische Gesundheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6648,24 +6181,8 @@
     }
   },
   {
-    "date": "2033-10-16",
-    "name": "Welternährungstag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-10-24",
     "name": "Tag der Bibliotheken",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-10-24",
-    "name": "Tag der Vereinten Nationen",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6704,64 +6221,8 @@
     }
   },
   {
-    "date": "2033-11-19",
-    "name": "Internationaler Männertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-11-20",
-    "name": "Weltgedenktag für die Opfer des Straßenverkehrs",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2033-12-01",
-    "name": "Welt-AIDS-Tag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-03",
-    "name": "Internationaler Tag der Menschen mit Behinderungen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2033-12-05",
     "name": "Internationaler Tag des Ehrenamts",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2033-12-10",
-    "name": "Tag der Menschenrechte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-01-26",
-    "name": "Internationaler Tag des Zolls",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6792,30 +6253,6 @@
     "isReligious": false
   },
   {
-    "date": "2034-02-14",
-    "name": "Safer Internet Day",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 2,
-      "weekday": 1,
-      "occurrence": 2,
-      "description": "Второй вторник февраля"
-    }
-  },
-  {
-    "date": "2034-02-21",
-    "name": "Internationaler Tag der Muttersprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-03-04",
     "name": "Tag der Ingenieure",
     "isPublic": false,
@@ -6832,6 +6269,22 @@
     "isReligious": false
   },
   {
+    "date": "2034-03-11",
+    "name": "Tag der offenen Töpferei",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 5,
+      "occurrence": 2,
+      "description": "Вторая суббота марта (старт выходных)"
+    }
+  },
+  {
     "date": "2034-03-18",
     "name": "Tag der Demokratiegeschichte",
     "isPublic": false,
@@ -6841,19 +6294,19 @@
   },
   {
     "date": "2034-03-21",
-    "name": "Internationaler Tag des Waldes",
+    "name": "Internationaler Tag der Sozialen Arbeit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-03-22",
-    "name": "Weltwassertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2034-04-01",
@@ -6862,6 +6315,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2034-04-05",
+    "name": "Tag der älteren Generation",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда апреля (Германия, с 1968 г.)"
+    }
   },
   {
     "date": "2034-04-20",
@@ -6878,14 +6347,6 @@
       "occurrence": 3,
       "description": "Третий четверг апреля"
     }
-  },
-  {
-    "date": "2034-04-22",
-    "name": "Tag der Erde",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2034-04-23",
@@ -6933,24 +6394,8 @@
     }
   },
   {
-    "date": "2034-04-28",
-    "name": "Welttag für Sicherheit und Gesundheit am Arbeitsplatz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-04-30",
     "name": "Walpurgisnacht",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-05-03",
-    "name": "Internationaler Tag der Pressefreiheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -6974,6 +6419,14 @@
   },
   {
     "date": "2034-05-05",
+    "name": "Internationaler Hebammentag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-05",
     "name": "Tag des deutschen Brotes",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -6983,6 +6436,14 @@
   {
     "date": "2034-05-09",
     "name": "Europatag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-05-11",
+    "name": "Eisheilige (Beginn)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7006,7 +6467,7 @@
   },
   {
     "date": "2034-05-15",
-    "name": "Internationaler Tag der Familie",
+    "name": "Kalte Sophie (Ende der Eisheiligen)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7035,7 +6496,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей переносится на +7 дней)"
+      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей +7 дней)"
     }
   },
   {
@@ -7078,6 +6539,14 @@
     }
   },
   {
+    "date": "2034-06-01",
+    "name": "Kindertag (Ostdeutschland)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-06-03",
     "name": "Tag der Organspende",
     "isPublic": false,
@@ -7094,8 +6563,8 @@
     }
   },
   {
-    "date": "2034-06-05",
-    "name": "Weltumwelttag",
+    "date": "2034-06-07",
+    "name": "Tag der Apotheke",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7136,6 +6605,14 @@
   {
     "date": "2034-06-17",
     "name": "Jahrestag des Volksaufstandes in der DDR",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-06-17",
+    "name": "Tag der Müllabfuhr",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7195,6 +6672,22 @@
     "isReligious": false
   },
   {
+    "date": "2034-07-02",
+    "name": "Tag des Bergmanns",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье июля"
+    }
+  },
+  {
     "date": "2034-07-20",
     "name": "Tag des Gedenkens an den Widerstand gegen den Nationalsozialismus",
     "isPublic": false,
@@ -7219,32 +6712,8 @@
     }
   },
   {
-    "date": "2034-08-12",
-    "name": "Internationaler Tag der Jugend",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-09-09",
     "name": "Tag der Deutschen Sprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
-    "date": "2034-09-09",
-    "name": "Tag der Ersten Hilfe",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7276,14 +6745,6 @@
   },
   {
     "date": "2034-09-15",
-    "name": "Internationaler Tag der Demokratie",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-09-15",
     "name": "Tag der Schiene",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -7296,6 +6757,35 @@
       "weekday": 4,
       "occurrence": 3,
       "description": "Третья пятница сентября (старт выходных)"
+    }
+  },
+  {
+    "date": "2034-09-16",
+    "name": "Oktoberfest (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Суббота за 15 дней до первого воскресенья октября (Мюнхен)"
+    }
+  },
+  {
+    "date": "2034-09-16",
+    "name": "Tag des Friedhofs",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота сентября (старт выходных)"
     }
   },
   {
@@ -7315,6 +6805,22 @@
     }
   },
   {
+    "date": "2034-09-17",
+    "name": "Welttag der Patientensicherheit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2034-09-19",
+    "name": "Tag der Zivilcourage",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2034-09-25",
     "name": "Tag der Zahngesundheit",
     "isPublic": false,
@@ -7331,40 +6837,8 @@
     "isReligious": false
   },
   {
-    "date": "2034-10-01",
-    "name": "Internationaler Tag der älteren Menschen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-10-04",
-    "name": "Welttierschutztag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-10-05",
     "name": "Weltlehrertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-10-09",
-    "name": "Weltposttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-10-10",
-    "name": "Welttag für seelische Gesundheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7387,24 +6861,8 @@
     }
   },
   {
-    "date": "2034-10-16",
-    "name": "Welternährungstag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-10-24",
     "name": "Tag der Bibliotheken",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-10-24",
-    "name": "Tag der Vereinten Nationen",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7443,64 +6901,8 @@
     }
   },
   {
-    "date": "2034-11-19",
-    "name": "Internationaler Männertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-11-19",
-    "name": "Weltgedenktag für die Opfer des Straßenverkehrs",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2034-12-01",
-    "name": "Welt-AIDS-Tag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-12-03",
-    "name": "Internationaler Tag der Menschen mit Behinderungen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2034-12-05",
     "name": "Internationaler Tag des Ehrenamts",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2034-12-10",
-    "name": "Tag der Menschenrechte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-01-26",
-    "name": "Internationaler Tag des Zolls",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7531,8 +6933,16 @@
     "isReligious": false
   },
   {
-    "date": "2035-02-13",
-    "name": "Safer Internet Day",
+    "date": "2035-03-04",
+    "name": "Tag der Ingenieure",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-03-10",
+    "name": "Tag der offenen Töpferei",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7540,27 +6950,11 @@
     "isFloating": true,
     "rule": {
       "type": "weekday",
-      "month": 2,
-      "weekday": 1,
+      "month": 3,
+      "weekday": 5,
       "occurrence": 2,
-      "description": "Второй вторник февраля"
+      "description": "Вторая суббота марта (старт выходных)"
     }
-  },
-  {
-    "date": "2035-02-21",
-    "name": "Internationaler Tag der Muttersprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-03-04",
-    "name": "Tag der Ingenieure",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2035-03-11",
@@ -7579,20 +6973,20 @@
     "isReligious": false
   },
   {
-    "date": "2035-03-21",
-    "name": "Internationaler Tag des Waldes",
+    "date": "2035-03-20",
+    "name": "Internationaler Tag der Sozialen Arbeit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-03-22",
-    "name": "Weltwassertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
   },
   {
     "date": "2035-04-01",
@@ -7601,6 +6995,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2035-04-04",
+    "name": "Tag der älteren Generation",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда апреля (Германия, с 1968 г.)"
+    }
   },
   {
     "date": "2035-04-19",
@@ -7617,14 +7027,6 @@
       "occurrence": 3,
       "description": "Третий четверг апреля"
     }
-  },
-  {
-    "date": "2035-04-22",
-    "name": "Tag der Erde",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2035-04-23",
@@ -7672,24 +7074,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-04-28",
-    "name": "Welttag für Sicherheit und Gesundheit am Arbeitsplatz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-04-30",
     "name": "Walpurgisnacht",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-05-03",
-    "name": "Internationaler Tag der Pressefreiheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7713,6 +7099,14 @@
   },
   {
     "date": "2035-05-05",
+    "name": "Internationaler Hebammentag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-05",
     "name": "Tag des deutschen Brotes",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -7722,6 +7116,14 @@
   {
     "date": "2035-05-09",
     "name": "Europatag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-05-11",
+    "name": "Eisheilige (Beginn)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7773,7 +7175,7 @@
   },
   {
     "date": "2035-05-15",
-    "name": "Internationaler Tag der Familie",
+    "name": "Kalte Sophie (Ende der Eisheiligen)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7789,7 +7191,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей переносится на +7 дней)"
+      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей +7 дней)"
     }
   },
   {
@@ -7817,6 +7219,14 @@
     }
   },
   {
+    "date": "2035-06-01",
+    "name": "Kindertag (Ostdeutschland)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-06-02",
     "name": "Tag der Organspende",
     "isPublic": false,
@@ -7833,8 +7243,8 @@
     }
   },
   {
-    "date": "2035-06-05",
-    "name": "Weltumwelttag",
+    "date": "2035-06-07",
+    "name": "Tag der Apotheke",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -7897,6 +7307,14 @@
     "isReligious": false
   },
   {
+    "date": "2035-06-17",
+    "name": "Tag der Müllabfuhr",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-06-20",
     "name": "Gedenktag für die Opfer von Flucht und Vertreibung",
     "isPublic": false,
@@ -7934,6 +7352,22 @@
     "isReligious": false
   },
   {
+    "date": "2035-07-01",
+    "name": "Tag des Bergmanns",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье июля"
+    }
+  },
+  {
     "date": "2035-07-20",
     "name": "Tag des Gedenkens an den Widerstand gegen den Nationalsozialismus",
     "isPublic": false,
@@ -7958,32 +7392,8 @@
     }
   },
   {
-    "date": "2035-08-12",
-    "name": "Internationaler Tag der Jugend",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-09-08",
     "name": "Tag der Deutschen Sprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
-    "date": "2035-09-08",
-    "name": "Tag der Ersten Hilfe",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8015,11 +7425,19 @@
   },
   {
     "date": "2035-09-15",
-    "name": "Internationaler Tag der Demokratie",
+    "name": "Tag des Friedhofs",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
-    "isReligious": false
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота сентября (старт выходных)"
+    }
   },
   {
     "date": "2035-09-15",
@@ -8038,6 +7456,22 @@
     }
   },
   {
+    "date": "2035-09-17",
+    "name": "Welttag der Patientensicherheit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2035-09-19",
+    "name": "Tag der Zivilcourage",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2035-09-21",
     "name": "Tag der Schiene",
     "isPublic": false,
@@ -8051,6 +7485,19 @@
       "weekday": 4,
       "occurrence": 3,
       "description": "Третья пятница сентября (старт выходных)"
+    }
+  },
+  {
+    "date": "2035-09-22",
+    "name": "Oktoberfest (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Суббота за 15 дней до первого воскресенья октября (Мюнхен)"
     }
   },
   {
@@ -8070,48 +7517,8 @@
     "isReligious": false
   },
   {
-    "date": "2035-10-01",
-    "name": "Internationaler Tag der älteren Menschen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-04",
-    "name": "Welttierschutztag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-10-05",
     "name": "Weltlehrertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-09",
-    "name": "Weltposttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-10",
-    "name": "Welttag für seelische Gesundheit",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-16",
-    "name": "Welternährungstag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8136,14 +7543,6 @@
   {
     "date": "2035-10-24",
     "name": "Tag der Bibliotheken",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-10-24",
-    "name": "Tag der Vereinten Nationen",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8182,64 +7581,8 @@
     }
   },
   {
-    "date": "2035-11-18",
-    "name": "Weltgedenktag für die Opfer des Straßenverkehrs",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2035-11-19",
-    "name": "Internationaler Männertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-12-01",
-    "name": "Welt-AIDS-Tag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-12-03",
-    "name": "Internationaler Tag der Menschen mit Behinderungen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2035-12-05",
     "name": "Internationaler Tag des Ehrenamts",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2035-12-10",
-    "name": "Tag der Menschenrechte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-01-26",
-    "name": "Internationaler Tag des Zolls",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8270,8 +7613,16 @@
     "isReligious": false
   },
   {
-    "date": "2036-02-12",
-    "name": "Safer Internet Day",
+    "date": "2036-03-04",
+    "name": "Tag der Ingenieure",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-03-08",
+    "name": "Tag der offenen Töpferei",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8279,27 +7630,11 @@
     "isFloating": true,
     "rule": {
       "type": "weekday",
-      "month": 2,
-      "weekday": 1,
+      "month": 3,
+      "weekday": 5,
       "occurrence": 2,
-      "description": "Второй вторник февраля"
+      "description": "Вторая суббота марта (старт выходных)"
     }
-  },
-  {
-    "date": "2036-02-21",
-    "name": "Internationaler Tag der Muttersprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-03-04",
-    "name": "Tag der Ingenieure",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2036-03-11",
@@ -8311,23 +7646,23 @@
   },
   {
     "date": "2036-03-18",
+    "name": "Internationaler Tag der Sozialen Arbeit",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 3,
+      "weekday": 1,
+      "occurrence": 3,
+      "description": "Третий вторник марта"
+    }
+  },
+  {
+    "date": "2036-03-18",
     "name": "Tag der Demokratiegeschichte",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-03-21",
-    "name": "Internationaler Tag des Waldes",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-03-22",
-    "name": "Weltwassertag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8340,6 +7675,22 @@
     "isWorkdayTransfer": false,
     "isShortened": false,
     "isReligious": false
+  },
+  {
+    "date": "2036-04-02",
+    "name": "Tag der älteren Generation",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 4,
+      "weekday": 2,
+      "occurrence": 1,
+      "description": "Первая среда апреля (Германия, с 1968 г.)"
+    }
   },
   {
     "date": "2036-04-17",
@@ -8356,14 +7707,6 @@
       "occurrence": 3,
       "description": "Третий четверг апреля"
     }
-  },
-  {
-    "date": "2036-04-22",
-    "name": "Tag der Erde",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
   },
   {
     "date": "2036-04-23",
@@ -8411,24 +7754,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-04-28",
-    "name": "Welttag für Sicherheit und Gesundheit am Arbeitsplatz",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-04-30",
     "name": "Walpurgisnacht",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-05-03",
-    "name": "Internationaler Tag der Pressefreiheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8452,6 +7779,14 @@
   },
   {
     "date": "2036-05-05",
+    "name": "Internationaler Hebammentag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-05",
     "name": "Tag des deutschen Brotes",
     "isPublic": false,
     "isWorkdayTransfer": false,
@@ -8461,6 +7796,14 @@
   {
     "date": "2036-05-09",
     "name": "Europatag",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-05-11",
+    "name": "Eisheilige (Beginn)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8497,7 +7840,7 @@
   },
   {
     "date": "2036-05-15",
-    "name": "Internationaler Tag der Familie",
+    "name": "Kalte Sophie (Ende der Eisheiligen)",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8513,7 +7856,7 @@
     "isFloating": true,
     "rule": {
       "type": "complex",
-      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей переносится на +7 дней)"
+      "description": "Воскресенье, ближайшее к 18 мая (при совпадении с Троицей +7 дней)"
     }
   },
   {
@@ -8541,6 +7884,14 @@
     }
   },
   {
+    "date": "2036-06-01",
+    "name": "Kindertag (Ostdeutschland)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-06-02",
     "name": "Deutscher Mühlentag",
     "isPublic": false,
@@ -8556,8 +7907,8 @@
     }
   },
   {
-    "date": "2036-06-05",
-    "name": "Weltumwelttag",
+    "date": "2036-06-07",
+    "name": "Tag der Apotheke",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8620,6 +7971,14 @@
     "isReligious": false
   },
   {
+    "date": "2036-06-17",
+    "name": "Tag der Müllabfuhr",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
     "date": "2036-06-20",
     "name": "Gedenktag für die Opfer von Flucht und Vertreibung",
     "isPublic": false,
@@ -8673,6 +8032,22 @@
     }
   },
   {
+    "date": "2036-07-06",
+    "name": "Tag des Bergmanns",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": 1,
+      "description": "Первое воскресенье июля"
+    }
+  },
+  {
     "date": "2036-07-20",
     "name": "Tag des Gedenkens an den Widerstand gegen den Nationalsozialismus",
     "isPublic": false,
@@ -8697,32 +8072,8 @@
     }
   },
   {
-    "date": "2036-08-12",
-    "name": "Internationaler Tag der Jugend",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-09-13",
     "name": "Tag der Deutschen Sprache",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 9,
-      "weekday": 5,
-      "occurrence": 2,
-      "description": "Вторая суббота сентября"
-    }
-  },
-  {
-    "date": "2036-09-13",
-    "name": "Tag der Ersten Hilfe",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8753,8 +8104,8 @@
     }
   },
   {
-    "date": "2036-09-15",
-    "name": "Internationaler Tag der Demokratie",
+    "date": "2036-09-17",
+    "name": "Welttag der Patientensicherheit",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8774,6 +8125,43 @@
       "weekday": 4,
       "occurrence": 3,
       "description": "Третья пятница сентября (старт выходных)"
+    }
+  },
+  {
+    "date": "2036-09-19",
+    "name": "Tag der Zivilcourage",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false
+  },
+  {
+    "date": "2036-09-20",
+    "name": "Oktoberfest (Beginn)",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "complex",
+      "description": "Суббота за 15 дней до первого воскресенья октября (Мюнхен)"
+    }
+  },
+  {
+    "date": "2036-09-20",
+    "name": "Tag des Friedhofs",
+    "isPublic": false,
+    "isWorkdayTransfer": false,
+    "isShortened": false,
+    "isReligious": false,
+    "isFloating": true,
+    "rule": {
+      "type": "weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": 3,
+      "description": "Третья суббота сентября (старт выходных)"
     }
   },
   {
@@ -8809,48 +8197,8 @@
     "isReligious": false
   },
   {
-    "date": "2036-10-01",
-    "name": "Internationaler Tag der älteren Menschen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-04",
-    "name": "Welttierschutztag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-10-05",
     "name": "Weltlehrertag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-09",
-    "name": "Weltposttag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-10",
-    "name": "Welttag für seelische Gesundheit",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-10-16",
-    "name": "Welternährungstag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8881,14 +8229,6 @@
     "isReligious": false
   },
   {
-    "date": "2036-10-24",
-    "name": "Tag der Vereinten Nationen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-11-03",
     "name": "Weltmännertag",
     "isPublic": false,
@@ -8899,30 +8239,6 @@
   {
     "date": "2036-11-09",
     "name": "Gedenktag 9. November (Novemberpogrome / Mauerfall)",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-11-16",
-    "name": "Weltgedenktag für die Opfer des Straßenverkehrs",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false,
-    "isFloating": true,
-    "rule": {
-      "type": "weekday",
-      "month": 11,
-      "weekday": 6,
-      "occurrence": 3,
-      "description": "Третье воскресенье ноября"
-    }
-  },
-  {
-    "date": "2036-11-19",
-    "name": "Internationaler Männertag",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
@@ -8945,32 +8261,8 @@
     }
   },
   {
-    "date": "2036-12-01",
-    "name": "Welt-AIDS-Tag",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-12-03",
-    "name": "Internationaler Tag der Menschen mit Behinderungen",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
     "date": "2036-12-05",
     "name": "Internationaler Tag des Ehrenamts",
-    "isPublic": false,
-    "isWorkdayTransfer": false,
-    "isShortened": false,
-    "isReligious": false
-  },
-  {
-    "date": "2036-12-10",
-    "name": "Tag der Menschenrechte",
     "isPublic": false,
     "isWorkdayTransfer": false,
     "isShortened": false,
